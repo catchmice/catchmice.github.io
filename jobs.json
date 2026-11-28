@@ -1,150 +1,6 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
-    {
-      "company": "플랜디오",
-      "title": "[행사기획] 의학학술대회(PCO) 기획 및 운영",
-      "region": "서울",
-      "place": "서울 강서구 마곡중앙6로 11",
-      "career": "경력무관(신입포함) · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-25",
-      "pay": "연봉 3,300만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55681394",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)마이스풀",
-      "title": "MICE사업 및 박람회(대한민국라면박람회 등) 담당자 모집",
-      "region": "대전",
-      "place": "대전 중구 계룡로 778",
-      "career": "경력 1~15년 · 정규직(수습 3개월)",
-      "newbie": false,
-      "deadline": "2026-12-27",
-      "pay": "월급 300만원 이상",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55687084",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)풀문",
-      "title": "행사기획자 모집 (입찰·제안·현장운영)",
-      "region": "제주",
-      "place": "제주 제주시 남녕로 40",
-      "career": "신입·경력 2년↑ · 정규직(수습 3개월)",
-      "newbie": true,
-      "deadline": "상시채용",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55693464",
-      "site": "사람인"
-    },
-    {
-      "company": "이알플러스",
-      "title": "[BTL Marketing & Mice] 2027 신입 및 경력 공개채용",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "신입·경력 · 정규직(수습 3개월)",
-      "newbie": true,
-      "deadline": "2026-12-13",
-      "pay": "회사내규에 따름",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50410775",
-      "site": "잡코리아"
-    },
-    {
-      "company": "㈜제이피앤씨",
-      "title": "MICE/학술대회 기획자(PCO) 채용",
-      "region": "서울",
-      "place": "서울 중구",
-      "career": "경력무관 · 정규직(수습 3개월)",
-      "newbie": true,
-      "deadline": "2027-01-22",
-      "pay": "면접 후 결정",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50420987",
-      "site": "잡코리아"
-    },
-    {
-      "company": "브랜드하이",
-      "title": "행사 및 전시 기획 경력사원 채용 공고 - 정규직",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "경력 2~20년 · 정규직",
-      "newbie": false,
-      "deadline": "2026-11-28",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55151085",
-      "site": "사람인"
-    },
-    {
-      "company": "씨엠스",
-      "title": "국제학술대회·의학 컨벤션 기획/운영 담당자 채용",
-      "region": "서울",
-      "place": "서울 송파구",
-      "career": "신입·경력 1~3년 · 정규직",
-      "newbie": true,
-      "deadline": "2026-11-28",
-      "pay": "연봉 4,000만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55073334",
-      "site": "사람인"
-    },
-    {
-      "company": "아이피아이",
-      "title": "국제회의·기업행사 기획·전략 채용",
-      "region": "서울",
-      "place": "서울 중구",
-      "career": "경력 1~3년 · 정규직",
-      "newbie": false,
-      "deadline": "2026-11-28",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55430918",
-      "site": "사람인"
-    },
-    {
-      "company": "에스더블유이엠",
-      "title": "MICE /PCO(국제회의 등) 경력직 채용",
-      "region": "서울",
-      "place": "서울 중구",
-      "career": "신입·경력 · 정규직·계약직",
-      "newbie": true,
-      "deadline": "2026-11-28",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55112572",
-      "site": "사람인"
-    },
-    {
-      "company": "엠투커뮤니티",
-      "title": "컨벤션기획/PCO/학회·학술행사 MICE",
-      "region": "서울",
-      "place": "서울 성동구",
-      "career": "신입 · 경력 · 정규직",
-      "newbie": true,
-      "deadline": "2026-11-28",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55423603",
-      "site": "사람인"
-    },
-    {
-      "company": "티엔제주",
-      "title": "(상시채용, 신입/경력) 국내 MICE 여행사 혁신주도팀 신규팀원",
-      "region": "제주",
-      "place": "제주 제주시",
-      "career": "경력무관 · 계약직",
-      "newbie": true,
-      "deadline": "2026-11-28",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55428236",
-      "site": "사람인"
-    },
-    {
-      "company": "플랜베리",
-      "title": "[행사/축제/전시/이벤트] 기획 및 운영 정규직 채용",
-      "region": "경기",
-      "place": "경기 남양주시",
-      "career": "신입·경력 · 정규직",
-      "newbie": true,
-      "deadline": "2026-11-28",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55434069",
-      "site": "사람인"
-    },
     {
       "company": "(사)파주출판문화정보국가산업단지입주기업체협의회",
       "title": "파주출판도시 입주기업체협의회 홍보 및 문화사업 운영 경력직",
@@ -668,6 +524,18 @@
       "site": "잡코리아"
     },
     {
+      "company": "이알플러스",
+      "title": "[BTL Marketing & Mice] 2027 신입 및 경력 공개채용",
+      "region": "서울",
+      "place": "서울 강남구",
+      "career": "신입·경력 · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2026-12-13",
+      "pay": "회사내규에 따름",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50410775",
+      "site": "잡코리아"
+    },
+    {
       "company": "테스인터내셔널",
       "title": "국제회의 기획 업무 신입 및 경력",
       "region": "서울",
@@ -1056,6 +924,18 @@
       "site": "잡코리아"
     },
     {
+      "company": "(주)마이스풀",
+      "title": "MICE사업 및 박람회(대한민국라면박람회 등) 담당자 모집",
+      "region": "대전",
+      "place": "대전 중구 계룡로 778",
+      "career": "경력 1~15년 · 정규직(수습 3개월)",
+      "newbie": false,
+      "deadline": "2026-12-27",
+      "pay": "월급 300만원 이상",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55687084",
+      "site": "사람인"
+    },
+    {
       "company": "2027 서울 세계청년대회 조직위원회",
       "title": "2027 서울 세계청년대회 조직위원회 직원 상시채용",
       "region": "서울",
@@ -1113,6 +993,30 @@
       "deadline": "2027-01-15",
       "pay": "",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55582194",
+      "site": "사람인"
+    },
+    {
+      "company": "㈜제이피앤씨",
+      "title": "MICE/학술대회 기획자(PCO) 채용",
+      "region": "서울",
+      "place": "서울 중구",
+      "career": "경력무관 · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2027-01-22",
+      "pay": "면접 후 결정",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50420987",
+      "site": "잡코리아"
+    },
+    {
+      "company": "플랜디오",
+      "title": "[행사기획] 의학학술대회(PCO) 기획 및 운영",
+      "region": "서울",
+      "place": "서울 강서구 마곡중앙6로 11",
+      "career": "경력무관(신입포함) · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-25",
+      "pay": "연봉 3,300만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55681394",
       "site": "사람인"
     },
     {
@@ -1305,6 +1209,18 @@
       "deadline": "상시",
       "pay": "",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55388062",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)풀문",
+      "title": "행사기획자 모집 (입찰·제안·현장운영)",
+      "region": "제주",
+      "place": "제주 제주시 남녕로 40",
+      "career": "신입·경력 2년↑ · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "상시채용",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55693464",
       "site": "사람인"
     }
   ]
