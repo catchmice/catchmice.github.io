@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "title": "제5회 국민일보 아르브뤼미술상 코디네이터 모집",
+      "org": "국민일보",
+      "kind": "스태프·운영요원",
+      "event": "제5회 국민일보 아르브뤼미술상 전시 운영·개막식·라운드테이블",
+      "region": "서울",
+      "period": "10:30~18:00 (전시 운영)",
+      "deadline": "2026-12-03",
+      "pay": "공고 확인",
+      "url": "https://www.artistground.co.kr/jobs/mvQuDpL5AL",
+      "src": "아티스트그라운드"
+    },
+    {
+      "title": "2027 울산옹기축제 주민기획단 옹해야 4기 모집",
+      "org": "울주문화재단",
+      "kind": "서포터즈·기자단",
+      "event": "2027 울산옹기축제 서포터즈·굿즈·SNS 홍보",
+      "region": "울산",
+      "period": "2026.12 ~ 축제 기간",
+      "deadline": "2026-12-04",
+      "pay": "활동 지원",
+      "url": "https://www.yna.co.kr/view/AKR20261127097800057",
+      "src": "연합뉴스"
+    },
+    {
+      "title": "서울숲 씨어터 하우스 스태프 모집",
+      "org": "서울숲 씨어터",
+      "kind": "스태프·운영요원",
+      "event": "공연장 관객 안내 및 수표·검표 운영 지원",
+      "region": "서울",
+      "period": "3~6개월 협의",
+      "deadline": "채용시 마감",
+      "pay": "시급 10,320원 (주휴별도)",
+      "url": "https://firstdot.co.kr/news/index.php?section=10930",
+      "src": "퍼스트닷"
+    },
     {
       "title": "KT&G 상상마당 서포터즈 The B 23기 모집",
       "org": "KT&G 상상마당",
@@ -72,30 +108,6 @@
       "pay": "활동인증서·단체복·우수자 표창",
       "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1337628",
       "src": "인천일보"
-    },
-    {
-      "title": "기술사업실 전시회 운영 보조 채용",
-      "org": "한국전자기술연구원",
-      "kind": "스태프·운영요원",
-      "event": "기술사업실 전시회 운영 보조",
-      "region": "경기 성남",
-      "period": "파견직",
-      "deadline": "2026-12-01",
-      "pay": "회사 내규",
-      "url": "https://blousea-87.tistory.com/27782",
-      "src": "아이비커리어"
-    },
-    {
-      "title": "샤롯데씨어터 공연장 하우스 안내원 모집",
-      "org": "롯데컬처웍스",
-      "kind": "스태프·운영요원",
-      "event": "샤롯데씨어터 공연 안내",
-      "region": "서울 송파",
-      "period": "장기(주 4~5일)",
-      "deadline": "2026-12-01",
-      "pay": "시급 10,320원",
-      "url": "https://www.momo365.net/Recruit?ViewType=view&seq=29031",
-      "src": "모모365"
     },
     {
       "title": "2027~2028 서울국제정원박람회 조직위원 공개모집",
@@ -240,18 +252,6 @@
       "pay": "단체복 · 응원용품 · 활동인증서",
       "url": "https://www.kyeonggi.com/article/20261123580234",
       "src": "경기일보"
-    },
-    {
-      "title": "김해서부문화센터 기간제 노동자(전시 운영보조) 채용",
-      "org": "(재)김해문화관광재단",
-      "kind": "스태프·운영요원",
-      "event": "김해서부문화센터 전시 운영",
-      "region": "경남",
-      "period": "김해서부문화센터 전시 운영보조 (공고문 참고)",
-      "deadline": "2026-12-01",
-      "pay": "공고문 참고",
-      "url": "https://www.gimhae.go.kr/03360/00023/00031.web?amode=view&not_ancmt_mgt_no=111488&section=05",
-      "src": "김해시 공고"
     }
   ]
 }

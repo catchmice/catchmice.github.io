@@ -2,6 +2,78 @@
   "updated": "2026-12-02",
   "items": [
     {
+      "company": "마인즈그라운드(주)",
+      "title": "MICE 사업부 PM 채용",
+      "region": "서울",
+      "place": "서울 서초구",
+      "career": "경력 5년↑ · 정규직",
+      "newbie": false,
+      "deadline": "2026-12-31",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55722869",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)더마이스터",
+      "title": "더마이스터에서 국제회의/행사기획을 함께할 분을 찾습니다",
+      "region": "대전",
+      "place": "대전 유성구",
+      "career": "경력무관(신입포함) · 정규직·계약직",
+      "newbie": true,
+      "deadline": "2026-12-31",
+      "pay": "연봉 3,000만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55722628",
+      "site": "사람인"
+    },
+    {
+      "company": "(유)대현아이앤이",
+      "title": "2026년 전시기획, 행사기획 및 운영/ 제안서 작성 행사 운영",
+      "region": "서울",
+      "place": "서울 금천구",
+      "career": "경력 1년↑ · 정규직",
+      "newbie": false,
+      "deadline": "2026-12-31",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55717499",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)수원메쎄",
+      "title": "[주식회사 수원메쎄] 전시운영 영업 담당자 채용공고",
+      "region": "경기",
+      "place": "경기 수원시 권선구",
+      "career": "신입·경력 1~10년 · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-22",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55716666",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)메쎄이상",
+      "title": "[수원메쎄] 전시영업 및 운영 채용",
+      "region": "경기",
+      "place": "경기 수원시 권선구",
+      "career": "경력무관(신입포함) · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-22",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55717517",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)현대드림투어",
+      "title": "2027년 정규직 신입사원 채용(행사컨설턴트-마이스)",
+      "region": "서울",
+      "place": "서울 서대문구",
+      "career": "신입 · 정규직 (국외여행인솔자 필수)",
+      "newbie": true,
+      "deadline": "2026-12-06",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55715041",
+      "site": "사람인"
+    },
+    {
       "company": "공감을더하다",
       "title": "입주박람회 주관사/전시 컨벤션 행사 기획 업무",
       "region": "서울",
