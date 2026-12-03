@@ -1,66 +1,6 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
-    {
-      "company": "다이버스",
-      "title": "[축제/팝업/MICE/BTL] 문화기획 PM",
-      "region": "서울",
-      "place": "서울 강동구",
-      "career": "신입·경력 2년↑ · 정규직·계약직(전환가능)",
-      "newbie": true,
-      "deadline": "2026-12-03",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55201348",
-      "site": "사람인"
-    },
-    {
-      "company": "디오씨씨",
-      "title": "이벤트·전시· 컨벤션 기획 경력직 채용",
-      "region": "서울",
-      "place": "서울 서초구",
-      "career": "경력2년↑ · 정규직",
-      "newbie": false,
-      "deadline": "2026-12-03",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55470262",
-      "site": "사람인"
-    },
-    {
-      "company": "아이테르 범일가옥",
-      "title": "전시기획 매니저 모집",
-      "region": "부산",
-      "place": "부산 동구",
-      "career": "경력무관 · 파트·기간제",
-      "newbie": true,
-      "deadline": "2026-12-03",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55473880",
-      "site": "사람인"
-    },
-    {
-      "company": "이디아",
-      "title": "전시, 컨벤션 , 프로모션, 교육 기획자 신입 및 경력자 모집",
-      "region": "경남",
-      "place": "경남 창원시 의창구",
-      "career": "신입·경력 · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-03",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55467885",
-      "site": "사람인"
-    },
-    {
-      "company": "투어링스",
-      "title": "골프전문여행사 MICE /골프여행 수배, 운영 상담 직원 모집",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "경력1년↑ · 정규직",
-      "newbie": false,
-      "deadline": "2026-12-03",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55465547",
-      "site": "사람인"
-    },
     {
       "company": "기르",
       "title": "[기르] MICE, 오프라인 행사 기획·운영 담당 매니저 채용",
@@ -487,6 +427,18 @@
       "added": "2026-11-20"
     },
     {
+      "company": "케이에듀테크",
+      "title": "[MICE 행사, 운영] MICE 사업팀 신입 채용",
+      "region": "서울",
+      "place": "서울 서초구",
+      "career": "경력무관(신입포함) · 정규직·계약직",
+      "newbie": true,
+      "deadline": "2026-12-16",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55730447",
+      "site": "사람인"
+    },
+    {
       "company": "투앰",
       "title": "[MICE/PCO] MICE기획팀 경력직 모집",
       "region": "부산",
@@ -873,6 +825,30 @@
       "site": "K-MICE 채용게시판"
     },
     {
+      "company": "네오다임",
+      "title": "[글로벌IT기업 마케팅 대행사] 마케팅 기획자 채용",
+      "region": "서울",
+      "place": "서울 서초구",
+      "career": "신입·경력(년수무관) · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-31",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55730824",
+      "site": "사람인"
+    },
+    {
+      "company": "네이처앤드피플",
+      "title": "네이처앤드피플 MICE 및 국제개발협력(ODA) 분야 신입/경력 채용",
+      "region": "강원",
+      "place": "강원 춘천시",
+      "career": "경력무관(신입포함) · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-31",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55732161",
+      "site": "사람인"
+    },
+    {
       "company": "마인즈그라운드(주)",
       "title": "MICE 사업부 PM 채용",
       "region": "서울",
@@ -978,6 +954,18 @@
       "deadline": "2027-01-29",
       "pay": "",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55702501",
+      "site": "사람인"
+    },
+    {
+      "company": "더퀘스천",
+      "title": "2027년 신입/경력 공개채용 (행사기획 부문)",
+      "region": "서울",
+      "place": "서울 강남구",
+      "career": "경력무관 · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-31",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55733496",
       "site": "사람인"
     },
     {
@@ -1197,66 +1185,6 @@
       "site": "사람인"
     },
     {
-      "company": "이스터마케팅서비스(주)",
-      "title": "MICE-프로모션, 국제회의, 행사기획, 컨벤션 정기채용 (신입)",
-      "region": "서울",
-      "place": "서울 중구",
-      "career": "신입 · 정규직",
-      "newbie": true,
-      "deadline": "상시채용",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55702910",
-      "site": "사람인"
-    },
-    {
-      "company": "더퀘스천",
-      "title": "2027년 신입/경력 공개채용 (행사기획 부문)",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "경력무관 · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-31",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55733496",
-      "site": "사람인"
-    },
-    {
-      "company": "네오다임",
-      "title": "[글로벌IT기업 마케팅 대행사] 마케팅 기획자 채용",
-      "region": "서울",
-      "place": "서울 서초구",
-      "career": "신입·경력(년수무관) · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-31",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55730824",
-      "site": "사람인"
-    },
-    {
-      "company": "케이에듀테크",
-      "title": "[MICE 행사, 운영] MICE 사업팀 신입 채용",
-      "region": "서울",
-      "place": "서울 서초구",
-      "career": "경력무관(신입포함) · 정규직·계약직",
-      "newbie": true,
-      "deadline": "2026-12-16",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55730447",
-      "site": "사람인"
-    },
-    {
-      "company": "네이처앤드피플",
-      "title": "네이처앤드피플 MICE 및 국제개발협력(ODA) 분야 신입/경력 채용",
-      "region": "강원",
-      "place": "강원 춘천시",
-      "career": "경력무관(신입포함) · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-31",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55732161",
-      "site": "사람인"
-    },
-    {
       "company": "덱스코",
       "title": "[국제회의, 전시, 이벤트] 기획 및 제안서 전문 인재 모집",
       "region": "대구",
@@ -1266,6 +1194,18 @@
       "deadline": "채용시",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55732251",
+      "site": "사람인"
+    },
+    {
+      "company": "이스터마케팅서비스(주)",
+      "title": "MICE-프로모션, 국제회의, 행사기획, 컨벤션 정기채용 (신입)",
+      "region": "서울",
+      "place": "서울 중구",
+      "career": "신입 · 정규직",
+      "newbie": true,
+      "deadline": "상시채용",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55702910",
       "site": "사람인"
     }
   ]
