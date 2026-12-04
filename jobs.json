@@ -1207,6 +1207,66 @@
       "pay": "",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55702910",
       "site": "사람인"
+    },
+    {
+      "company": "(주)마이스유",
+      "title": "(주)마이스유 박람회 함께할 신입/경력직 채용",
+      "region": "대전",
+      "place": "대전 유성구",
+      "career": "경력무관(신입포함) · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-18",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55747136",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)마이스팩토리",
+      "title": "기업행사 운영 및 영업 담당자 모집 (MICE·이벤트)",
+      "region": "경기",
+      "place": "경기 고양시 덕양구",
+      "career": "신입·경력(년수무관) · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-02",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55743508",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)유니원커뮤니케이션즈",
+      "title": "(주)유니원커뮤니케이션즈 MICE부문 경력직 채용",
+      "region": "서울",
+      "place": "서울 서초구",
+      "career": "경력 · 정규직",
+      "newbie": false,
+      "deadline": "2027-01-03",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55746071",
+      "site": "사람인"
+    },
+    {
+      "company": "주식회사굿미디어",
+      "title": "공공 분야 PR AE / 온라인 콘텐츠 / 공공행사,BTL,MICE",
+      "region": "서울",
+      "place": "서울 종로구",
+      "career": "경력 2년↑ · 정규직",
+      "newbie": false,
+      "deadline": "2027-01-02",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55746663",
+      "site": "사람인"
+    },
+    {
+      "company": "(재)남해군관광문화재단",
+      "title": "정규직 5급(관광·문화 기획·운영·홍보) 공개채용",
+      "region": "경남",
+      "place": "경남 남해군",
+      "career": "경력 1년↑ · 정규직",
+      "newbie": false,
+      "deadline": "2026-12-18",
+      "pay": "연봉 2,529만~5,059만 원",
+      "url": "https://www.namhaetour.org/01254/01256.web?amode=view&gcode=1002&idx=1204",
+      "site": "남해군관광문화재단"
     }
   ]
 }
