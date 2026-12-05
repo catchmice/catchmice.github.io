@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
+    {
+      "title": "《제26회 송은미술대상전》 12/20(일) 일일 지킴이 모집",
+      "org": "송은문화재단",
+      "kind": "스태프·운영요원",
+      "event": "제26회 송은미술대상전",
+      "region": "서울",
+      "period": "2026-12-20",
+      "deadline": "2026-12-08",
+      "pay": "재단 기준",
+      "url": "https://artnet.kr/p/part-time-job/83",
+      "src": "아트넷"
+    },
+    {
+      "title": "2026 상반기 대학생 인턴 모집 (국제포럼, 푸드페스티벌)",
+      "org": "TV CHOSUN",
+      "kind": "스태프·운영요원",
+      "event": "TV CHOSUN 국제포럼·서울 푸드페스티벌",
+      "region": "서울",
+      "period": "2026 상반기",
+      "deadline": "2027-01-03",
+      "pay": "월 224만원",
+      "url": "https://zighang.com/recruitment/e2984dd4-d7e6-4591-9aaf-96a3537408da",
+      "src": "직행"
+    },
     {
       "title": "토당청소년수련관 문화예술서포터즈 모집",
       "org": "고양시청소년재단",
@@ -60,18 +84,6 @@
       "pay": "소정의 실비·석식·봉사실적",
       "url": "https://dpa.mokpo.ac.kr/bbs/dpa/327/287680/artclView.do",
       "src": "ACC 운영사무국"
-    },
-    {
-      "title": "2027 울산옹기축제 주민기획단 옹해야 4기 모집",
-      "org": "울주문화재단",
-      "kind": "서포터즈·기자단",
-      "event": "2027 울산옹기축제 서포터즈·굿즈·SNS 홍보",
-      "region": "울산",
-      "period": "2026.12 ~ 축제 기간",
-      "deadline": "2026-12-04",
-      "pay": "활동 지원",
-      "url": "https://www.yna.co.kr/view/AKR20261127097800057",
-      "src": "연합뉴스"
     },
     {
       "title": "서울숲 씨어터 하우스 스태프 모집",
@@ -228,18 +240,6 @@
       "pay": "일급 100,000원 · 식사 제공",
       "url": "https://www.alba.co.kr/job/Detail?adid=148292590",
       "src": "알바천국"
-    },
-    {
-      "title": "응급의료 토크콘서트 서포터즈 모집",
-      "org": "리브위드",
-      "kind": "서포터즈·기자단",
-      "event": "응급의료 토크콘서트",
-      "region": "광주",
-      "period": "12/5 09:30~17:30 · 광주시청 (부스·안내·질서 관리)",
-      "deadline": "2026-12-04",
-      "pay": "1365 봉사시간 · 참여 인증서 · 점심",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040110001&str_no=202611090030",
-      "src": "콘테스트코리아"
     },
     {
       "title": "2026 전세대 희망나눔축제 크루 모집",
