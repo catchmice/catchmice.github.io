@@ -1,115 +1,6 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
-    {
-      "company": "(주)현대드림투어",
-      "title": "2027년 정규직 신입사원 채용(행사컨설턴트-마이스)",
-      "region": "서울",
-      "place": "서울 서대문구",
-      "career": "신입 · 정규직 (국외여행인솔자 필수)",
-      "newbie": true,
-      "deadline": "2026-12-06",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55715041",
-      "site": "사람인"
-    },
-    {
-      "company": "마이스피플",
-      "title": "전시·컨벤션·국제회의 기획 및 운영 실무 직원 채용",
-      "region": "기타",
-      "place": "경남 창원시",
-      "career": "경력무관 · 계약직(12개월)",
-      "newbie": true,
-      "deadline": "2026-12-06",
-      "pay": "연봉 2,600만원 이상",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50317857",
-      "site": "잡코리아",
-      "added": "2026-11-18"
-    },
-    {
-      "company": "센타투어",
-      "title": "국내사업부 여행사 모집공고(국내 / OP / 행사진행 및 기획)",
-      "region": "서울",
-      "place": "서울 강서구",
-      "career": "경력무관 · 정규직·인턴직",
-      "newbie": true,
-      "deadline": "2026-12-06",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55709824",
-      "site": "사람인"
-    },
-    {
-      "company": "스타원코퍼레이션",
-      "title": "[팬플리] K-POP 행사(사인회 등)관리 및 기획 운영",
-      "region": "경기",
-      "place": "경기 안양시 만안구",
-      "career": "신입·경력 · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-06",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55480006",
-      "site": "사람인"
-    },
-    {
-      "company": "아이파트너스코리아",
-      "title": "마케팅[AE/PCO/ MICE ] 경력 채용",
-      "region": "서울",
-      "place": "서울 성동구",
-      "career": "경력3년↑ · 정규직",
-      "newbie": false,
-      "deadline": "2026-12-06",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55219675",
-      "site": "사람인"
-    },
-    {
-      "company": "위즈엘",
-      "title": "[국제회의/PCO/ MICE ] (주)위즈엘 경력 정규직(5년이상)",
-      "region": "서울",
-      "place": "서울 관악구",
-      "career": "경력 5~10년 · 정규직",
-      "newbie": false,
-      "deadline": "2026-12-06",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55504896",
-      "site": "사람인"
-    },
-    {
-      "company": "위즈엘",
-      "title": "[기념식/문화행사/ MICE ] (주)위즈엘 정규직[경력/PM]",
-      "region": "서울",
-      "place": "서울 관악구",
-      "career": "신입·경력 · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-06",
-      "pay": "5,000만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55504923",
-      "site": "사람인"
-    },
-    {
-      "company": "케이온",
-      "title": "국내 및 국제 학술대회 이벤트 기획·실행 및 운영 신입 채용",
-      "region": "서울",
-      "place": "서울 강서구",
-      "career": "신입 · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-06",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55647794",
-      "site": "사람인"
-    },
-    {
-      "company": "필더필",
-      "title": "컬처 프로젝트 PM 기획자 채용 ( MICE )",
-      "region": "서울",
-      "place": "서울 마포구",
-      "career": "경력 2~20년 · 정규직·계약직",
-      "newbie": false,
-      "deadline": "2026-12-06",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55509004",
-      "site": "사람인"
-    },
     {
       "company": "(재)남양주문화재단",
       "title": "2027년 제1회 남양주문화재단 정규직 채용 공고 (경영기획·어린이비전센터)",
@@ -147,6 +38,54 @@
       "site": "잡코리아"
     },
     {
+      "company": "라이즈원",
+      "title": "B2B 마케팅·기업행사 기획 및 운영 PM 신입 채용",
+      "region": "서울",
+      "place": "서울 노원구",
+      "career": "신입 · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-08",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55524276",
+      "site": "사람인"
+    },
+    {
+      "company": "리뉴피플",
+      "title": "전시기획 AE 부문 3년이상 급모집",
+      "region": "서울",
+      "place": "서울 강남구",
+      "career": "경력 3~10년 · 정규직",
+      "newbie": false,
+      "deadline": "2026-12-08",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55687867",
+      "site": "사람인"
+    },
+    {
+      "company": "이스트원",
+      "title": "B2B 마케팅·기업행사 기획 및 운영 PM 신입 채용",
+      "region": "서울",
+      "place": "서울 광진구",
+      "career": "신입 · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-08",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55524248",
+      "site": "사람인"
+    },
+    {
+      "company": "코리아휴먼리소시스",
+      "title": "BTL 행사 기획 및 운영 경력 3-10년 채용 [행사 관련기업]",
+      "region": "서울",
+      "place": "서울 마포구",
+      "career": "경력 3~10년 · 정규직",
+      "newbie": false,
+      "deadline": "2026-12-08",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55694600",
+      "site": "사람인"
+    },
+    {
       "company": "(주)엠서클",
       "title": "[엠서클] 닥터빌 컨퍼런스 기획 및 운영",
       "region": "서울",
@@ -172,6 +111,42 @@
       "added": "2026-11-19"
     },
     {
+      "company": "넥슨스페이스",
+      "title": "넥슨뮤지엄 전시 콘텐츠 기획 및 소장품 관리 담당자 채용",
+      "region": "제주",
+      "place": "제주 제주시",
+      "career": "신입·경력 · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-09",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55598037",
+      "site": "사람인"
+    },
+    {
+      "company": "더캔버스웍스",
+      "title": "BX 전시 콘텐츠 및 영상 기획 및 PM 채용 (신입,경력)",
+      "region": "서울",
+      "place": "서울 강남구",
+      "career": "신입·경력 · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-09",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55517672",
+      "site": "사람인"
+    },
+    {
+      "company": "동아기획",
+      "title": "종합디자인회사 [전시·공간기획 PM] 모집(경력)",
+      "region": "부산",
+      "place": "부산 사하구",
+      "career": "경력3년↑ · 정규직",
+      "newbie": false,
+      "deadline": "2026-12-09",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55515796",
+      "site": "사람인"
+    },
+    {
       "company": "셈프레앤",
       "title": "[컨벤션/심포지엄/학회] PCO기획자 신입 및 경력 모집",
       "region": "서울",
@@ -181,6 +156,18 @@
       "deadline": "2026-12-09",
       "pay": "",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55519506",
+      "site": "사람인"
+    },
+    {
+      "company": "에스앤가든",
+      "title": "[스누피가든] 테마파크 전시 공간 컨텐츠 기획[제주]",
+      "region": "제주",
+      "place": "제주 제주시",
+      "career": "신입·경력 · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-09",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55518185",
       "site": "사람인"
     },
     {
@@ -231,6 +218,18 @@
       "pay": "연봉 3,000~5,000만원",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50353799",
       "site": "잡코리아"
+    },
+    {
+      "company": "(재)시흥시인재양성재단",
+      "title": "2026년 제4회 직원 공개채용 (사업관리 · 일반직 6급 주임)",
+      "region": "경기",
+      "place": "경기 시흥시",
+      "career": "신입·경력 · 일반정규직",
+      "newbie": true,
+      "deadline": "2026-12-13",
+      "pay": "연봉 3,000만 원 이상",
+      "url": "https://www.shinjae.or.kr/51/351",
+      "site": "공식"
     },
     {
       "company": "A.Ludens",
@@ -1207,18 +1206,6 @@
       "pay": "",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55702910",
       "site": "사람인"
-    },
-    {
-      "company": "(재)시흥시인재양성재단",
-      "title": "2026년 제4회 직원 공개채용 (사업관리 · 일반직 6급 주임)",
-      "region": "경기",
-      "place": "경기 시흥시",
-      "career": "신입·경력 · 일반정규직",
-      "newbie": true,
-      "deadline": "2026-12-13",
-      "pay": "연봉 3,000만 원 이상",
-      "url": "https://www.shinjae.or.kr/51/351",
-      "site": "공식"
     }
   ]
 }
