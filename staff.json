@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
+    {
+      "title": "제16회 서울국제조각페스타 서포터즈 2기 모집",
+      "org": "(사)한국조각가협회",
+      "kind": "서포터즈·기자단",
+      "event": "제16회 서울국제조각페스타 (코엑스 C홀)",
+      "region": "서울",
+      "period": "2027-01-28 ~ 2027-01-31",
+      "deadline": "2026-12-20",
+      "pay": "활동증명서·전시초대권",
+      "url": "https://www.culturegb.com/news/view.php?idx=2741",
+      "src": "컬처GB신문"
+    },
+    {
+      "title": "[Art G 2026] 2026 아트글로벌&경남 스태프 모집",
+      "org": "(주)흥인코퍼레이션",
+      "kind": "스태프·운영요원",
+      "event": "2026 아트글로벌&경남 (창원컨벤션센터 CECO)",
+      "region": "경남",
+      "period": "2026-12-16 ~ 2026-12-20",
+      "deadline": "상시모집",
+      "pay": "시급 10,320원",
+      "url": "https://www.albamon.com/jobs/detail/120641217",
+      "src": "알바몬"
+    },
+    {
+      "title": "마이아트뮤지엄 원그로브점 2기 전시 서포터즈 모집",
+      "org": "마이아트뮤지엄 원그로브",
+      "kind": "서포터즈·기자단",
+      "event": "헌트 슬로넴 특별전: 헌토피아",
+      "region": "서울",
+      "period": "2026-12-21 ~ 2027-02-28",
+      "deadline": "2026-12-18",
+      "pay": "무료입장·할인·수료증",
+      "url": "https://www.univ20.com/Community/Detail/2504",
+      "src": "대학내일"
+    },
     {
       "title": "《제26회 송은미술대상전》 12/20(일) 일일 지킴이 모집",
       "org": "송은문화재단",
@@ -240,18 +276,6 @@
       "pay": "1365 봉사 6시간(예정) · 참여증서",
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&Txt_bcode=040210001&str_no=202611170032",
       "src": "콘테스트코리아"
-    },
-    {
-      "title": "BOLD SEOUL 2026 대학생 서포터즈 모집",
-      "org": "BOLD SEOUL 운영사무국",
-      "kind": "서포터즈·기자단",
-      "event": "BOLD SEOUL 2026 (역삼 과학기술컨벤션센터)",
-      "region": "서울",
-      "period": "12/15 09:00~18:00 (콘텐츠팀은 11/30~12/10 사전 제작)",
-      "deadline": "2026-12-06",
-      "pay": "수료증 · 단체복 · 식사 · 컨퍼런스 참관",
-      "url": "https://www.mju.ac.kr/bbs/mjuresearch/1451/237345/artclView.do",
-      "src": "명지대 공지"
     },
     {
       "title": "2027 경기도종합체육대회 시민서포터즈 모집",
