@@ -1,186 +1,6 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
-    {
-      "company": "(주)스펙토리",
-      "title": "[신입 및 경력] 공공행사/문화행사/공공홍보 기획자",
-      "region": "서울",
-      "place": "서울 송파구 (송파나루역)",
-      "career": "신입 · 경력무관 · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-06",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774736",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)마음담아",
-      "title": "캠프/공공기관 행사 운영지원 채용",
-      "region": "경기",
-      "place": "경기 하남시 미사강변",
-      "career": "경력무관(신입포함) · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-06",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55770978",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)포부커뮤니케이션",
-      "title": "[행사기획] 행사기획 및 운영 담당 채용(신입)",
-      "region": "서울",
-      "place": "서울 강남구 (신사역)",
-      "career": "경력무관 · 경력 1~3년 · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-06",
-      "pay": "2,800만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55770939",
-      "site": "사람인"
-    },
-    {
-      "company": "주식회사 토군",
-      "title": "문화행사 분야 기획자(신입) 모집",
-      "region": "서울",
-      "place": "서울 송파구 (문정역)",
-      "career": "경력무관(신입포함) · 정규직",
-      "newbie": true,
-      "deadline": "채용시",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773072",
-      "site": "사람인"
-    },
-    {
-      "company": "(재)파주문화재단",
-      "title": "2026년 제5차 직원채용 공고 (일반직 5명)",
-      "region": "경기",
-      "place": "경기 파주시",
-      "career": "신입 · 경력 · 일반정규직",
-      "newbie": true,
-      "deadline": "2026-12-17",
-      "pay": "3,000만원↑",
-      "url": "https://pajucf.careerlink.kr/",
-      "site": "파주문화재단"
-    },
-    {
-      "company": "(재)광명문화재단",
-      "title": "2026년 제5회 직원 공개채용 (9명)",
-      "region": "경기",
-      "place": "경기 광명시",
-      "career": "신입 · 경력 · 일반정규직",
-      "newbie": true,
-      "deadline": "2026-12-17",
-      "pay": "3,200만원↑",
-      "url": "https://gmcf.incruit.com/",
-      "site": "광명문화재단"
-    },
-    {
-      "company": "(재)제천문화관광재단",
-      "title": "2026년도 제4차 직원 채용 공고",
-      "region": "충북",
-      "place": "충북 제천시",
-      "career": "신입 · 경력 · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-18",
-      "pay": "",
-      "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?empyear=2026&ypEntId=B000780&entSeq=000013",
-      "site": "클린아이"
-    },
-    {
-      "company": "제이쓰리컴퍼니",
-      "title": "[기획팀 모집] 행사 프로젝트 기획자 (MICE, 기업행사 등)",
-      "region": "강원",
-      "place": "강원 원주시",
-      "career": "경력무관(신입포함) · 정규직",
-      "newbie": true,
-      "deadline": "채용시",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55770498",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)어드민",
-      "title": "광주전남 MICE 기획사 기획자 채용",
-      "region": "전남",
-      "place": "전남 나주시",
-      "career": "경력무관 · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-06",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772658",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)컬쳐원",
-      "title": "공공기관/기업/브랜드 문화사업 기획/운영 분야 경력 직원 채용",
-      "region": "서울",
-      "place": "서울 서초구 (내방역)",
-      "career": "경력 2~5년 · 정규직",
-      "newbie": false,
-      "deadline": "2027-01-06",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774431",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)비케이미디어",
-      "title": "Convention Planner(국제회의, 전시) 채용 공고",
-      "region": "부산",
-      "place": "부산 해운대구 · 서울 서초구",
-      "career": "신입 · 경력 1년↑ · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-10",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763701",
-      "site": "사람인"
-    },
-    {
-      "company": "라이즈원",
-      "title": "B2B 마케팅·기업행사 기획 및 운영 PM 신입 채용",
-      "region": "서울",
-      "place": "서울 노원구",
-      "career": "신입 · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-08",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55524276",
-      "site": "사람인"
-    },
-    {
-      "company": "리뉴피플",
-      "title": "전시기획 AE 부문 3년이상 급모집",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "경력 3~10년 · 정규직",
-      "newbie": false,
-      "deadline": "2026-12-08",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55687867",
-      "site": "사람인"
-    },
-    {
-      "company": "이스트원",
-      "title": "B2B 마케팅·기업행사 기획 및 운영 PM 신입 채용",
-      "region": "서울",
-      "place": "서울 광진구",
-      "career": "신입 · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-08",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55524248",
-      "site": "사람인"
-    },
-    {
-      "company": "코리아휴먼리소시스",
-      "title": "BTL 행사 기획 및 운영 경력 3-10년 채용 [행사 관련기업]",
-      "region": "서울",
-      "place": "서울 마포구",
-      "career": "경력 3~10년 · 정규직",
-      "newbie": false,
-      "deadline": "2026-12-08",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55694600",
-      "site": "사람인"
-    },
     {
       "company": "(주)엠서클",
       "title": "[엠서클] 닥터빌 컨퍼런스 기획 및 운영",
@@ -264,6 +84,18 @@
       "deadline": "2026-12-09",
       "pay": "",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55518185",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)비케이미디어",
+      "title": "Convention Planner(국제회의, 전시) 채용 공고",
+      "region": "부산",
+      "place": "부산 해운대구 · 서울 서초구",
+      "career": "신입 · 경력 1년↑ · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-10",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763701",
       "site": "사람인"
     },
     {
@@ -463,6 +295,30 @@
       "added": "2026-11-19"
     },
     {
+      "company": "(재)광명문화재단",
+      "title": "2026년 제5회 직원 공개채용 (9명)",
+      "region": "경기",
+      "place": "경기 광명시",
+      "career": "신입 · 경력 · 일반정규직",
+      "newbie": true,
+      "deadline": "2026-12-17",
+      "pay": "3,200만원↑",
+      "url": "https://gmcf.incruit.com/",
+      "site": "광명문화재단"
+    },
+    {
+      "company": "(재)파주문화재단",
+      "title": "2026년 제5차 직원채용 공고 (일반직 5명)",
+      "region": "경기",
+      "place": "경기 파주시",
+      "career": "신입 · 경력 · 일반정규직",
+      "newbie": true,
+      "deadline": "2026-12-17",
+      "pay": "3,000만원↑",
+      "url": "https://pajucf.careerlink.kr/",
+      "site": "파주문화재단"
+    },
+    {
       "company": "(사)한국신지식인협회",
       "title": "[중앙회] 2026년 하반기 대외협력(회원관리·주요 행사 기획)",
       "region": "서울",
@@ -485,6 +341,18 @@
       "pay": "연봉 2,529만~5,059만 원",
       "url": "https://www.namhaetour.org/01254/01256.web?amode=view&gcode=1002&idx=1204",
       "site": "남해군관광문화재단"
+    },
+    {
+      "company": "(재)제천문화관광재단",
+      "title": "2026년도 제4차 직원 채용 공고",
+      "region": "충북",
+      "place": "충북 제천시",
+      "career": "신입 · 경력 · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-18",
+      "pay": "",
+      "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?empyear=2026&ypEntId=B000780&entSeq=000013",
+      "site": "클린아이"
     },
     {
       "company": "(주)마이스유",
@@ -968,6 +836,66 @@
       "site": "잡코리아"
     },
     {
+      "company": "(주)마음담아",
+      "title": "캠프/공공기관 행사 운영지원 채용",
+      "region": "경기",
+      "place": "경기 하남시 미사강변",
+      "career": "경력무관(신입포함) · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-06",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55770978",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)스펙토리",
+      "title": "[신입 및 경력] 공공행사/문화행사/공공홍보 기획자",
+      "region": "서울",
+      "place": "서울 송파구 (송파나루역)",
+      "career": "신입 · 경력무관 · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-06",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774736",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)어드민",
+      "title": "광주전남 MICE 기획사 기획자 채용",
+      "region": "전남",
+      "place": "전남 나주시",
+      "career": "경력무관 · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-06",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55772658",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)컬쳐원",
+      "title": "공공기관/기업/브랜드 문화사업 기획/운영 분야 경력 직원 채용",
+      "region": "서울",
+      "place": "서울 서초구 (내방역)",
+      "career": "경력 2~5년 · 정규직",
+      "newbie": false,
+      "deadline": "2027-01-06",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774431",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)포부커뮤니케이션",
+      "title": "[행사기획] 행사기획 및 운영 담당 채용(신입)",
+      "region": "서울",
+      "place": "서울 강남구 (신사역)",
+      "career": "경력무관 · 경력 1~3년 · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-06",
+      "pay": "2,800만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55770939",
+      "site": "사람인"
+    },
+    {
       "company": "피아트",
       "title": "(경력무관) 행사기획 정규직",
       "region": "경북",
@@ -1301,6 +1229,30 @@
       "deadline": "상시채용",
       "pay": "",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55702910",
+      "site": "사람인"
+    },
+    {
+      "company": "제이쓰리컴퍼니",
+      "title": "[기획팀 모집] 행사 프로젝트 기획자 (MICE, 기업행사 등)",
+      "region": "강원",
+      "place": "강원 원주시",
+      "career": "경력무관(신입포함) · 정규직",
+      "newbie": true,
+      "deadline": "채용시",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55770498",
+      "site": "사람인"
+    },
+    {
+      "company": "주식회사 토군",
+      "title": "문화행사 분야 기획자(신입) 모집",
+      "region": "서울",
+      "place": "서울 송파구 (문정역)",
+      "career": "경력무관(신입포함) · 정규직",
+      "newbie": true,
+      "deadline": "채용시",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773072",
       "site": "사람인"
     }
   ]
