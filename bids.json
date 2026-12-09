@@ -1,6 +1,58 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
+    {
+      "title": "「제28대 중소기업중앙회장 후보자 공개 토론회」행사 대행",
+      "org": "중소기업중앙회",
+      "type": "행사대행",
+      "region": "서울",
+      "budget": "4,000만 원",
+      "posted": "2026-12-07",
+      "deadline": "2026-12-15",
+      "method": "협상에 의한 계약",
+      "no": "제2026-76호",
+      "url": "https://www.kbiz.or.kr/ko/contents/bbs/view.do?mnSeq=211&seq=164431",
+      "src": "중소기업중앙회"
+    },
+    {
+      "title": "제주 K-뷰티 해외 바이어 초청 수출 상담회 행사 기획·운영 용역",
+      "org": "(재)제주테크노파크",
+      "type": "국제회의",
+      "region": "제주",
+      "budget": "1억 8,156만 원",
+      "posted": "2026-12-08",
+      "deadline": "2026-12-22",
+      "method": "협상에 의한 계약",
+      "no": "R26BK01885468",
+      "url": "https://seoul.bid/bids/R26BK01885468",
+      "src": "나라장터"
+    },
+    {
+      "title": "나주 국제정원박람회 기본계획 및 타당성조사 용역",
+      "org": "전남 나주시",
+      "type": "전시·박람회",
+      "region": "전남",
+      "budget": "2억 원",
+      "posted": "2026-12-08",
+      "deadline": "2026-12-29",
+      "method": "협상에 의한 계약",
+      "no": "R26BK01886622",
+      "url": "https://seoul.bid/bids/R26BK01886622",
+      "src": "나라장터"
+    },
+    {
+      "title": "2028 충청남도 국제밤산업박람회 종합계획 수립용역",
+      "org": "재단법인충청남도국제밤산업박람회조직위원회",
+      "type": "전시·박람회",
+      "region": "충남",
+      "budget": "3억 원",
+      "posted": "2026-12-08",
+      "deadline": "2026-12-29",
+      "method": "협상에 의한 계약",
+      "no": "R26BK01886388",
+      "url": "https://nara.salusai.kr/notice/1116383",
+      "src": "나라장터"
+    },
     {
       "title": "2027년 상반기 서울대학교 이공계 채용박람회 행사 대행 용역",
       "org": "서울대학교 경력개발센터",
@@ -494,58 +546,6 @@
       "no": "R26BK01850100-000",
       "url": "https://bxbi.kr/bid/R26BK01850100-000",
       "src": "입찰BXBI(나라장터)"
-    },
-    {
-      "title": "(긴급) K-DEX 2026 창원공동관 설치 운영 용역",
-      "org": "창원산업진흥원",
-      "type": "부스·시설",
-      "region": "기타",
-      "budget": "배정예산 9,456만원",
-      "posted": "2026-11-20",
-      "deadline": "2026-12-01",
-      "method": "일반경쟁 · 협상에 의한 계약",
-      "no": "R26BK01846193-000",
-      "url": "https://www.sankun.com/bid-info/CCZG9oMxA7HxIEjxxl-q50aGzHkvrF4hzKBzbzU9m28",
-      "src": "산군(나라장터)"
-    },
-    {
-      "title": "2027 테크페어 행사기획 및 위탁 운영",
-      "org": "국립금오공과대학교산학협력단",
-      "type": "전시·박람회",
-      "region": "기타",
-      "budget": "배정예산 1억 9,981만원",
-      "posted": "2026-11-20",
-      "deadline": "2026-12-01",
-      "method": "제한경쟁 · 협상에 의한 계약",
-      "no": "R26BK01845744-000",
-      "url": "https://www.sankun.com/bid-info/PFkqsWE6PMyjozSWhI63hmfoaM6oqiCoE3amV9xTJdY",
-      "src": "산군(나라장터)"
-    },
-    {
-      "title": "CES 2027 USG공유대학2.0 단독관 부스운영 용역",
-      "org": "경상국립대학교",
-      "type": "부스·시설",
-      "region": "기타",
-      "budget": "배정예산 1억 5,000만원",
-      "posted": "2026-11-20",
-      "deadline": "2026-12-01",
-      "method": "제한경쟁 · 협상에 의한 계약",
-      "no": "R26BK01837823-000",
-      "url": "https://www.sankun.com/bid-info/BXYK4oFw1I7vLctja3OjQzpcFExBCSjshqIphFfrLFI",
-      "src": "산군(나라장터)"
-    },
-    {
-      "title": "국립중앙과학관 특별전 '몸의 착각, 낯선 감각' 전시대행용역",
-      "org": "국립중앙과학관",
-      "type": "전시·박람회",
-      "region": "대전",
-      "budget": "배정예산 2억 183만원",
-      "posted": "2026-11-20",
-      "deadline": "2026-12-01",
-      "method": "제한경쟁 · 협상에 의한 계약",
-      "no": "R26BK01844992-000",
-      "url": "https://www.sankun.com/bid-info/ADoICrPzxE5Qe4vlIRRUDjwkHHIWavO8BsfmVsFVUh4",
-      "src": "산군(나라장터)"
     },
     {
       "title": "DSK 2027 행사장 조성 대행 사업자 선정",
