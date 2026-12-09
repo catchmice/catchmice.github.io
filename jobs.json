@@ -1,91 +1,6 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
-    {
-      "company": "(주)엠서클",
-      "title": "[엠서클] 닥터빌 컨퍼런스 기획 및 운영",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "신입·경력 3년↑ · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-09",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55710592",
-      "site": "사람인"
-    },
-    {
-      "company": "경동기획",
-      "title": "전시, 행사, 컨벤션 기획자(PCO, PEO) 경력직 채용",
-      "region": "서울",
-      "place": "서울 도봉구",
-      "career": "경력5년↑ · 정규직",
-      "newbie": false,
-      "deadline": "2026-12-09",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55523315",
-      "site": "사람인",
-      "added": "2026-11-19"
-    },
-    {
-      "company": "넥슨스페이스",
-      "title": "넥슨뮤지엄 전시 콘텐츠 기획 및 소장품 관리 담당자 채용",
-      "region": "제주",
-      "place": "제주 제주시",
-      "career": "신입·경력 · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-09",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55598037",
-      "site": "사람인"
-    },
-    {
-      "company": "더캔버스웍스",
-      "title": "BX 전시 콘텐츠 및 영상 기획 및 PM 채용 (신입,경력)",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "신입·경력 · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-09",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55517672",
-      "site": "사람인"
-    },
-    {
-      "company": "동아기획",
-      "title": "종합디자인회사 [전시·공간기획 PM] 모집(경력)",
-      "region": "부산",
-      "place": "부산 사하구",
-      "career": "경력3년↑ · 정규직",
-      "newbie": false,
-      "deadline": "2026-12-09",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55515796",
-      "site": "사람인"
-    },
-    {
-      "company": "셈프레앤",
-      "title": "[컨벤션/심포지엄/학회] PCO기획자 신입 및 경력 모집",
-      "region": "서울",
-      "place": "서울 마포구",
-      "career": "신입·경력(년수무관) · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-09",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55519506",
-      "site": "사람인"
-    },
-    {
-      "company": "에스앤가든",
-      "title": "[스누피가든] 테마파크 전시 공간 컨텐츠 기획[제주]",
-      "region": "제주",
-      "place": "제주 제주시",
-      "career": "신입·경력 · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-09",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55518185",
-      "site": "사람인"
-    },
     {
       "company": "(주)비케이미디어",
       "title": "Convention Planner(국제회의, 전시) 채용 공고",
@@ -194,6 +109,18 @@
       "pay": "",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55564201",
       "site": "사람인"
+    },
+    {
+      "company": "(재)김해문화관광재단",
+      "title": "업무직 직원(10명) 공개채용 공고",
+      "region": "경남",
+      "place": "경남 김해시",
+      "career": "신입·경력 · 일반정규직",
+      "newbie": true,
+      "deadline": "2026-12-14",
+      "pay": "연 2,800만 원↑",
+      "url": "https://publicjoblog.tistory.com/13153",
+      "site": "클린아이"
     },
     {
       "company": "(재)한국정신문화재단",
@@ -317,6 +244,18 @@
       "pay": "3,000만원↑",
       "url": "https://pajucf.careerlink.kr/",
       "site": "파주문화재단"
+    },
+    {
+      "company": "강원문화재단",
+      "title": "평창대관령음악제운영실 채용공고(일반직, 기간제근로자)",
+      "region": "강원",
+      "place": "강원 춘천시",
+      "career": "일반직·기간제",
+      "newbie": true,
+      "deadline": "2026-12-17",
+      "pay": "",
+      "url": "https://mpyc.kr/kr/sub/news/notice.php?bid=1&idx=3112&mode=view&page=1&s_cate=%EA%B3%B5%EC%A7%80&s_keyword=&s_type=",
+      "site": "기관홈페이지"
     },
     {
       "company": "(사)한국신지식인협회",
@@ -896,6 +835,66 @@
       "site": "사람인"
     },
     {
+      "company": "(주)먼트마인드",
+      "title": "컨벤션/이벤트/행사 기획자 신입/경력직 채용",
+      "region": "서울",
+      "place": "서울 성동구",
+      "career": "신입·경력 2년↑ · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-07",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55787418",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)아이파트너스코리아",
+      "title": "마케팅[AE/PCO/MICE] 신입사원 채용",
+      "region": "서울",
+      "place": "서울 성동구",
+      "career": "신입 · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-07",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55784147",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)웰컴앤파트너스",
+      "title": "[신입/경력] 마케팅(MICE)팀 채용 (제약심포지엄/행사)",
+      "region": "서울",
+      "place": "서울 서초구",
+      "career": "경력무관 · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-07",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55782062",
+      "site": "사람인"
+    },
+    {
+      "company": "귀니따",
+      "title": "[전남인증청년기업] 귀니따 MICE 및 입찰 담당 채용 공고",
+      "region": "전남",
+      "place": "전남 순천시",
+      "career": "경력무관 · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-07",
+      "pay": "시급 10,320원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55783837",
+      "site": "사람인"
+    },
+    {
+      "company": "(사)한국수퍼마켓협동조합연합회",
+      "title": "유통사업 및 공동구매 업무 담당자 채용(주임급)",
+      "region": "서울",
+      "place": "서울 영등포구",
+      "career": "신입·경력 1~3년 · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-08",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55792407",
+      "site": "사람인"
+    },
+    {
       "company": "피아트",
       "title": "(경력무관) 행사기획 정규직",
       "region": "경북",
@@ -977,6 +976,18 @@
       "deadline": "2027-01-31",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55733496",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)커넥터즈",
+      "title": "[커넥터즈/PCO] 국제회의/컨벤션 기획 경력 모집",
+      "region": "서울",
+      "place": "서울 마포구",
+      "career": "경력 · 정규직",
+      "newbie": false,
+      "deadline": "2027-02-06",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55784067",
       "site": "사람인"
     },
     {
@@ -1254,102 +1265,6 @@
       "pay": "",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773072",
       "site": "사람인"
-    },
-    {
-      "company": "(주)먼트마인드",
-      "title": "컨벤션/이벤트/행사 기획자 신입/경력직 채용",
-      "region": "서울",
-      "place": "서울 성동구",
-      "career": "신입·경력 2년↑ · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-07",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55787418",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)아이파트너스코리아",
-      "title": "마케팅[AE/PCO/MICE] 신입사원 채용",
-      "region": "서울",
-      "place": "서울 성동구",
-      "career": "신입 · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-07",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55784147",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)커넥터즈",
-      "title": "[커넥터즈/PCO] 국제회의/컨벤션 기획 경력 모집",
-      "region": "서울",
-      "place": "서울 마포구",
-      "career": "경력 · 정규직",
-      "newbie": false,
-      "deadline": "2027-02-06",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55784067",
-      "site": "사람인"
-    },
-    {
-      "company": "귀니따",
-      "title": "[전남인증청년기업] 귀니따 MICE 및 입찰 담당 채용 공고",
-      "region": "전남",
-      "place": "전남 순천시",
-      "career": "경력무관 · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-07",
-      "pay": "시급 10,320원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55783837",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)웰컴앤파트너스",
-      "title": "[신입/경력] 마케팅(MICE)팀 채용 (제약심포지엄/행사)",
-      "region": "서울",
-      "place": "서울 서초구",
-      "career": "경력무관 · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-07",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55782062",
-      "site": "사람인"
-    },
-    {
-      "company": "(사)한국수퍼마켓협동조합연합회",
-      "title": "유통사업 및 공동구매 업무 담당자 채용(주임급)",
-      "region": "서울",
-      "place": "서울 영등포구",
-      "career": "신입·경력 1~3년 · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-08",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55792407",
-      "site": "사람인"
-    },
-    {
-      "company": "(재)김해문화관광재단",
-      "title": "업무직 직원(10명) 공개채용 공고",
-      "region": "경남",
-      "place": "경남 김해시",
-      "career": "신입·경력 · 일반정규직",
-      "newbie": true,
-      "deadline": "2026-12-14",
-      "pay": "연 2,800만 원↑",
-      "url": "https://publicjoblog.tistory.com/13153",
-      "site": "클린아이"
-    },
-    {
-      "company": "강원문화재단",
-      "title": "평창대관령음악제운영실 채용공고(일반직, 기간제근로자)",
-      "region": "강원",
-      "place": "강원 춘천시",
-      "career": "일반직·기간제",
-      "newbie": true,
-      "deadline": "2026-12-17",
-      "pay": "",
-      "url": "https://mpyc.kr/kr/sub/news/notice.php?bid=1&idx=3112&mode=view&page=1&s_cate=%EA%B3%B5%EC%A7%80&s_keyword=&s_type=",
-      "site": "기관홈페이지"
     }
   ]
 }
