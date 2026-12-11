@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "company": "(주)메쎄이상",
+      "title": "[메쎄이상] 전시회 마케터 채용",
+      "region": "서울",
+      "place": "서울 마포구",
+      "career": "신입·경력",
+      "newbie": true,
+      "deadline": "2026-12-18",
+      "pay": "회사내규",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55810408",
+      "site": "사람인"
+    },
+    {
+      "company": "주식회사이벤트린",
+      "title": "축제·행사·팝업스토어·MICE 기획자 채용",
+      "region": "대구",
+      "place": "대구 중구",
+      "career": "경력무관",
+      "newbie": true,
+      "deadline": "2027-01-09",
+      "pay": "회사내규",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809210",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)버니커뮤니케이션즈",
+      "title": "BTL 이벤트 프로모션 팝업 기획 등 PM채용",
+      "region": "서울",
+      "place": "서울 성동구",
+      "career": "경력 1년↑",
+      "newbie": false,
+      "deadline": "2027-01-09",
+      "pay": "회사내규",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806021",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)셈프레앤",
+      "title": "[컨벤션/심포지엄/학회] PCO기획자 신입 및 경력 모집",
+      "region": "서울",
+      "place": "서울 마포구",
+      "career": "경력무관",
+      "newbie": true,
+      "deadline": "2027-01-09",
+      "pay": "회사내규",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805774",
+      "site": "사람인"
+    },
     {
       "company": "(재)영덕문화관광재단",
       "title": "2026년 제8차 직원 채용 공고 (홍보·관광 사업 기획 및 운영)",
@@ -84,30 +132,6 @@
       "pay": "3,500~4,000만원",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798390",
       "site": "사람인"
-    },
-    {
-      "company": "(주)비케이미디어",
-      "title": "Convention Planner(국제회의, 전시) 채용 공고",
-      "region": "부산",
-      "place": "부산 해운대구 · 서울 서초구",
-      "career": "신입 · 경력 1년↑ · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-10",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763701",
-      "site": "사람인"
-    },
-    {
-      "company": "마이원",
-      "title": "[MICE/PCO] 2026하반기 신입사원 채용(국제회의·심포지엄·학술대회 기획)",
-      "region": "서울",
-      "place": "서울 성북구",
-      "career": "신입 · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-10",
-      "pay": "",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50338945",
-      "site": "잡코리아"
     },
     {
       "company": "블루맨그룹코리아",
