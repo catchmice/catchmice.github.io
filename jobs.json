@@ -1,163 +1,6 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
-    {
-      "company": "(주)메쎄이상",
-      "title": "[메쎄이상] 전시회 마케터 채용",
-      "region": "서울",
-      "place": "서울 마포구",
-      "career": "신입·경력",
-      "newbie": true,
-      "deadline": "2026-12-18",
-      "pay": "회사내규",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55810408",
-      "site": "사람인"
-    },
-    {
-      "company": "주식회사이벤트린",
-      "title": "축제·행사·팝업스토어·MICE 기획자 채용",
-      "region": "대구",
-      "place": "대구 중구",
-      "career": "경력무관",
-      "newbie": true,
-      "deadline": "2027-01-09",
-      "pay": "회사내규",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809210",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)버니커뮤니케이션즈",
-      "title": "BTL 이벤트 프로모션 팝업 기획 등 PM채용",
-      "region": "서울",
-      "place": "서울 성동구",
-      "career": "경력 1년↑",
-      "newbie": false,
-      "deadline": "2027-01-09",
-      "pay": "회사내규",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806021",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)셈프레앤",
-      "title": "[컨벤션/심포지엄/학회] PCO기획자 신입 및 경력 모집",
-      "region": "서울",
-      "place": "서울 마포구",
-      "career": "경력무관",
-      "newbie": true,
-      "deadline": "2027-01-09",
-      "pay": "회사내규",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805774",
-      "site": "사람인"
-    },
-    {
-      "company": "(재)영덕문화관광재단",
-      "title": "2026년 제8차 직원 채용 공고 (홍보·관광 사업 기획 및 운영)",
-      "region": "경북",
-      "place": "경북 영덕군",
-      "career": "신입·경력",
-      "newbie": true,
-      "deadline": "2026-12-17",
-      "pay": "회사내규",
-      "url": "http://wcf.or.kr/cnews/business.php?mode=detail&msort=21&no=19792&page=1&tsort=3",
-      "site": "원주문화재단DB"
-    },
-    {
-      "company": "대한상공회의소 인력개발사업단",
-      "title": "정규직 채용 공고 (일반행정 5급·해외사업·교사직)",
-      "region": "전국",
-      "place": "서울 중구·전국",
-      "career": "신입·경력",
-      "newbie": true,
-      "deadline": "2026-12-14",
-      "pay": "회사내규",
-      "url": "https://careers.korchamhrd.net/chaeyong/chaeyongDetail.do?chaeyong_no=779&gaebalwon_cd=90000&menuId=2075&rootMenuId=2075&wide_fg=Y",
-      "site": "대한상공회의소"
-    },
-    {
-      "company": "어셈블",
-      "title": "어셈블 학술파트 담당자 채용 공고",
-      "region": "서울",
-      "place": "서울 성동구",
-      "career": "신입·경력 1년↑",
-      "newbie": true,
-      "deadline": "2026-12-31",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796740",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)앙코르서울",
-      "title": "국제학술대회 프로그램 기획·운영 담당자",
-      "region": "서울",
-      "place": "서울 영등포구",
-      "career": "경력무관",
-      "newbie": true,
-      "deadline": "채용시",
-      "pay": "4,000만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796500",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)플랜업컴퍼니",
-      "title": "기업행사·컨벤션 PM",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "경력 3년↑",
-      "newbie": false,
-      "deadline": "2026-12-31",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797881",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)펀팩",
-      "title": "전시 및 행사 기획/운영 담당자",
-      "region": "서울",
-      "place": "서울 송파구",
-      "career": "신입·경력",
-      "newbie": true,
-      "deadline": "상시",
-      "pay": "3,250~3,340만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797987",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)씨엠스",
-      "title": "[신입/경력] 국제학술대회·의학 컨벤션 기획/운영 담당자 채용",
-      "region": "서울",
-      "place": "서울 송파구",
-      "career": "신입·경력 1~3년",
-      "newbie": true,
-      "deadline": "2027-02-07",
-      "pay": "3,500~4,000만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798390",
-      "site": "사람인"
-    },
-    {
-      "company": "블루맨그룹코리아",
-      "title": "전시 행사 기획 PM 신입 채용(추가모집)",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "신입 · 정규직·계약직",
-      "newbie": true,
-      "deadline": "2026-12-11",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55545724",
-      "site": "사람인"
-    },
-    {
-      "company": "와이에스케이파트너스",
-      "title": "PCO, 전시,운영 경력직 임원,팀장,팀원을 모집합니다",
-      "region": "서울",
-      "place": "서울 송파구",
-      "career": "경력무관 · 정규직/계약직/프리랜서",
-      "newbie": false,
-      "deadline": "2026-12-11",
-      "pay": "",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50142317",
-      "site": "잡코리아",
-      "added": "2026-11-22"
-    },
     {
       "company": "메디에이",
       "title": "심포지엄/의료 컨벤션 기획 신입·경력",
@@ -241,6 +84,18 @@
       "pay": "",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55710548",
       "site": "사람인"
+    },
+    {
+      "company": "대한상공회의소 인력개발사업단",
+      "title": "정규직 채용 공고 (일반행정 5급·해외사업·교사직)",
+      "region": "전국",
+      "place": "서울 중구·전국",
+      "career": "신입·경력",
+      "newbie": true,
+      "deadline": "2026-12-14",
+      "pay": "회사내규",
+      "url": "https://careers.korchamhrd.net/chaeyong/chaeyongDetail.do?chaeyong_no=779&gaebalwon_cd=90000&menuId=2075&rootMenuId=2075&wide_fg=Y",
+      "site": "대한상공회의소"
     },
     {
       "company": "써클커넥션",
@@ -342,6 +197,18 @@
       "site": "광명문화재단"
     },
     {
+      "company": "(재)영덕문화관광재단",
+      "title": "2026년 제8차 직원 채용 공고 (홍보·관광 사업 기획 및 운영)",
+      "region": "경북",
+      "place": "경북 영덕군",
+      "career": "신입·경력",
+      "newbie": true,
+      "deadline": "2026-12-17",
+      "pay": "회사내규",
+      "url": "http://wcf.or.kr/cnews/business.php?mode=detail&msort=21&no=19792&page=1&tsort=3",
+      "site": "원주문화재단DB"
+    },
+    {
       "company": "(재)파주문화재단",
       "title": "2026년 제5차 직원채용 공고 (일반직 5명)",
       "region": "경기",
@@ -411,6 +278,18 @@
       "deadline": "2026-12-18",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55747136",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)메쎄이상",
+      "title": "[메쎄이상] 전시회 마케터 채용",
+      "region": "서울",
+      "place": "서울 마포구",
+      "career": "신입·경력",
+      "newbie": true,
+      "deadline": "2026-12-18",
+      "pay": "회사내규",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55810408",
       "site": "사람인"
     },
     {
@@ -763,6 +642,18 @@
       "site": "사람인"
     },
     {
+      "company": "(주)플랜업컴퍼니",
+      "title": "기업행사·컨벤션 PM",
+      "region": "서울",
+      "place": "서울 강남구",
+      "career": "경력 3년↑",
+      "newbie": false,
+      "deadline": "2026-12-31",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797881",
+      "site": "사람인"
+    },
+    {
       "company": "2027 서울 세계청년대회 조직위원회",
       "title": "2027 서울 세계청년대회 조직위원회 직원 상시채용",
       "region": "서울",
@@ -808,6 +699,18 @@
       "deadline": "2026-12-31",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55722869",
+      "site": "사람인"
+    },
+    {
+      "company": "어셈블",
+      "title": "어셈블 학술파트 담당자 채용 공고",
+      "region": "서울",
+      "place": "서울 성동구",
+      "career": "신입·경력 1년↑",
+      "newbie": true,
+      "deadline": "2026-12-31",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796740",
       "site": "사람인"
     },
     {
@@ -1003,6 +906,42 @@
       "site": "사람인"
     },
     {
+      "company": "(주)버니커뮤니케이션즈",
+      "title": "BTL 이벤트 프로모션 팝업 기획 등 PM채용",
+      "region": "서울",
+      "place": "서울 성동구",
+      "career": "경력 1년↑",
+      "newbie": false,
+      "deadline": "2027-01-09",
+      "pay": "회사내규",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806021",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)셈프레앤",
+      "title": "[컨벤션/심포지엄/학회] PCO기획자 신입 및 경력 모집",
+      "region": "서울",
+      "place": "서울 마포구",
+      "career": "경력무관",
+      "newbie": true,
+      "deadline": "2027-01-09",
+      "pay": "회사내규",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805774",
+      "site": "사람인"
+    },
+    {
+      "company": "주식회사이벤트린",
+      "title": "축제·행사·팝업스토어·MICE 기획자 채용",
+      "region": "대구",
+      "place": "대구 중구",
+      "career": "경력무관",
+      "newbie": true,
+      "deadline": "2027-01-09",
+      "pay": "회사내규",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809210",
+      "site": "사람인"
+    },
+    {
       "company": "피아트",
       "title": "(경력무관) 행사기획 정규직",
       "region": "경북",
@@ -1099,6 +1038,18 @@
       "site": "사람인"
     },
     {
+      "company": "(주)씨엠스",
+      "title": "[신입/경력] 국제학술대회·의학 컨벤션 기획/운영 담당자 채용",
+      "region": "서울",
+      "place": "서울 송파구",
+      "career": "신입·경력 1~3년",
+      "newbie": true,
+      "deadline": "2027-02-07",
+      "pay": "3,500~4,000만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798390",
+      "site": "사람인"
+    },
+    {
       "company": "(주)사람들",
       "title": "[사람들] 이벤트,컨벤션 기획 부분 경력 직원 채용",
       "region": "서울",
@@ -1108,6 +1059,18 @@
       "deadline": "상시",
       "pay": "",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55622534",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)펀팩",
+      "title": "전시 및 행사 기획/운영 담당자",
+      "region": "서울",
+      "place": "서울 송파구",
+      "career": "신입·경력",
+      "newbie": true,
+      "deadline": "상시",
+      "pay": "3,250~3,340만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797987",
       "site": "사람인"
     },
     {
@@ -1300,6 +1263,18 @@
       "deadline": "채용시",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759262",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)앙코르서울",
+      "title": "국제학술대회 프로그램 기획·운영 담당자",
+      "region": "서울",
+      "place": "서울 영등포구",
+      "career": "경력무관",
+      "newbie": true,
+      "deadline": "채용시",
+      "pay": "4,000만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796500",
       "site": "사람인"
     },
     {
