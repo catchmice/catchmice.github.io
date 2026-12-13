@@ -1,102 +1,6 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
-    {
-      "company": "(주)마이스코리아",
-      "title": "마이스코리아 경력직 모집 (제안서 작성·MICE 운영 실무)",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "경력 2~15년 · 정규직",
-      "newbie": false,
-      "deadline": "2027-02-08",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805709",
-      "site": "사람인"
-    },
-    {
-      "company": "(사)한국스크린인쇄공업협회",
-      "title": "[한국스크린인쇄공업협회] 사무행정 (협회 사무국·홍보·마케팅)",
-      "region": "서울",
-      "place": "서울 중구",
-      "career": "신입·경력 2~5년 · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-06",
-      "pay": "연봉 3,000만 원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773947",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)노랑풍선",
-      "title": "대리점/법인영업 경력/신입 채용 (법인OP: MICE·인센티브)",
-      "region": "서울",
-      "place": "서울 중구",
-      "career": "경력무관(신입 가능) · 정규직",
-      "newbie": true,
-      "deadline": "2027-02-09",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816426",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)인투온",
-      "title": "[인투온] 기획팀(제약파트) 행사 기획 및 운영 신입/경력 채용",
-      "region": "서울",
-      "place": "서울 용산구",
-      "career": "신입·경력(~5년) · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-31",
-      "pay": "회사내규",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805584",
-      "site": "사람인"
-    },
-    {
-      "company": "(재)시흥시인재양성재단",
-      "title": "2026년 제4회 직원 공개채용 (사업관리 · 일반직 6급 주임)",
-      "region": "경기",
-      "place": "경기 시흥시",
-      "career": "신입·경력 · 일반정규직",
-      "newbie": true,
-      "deadline": "2026-12-13",
-      "pay": "연봉 3,000만 원 이상",
-      "url": "https://www.shinjae.or.kr/51/351",
-      "site": "공식"
-    },
-    {
-      "company": "A.Ludens",
-      "title": "기업 워크숍 기획 및 운영(현장진행)",
-      "region": "서울",
-      "place": "서울 종로구 평창동",
-      "career": "경력무관",
-      "newbie": true,
-      "deadline": "2026-12-13",
-      "pay": "연봉 2,830만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759440",
-      "site": "사람인"
-    },
-    {
-      "company": "이알플러스",
-      "title": "[BTL Marketing & Mice] 2027 신입 및 경력 공개채용",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "신입·경력 · 정규직(수습 3개월)",
-      "newbie": true,
-      "deadline": "2026-12-13",
-      "pay": "회사내규에 따름",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50410775",
-      "site": "잡코리아"
-    },
-    {
-      "company": "테스인터내셔널",
-      "title": "국제회의 기획 업무 신입 및 경력",
-      "region": "서울",
-      "place": "서울 송파구",
-      "career": "경력무관(신입포함) · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-13",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55564201",
-      "site": "사람인"
-    },
     {
       "company": "(재)김해문화관광재단",
       "title": "업무직 직원(10명) 공개채용 공고",
@@ -822,6 +726,18 @@
       "site": "잡코리아"
     },
     {
+      "company": "(사)한국스크린인쇄공업협회",
+      "title": "[한국스크린인쇄공업협회] 사무행정 (협회 사무국·홍보·마케팅)",
+      "region": "서울",
+      "place": "서울 중구",
+      "career": "신입·경력 2~5년 · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-06",
+      "pay": "연봉 3,000만 원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773947",
+      "site": "사람인"
+    },
+    {
       "company": "(주)마음담아",
       "title": "캠프/공공기관 행사 운영지원 채용",
       "region": "경기",
@@ -1098,6 +1014,18 @@
       "site": "사람인"
     },
     {
+      "company": "(주)인투온",
+      "title": "[인투온] 기획팀(제약파트) 행사 기획 및 운영 신입/경력 채용",
+      "region": "서울",
+      "place": "서울 용산구",
+      "career": "신입·경력(~5년) · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-31",
+      "pay": "회사내규",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805584",
+      "site": "사람인"
+    },
+    {
       "company": "더퀘스천",
       "title": "2027년 신입/경력 공개채용 (행사기획 부문)",
       "region": "서울",
@@ -1131,6 +1059,30 @@
       "deadline": "2027-02-07",
       "pay": "3,500~4,000만원",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798390",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)마이스코리아",
+      "title": "마이스코리아 경력직 모집 (제안서 작성·MICE 운영 실무)",
+      "region": "서울",
+      "place": "서울 강남구",
+      "career": "경력 2~15년 · 정규직",
+      "newbie": false,
+      "deadline": "2027-02-08",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805709",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)노랑풍선",
+      "title": "대리점/법인영업 경력/신입 채용 (법인OP: MICE·인센티브)",
+      "region": "서울",
+      "place": "서울 중구",
+      "career": "경력무관(신입 가능) · 정규직",
+      "newbie": true,
+      "deadline": "2027-02-09",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816426",
       "site": "사람인"
     },
     {
