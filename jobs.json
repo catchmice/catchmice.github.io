@@ -1,139 +1,6 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
-    {
-      "company": "서울전람(주)",
-      "title": "전시·컨벤션·세미나 정규직 모집합니다(경력 및 신입)",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "신입·경력 3년↑ · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-16",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55583485",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)비케이미디어",
-      "title": "Convention Planner(국제회의, 전시) 채용 공고",
-      "region": "부산",
-      "place": "부산 해운대구 · 서울 서초구",
-      "career": "신입·경력 1년↑ · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-23",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830107",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)아트플레이스",
-      "title": "[PCO/MICE](영어필수) 주식회사 아트플레이스 채용공고",
-      "region": "서울",
-      "place": "서울 종로구",
-      "career": "경력무관(신입 가능, TOEIC 900↑) · 정규직/전환",
-      "newbie": true,
-      "deadline": "2027-02-12",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830948",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)소통하는나무",
-      "title": "[수입자동차 브랜드] 팝업·전시·이벤트 BTL 기획자(AE) 채용",
-      "region": "서울",
-      "place": "서울 송파구",
-      "career": "경력무관(신입 가능) · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-13",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830152",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)디에이블크리에이티브",
-      "title": "[기획/연출] 이벤트 프로모션 2027 상반기 신입&경력 채용",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "경력무관(신입 가능) · 정규직",
-      "newbie": true,
-      "deadline": "채용시 마감",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836701",
-      "site": "사람인"
-    },
-    {
-      "company": "(재)강원문화재단",
-      "title": "2026년 제3회 직원 공개모집(일반직4 · 4명)",
-      "region": "강원",
-      "place": "강원 춘천시",
-      "career": "신입 · 일반정규직(7급)",
-      "newbie": true,
-      "deadline": "2026-12-17",
-      "pay": "연 3,000만 원↑",
-      "url": "https://gwcf.applyin.co.kr/",
-      "site": "클린아이"
-    },
-    {
-      "company": "(주)모어레스",
-      "title": "2027 모어레스 이벤트 BTL기획, 상반기 채용공고",
-      "region": "서울",
-      "place": "서울 광진구",
-      "career": "경력무관(신입 가능) · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-18",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826904",
-      "site": "사람인"
-    },
-    {
-      "company": "써클커넥션",
-      "title": "[인턴모집] 오프라인이벤트 에이전시, PCO, MICE",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "신입 · 인턴(6개월, 정규직 전환 가능)",
-      "newbie": true,
-      "deadline": "2026-12-15",
-      "pay": "연봉 2,700만원 이상",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50367728",
-      "site": "잡코리아",
-      "added": "2026-11-22"
-    },
-    {
-      "company": "엠투컴",
-      "title": "PCO·MICE 학회 행사기획&운영",
-      "region": "서울",
-      "place": "서울 성동구",
-      "career": "경력(연수무관) · 정규직",
-      "newbie": false,
-      "deadline": "2026-12-15",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55580946",
-      "site": "사람인"
-    },
-    {
-      "company": "인투잇커뮤니케이션즈",
-      "title": "BTL(이벤트·전시·프로모션·MICE행사) 기획 신입 및 경력",
-      "region": "서울",
-      "place": "서울 중구",
-      "career": "경력무관 · 정규직·계약직",
-      "newbie": true,
-      "deadline": "2026-12-15",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55310921",
-      "site": "사람인"
-    },
-    {
-      "company": "컨벤션희",
-      "title": "행사 및 축제 기획사 기획팀원 모집(신입·경력)",
-      "region": "울산",
-      "place": "울산 남구",
-      "career": "경력무관(신입포함) · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-15",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55576740",
-      "site": "사람인"
-    },
     {
       "company": "비티씨커뮤니케이션즈",
       "title": "MICE / BTL / 프로모션 / 전시 기획 및 연출",
@@ -146,6 +13,18 @@
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55580222",
       "site": "사람인",
       "added": "2026-11-20"
+    },
+    {
+      "company": "서울전람(주)",
+      "title": "전시·컨벤션·세미나 정규직 모집합니다(경력 및 신입)",
+      "region": "서울",
+      "place": "서울 강남구",
+      "career": "신입·경력 3년↑ · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-16",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55583485",
+      "site": "사람인"
     },
     {
       "company": "케이에듀테크",
@@ -171,6 +50,18 @@
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55582902",
       "site": "사람인",
       "added": "2026-11-19"
+    },
+    {
+      "company": "(재)강원문화재단",
+      "title": "2026년 제3회 직원 공개모집(일반직4 · 4명)",
+      "region": "강원",
+      "place": "강원 춘천시",
+      "career": "신입 · 일반정규직(7급)",
+      "newbie": true,
+      "deadline": "2026-12-17",
+      "pay": "연 3,000만 원↑",
+      "url": "https://gwcf.applyin.co.kr/",
+      "site": "클린아이"
     },
     {
       "company": "(재)광명문화재단",
@@ -278,6 +169,18 @@
       "deadline": "2026-12-18",
       "pay": "회사내규",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55810408",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)모어레스",
+      "title": "2027 모어레스 이벤트 BTL기획, 상반기 채용공고",
+      "region": "서울",
+      "place": "서울 광진구",
+      "career": "경력무관(신입 가능) · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-18",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826904",
       "site": "사람인"
     },
     {
@@ -507,6 +410,18 @@
       "deadline": "2026-12-22",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55716666",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)비케이미디어",
+      "title": "Convention Planner(국제회의, 전시) 채용 공고",
+      "region": "부산",
+      "place": "부산 해운대구 · 서울 서초구",
+      "career": "신입·경력 1년↑ · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-23",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830107",
       "site": "사람인"
     },
     {
@@ -978,6 +893,18 @@
       "site": "사람인"
     },
     {
+      "company": "(주)소통하는나무",
+      "title": "[수입자동차 브랜드] 팝업·전시·이벤트 BTL 기획자(AE) 채용",
+      "region": "서울",
+      "place": "서울 송파구",
+      "career": "경력무관(신입 가능) · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-13",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830152",
+      "site": "사람인"
+    },
+    {
       "company": "MCI Korea",
       "title": "국제회의 기획 & 운영 신입 및 경력 모집(PCO·이벤트 마케팅)",
       "region": "서울",
@@ -1143,6 +1070,18 @@
       "deadline": "2027-02-09",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818056",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)아트플레이스",
+      "title": "[PCO/MICE](영어필수) 주식회사 아트플레이스 채용공고",
+      "region": "서울",
+      "place": "서울 종로구",
+      "career": "경력무관(신입 가능, TOEIC 900↑) · 정규직/전환",
+      "newbie": true,
+      "deadline": "2027-02-12",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830948",
       "site": "사람인"
     },
     {
@@ -1359,6 +1298,18 @@
       "deadline": "채용시",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759262",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)디에이블크리에이티브",
+      "title": "[기획/연출] 이벤트 프로모션 2027 상반기 신입&경력 채용",
+      "region": "서울",
+      "place": "서울 강남구",
+      "career": "경력무관(신입 가능) · 정규직",
+      "newbie": true,
+      "deadline": "채용시 마감",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836701",
       "site": "사람인"
     },
     {
