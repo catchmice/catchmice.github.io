@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
+    {
+      "company": "서울전람(주)",
+      "title": "전시·컨벤션·세미나 정규직 모집합니다(경력 및 신입)",
+      "region": "서울",
+      "place": "서울 강남구",
+      "career": "신입·경력 3년↑ · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-16",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55583485",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)비케이미디어",
+      "title": "Convention Planner(국제회의, 전시) 채용 공고",
+      "region": "부산",
+      "place": "부산 해운대구 · 서울 서초구",
+      "career": "신입·경력 1년↑ · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-23",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830107",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)아트플레이스",
+      "title": "[PCO/MICE](영어필수) 주식회사 아트플레이스 채용공고",
+      "region": "서울",
+      "place": "서울 종로구",
+      "career": "경력무관(신입 가능, TOEIC 900↑) · 정규직/전환",
+      "newbie": true,
+      "deadline": "2027-02-12",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830948",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)소통하는나무",
+      "title": "[수입자동차 브랜드] 팝업·전시·이벤트 BTL 기획자(AE) 채용",
+      "region": "서울",
+      "place": "서울 송파구",
+      "career": "경력무관(신입 가능) · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-13",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830152",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)디에이블크리에이티브",
+      "title": "[기획/연출] 이벤트 프로모션 2027 상반기 신입&경력 채용",
+      "region": "서울",
+      "place": "서울 강남구",
+      "career": "경력무관(신입 가능) · 정규직",
+      "newbie": true,
+      "deadline": "채용시 마감",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836701",
+      "site": "사람인"
+    },
     {
       "company": "(재)강원문화재단",
       "title": "2026년 제3회 직원 공개모집(일반직4 · 4명)",
@@ -24,42 +84,6 @@
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826904",
       "site": "사람인"
-    },
-    {
-      "company": "(재)김해문화관광재단",
-      "title": "업무직 직원(10명) 공개채용 공고",
-      "region": "경남",
-      "place": "경남 김해시",
-      "career": "신입·경력 · 일반정규직",
-      "newbie": true,
-      "deadline": "2026-12-14",
-      "pay": "연 2,800만 원↑",
-      "url": "https://publicjoblog.tistory.com/13153",
-      "site": "클린아이"
-    },
-    {
-      "company": "(재)한국정신문화재단",
-      "title": "2026년 (재)한국정신문화재단 제2회 신입직원 공개채용 공고 (안동국제컨벤션센터)",
-      "region": "경북",
-      "place": "경북 안동시",
-      "career": "신입·경력무관 · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-14",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55710548",
-      "site": "사람인"
-    },
-    {
-      "company": "대한상공회의소 인력개발사업단",
-      "title": "정규직 채용 공고 (일반행정 5급·해외사업·교사직)",
-      "region": "전국",
-      "place": "서울 중구·전국",
-      "career": "신입·경력",
-      "newbie": true,
-      "deadline": "2026-12-14",
-      "pay": "회사내규",
-      "url": "https://careers.korchamhrd.net/chaeyong/chaeyongDetail.do?chaeyong_no=779&gaebalwon_cd=90000&menuId=2075&rootMenuId=2075&wide_fg=Y",
-      "site": "대한상공회의소"
     },
     {
       "company": "써클커넥션",
