@@ -1,66 +1,6 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
-    {
-      "company": "(재)강원문화재단",
-      "title": "2026년 제3회 직원 공개모집(일반직4 · 4명)",
-      "region": "강원",
-      "place": "강원 춘천시",
-      "career": "신입 · 일반정규직(7급)",
-      "newbie": true,
-      "deadline": "2026-12-17",
-      "pay": "연 3,000만 원↑",
-      "url": "https://gwcf.applyin.co.kr/",
-      "site": "클린아이"
-    },
-    {
-      "company": "(재)광명문화재단",
-      "title": "2026년 제5회 직원 공개채용 (9명)",
-      "region": "경기",
-      "place": "경기 광명시",
-      "career": "신입 · 경력 · 일반정규직",
-      "newbie": true,
-      "deadline": "2026-12-17",
-      "pay": "3,200만원↑",
-      "url": "https://gmcf.incruit.com/",
-      "site": "광명문화재단"
-    },
-    {
-      "company": "(재)영덕문화관광재단",
-      "title": "2026년 제8차 직원 채용 공고 (홍보·관광 사업 기획 및 운영)",
-      "region": "경북",
-      "place": "경북 영덕군",
-      "career": "신입·경력",
-      "newbie": true,
-      "deadline": "2026-12-17",
-      "pay": "회사내규",
-      "url": "http://wcf.or.kr/cnews/business.php?mode=detail&msort=21&no=19792&page=1&tsort=3",
-      "site": "원주문화재단DB"
-    },
-    {
-      "company": "(재)파주문화재단",
-      "title": "2026년 제5차 직원채용 공고 (일반직 5명)",
-      "region": "경기",
-      "place": "경기 파주시",
-      "career": "신입 · 경력 · 일반정규직",
-      "newbie": true,
-      "deadline": "2026-12-17",
-      "pay": "3,000만원↑",
-      "url": "https://pajucf.careerlink.kr/",
-      "site": "파주문화재단"
-    },
-    {
-      "company": "강원문화재단",
-      "title": "평창대관령음악제운영실 채용공고(일반직, 기간제근로자)",
-      "region": "강원",
-      "place": "강원 춘천시",
-      "career": "일반직·기간제",
-      "newbie": true,
-      "deadline": "2026-12-17",
-      "pay": "",
-      "url": "https://mpyc.kr/kr/sub/news/notice.php?bid=1&idx=3112&mode=view&page=1&s_cate=%EA%B3%B5%EC%A7%80&s_keyword=&s_type=",
-      "site": "기관홈페이지"
-    },
     {
       "company": "(사)한국신지식인협회",
       "title": "[중앙회] 2026년 하반기 대외협력(회원관리·주요 행사 기획)",
@@ -1585,6 +1525,102 @@
       "pay": "면접 후 결정",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50477303",
       "site": "잡코리아"
+    },
+    {
+      "company": "광주광역시관광공사 군산사무소(군산새만금컨벤션센터)",
+      "title": "군산새만금컨벤션센터(GSCO) 신규직원 채용",
+      "region": "전북",
+      "place": "전북 군산시 새만금북로 437",
+      "career": "신입·경력 1년↑ · 무기계약직(공공기관 직접채용)",
+      "newbie": true,
+      "deadline": "2026-12-21",
+      "pay": "월 250만 원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55834193",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)라쿤",
+      "title": "[MICE] 전시·컨벤션·축제·행사 기획자",
+      "region": "부산",
+      "place": "부산 연제구 명륜로 10",
+      "career": "경력 1년↑ · 정규직(수습 3개월)",
+      "newbie": false,
+      "deadline": "2027-01-16",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55867958",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)엠에스글로벌",
+      "title": "[박람회/컨벤션/MICE] 전시 기획 및 운영지원",
+      "region": "서울",
+      "place": "서울 영등포구 영중로 94",
+      "career": "경력무관(신입포함) · 정규직·계약직",
+      "newbie": true,
+      "deadline": "2027-01-16",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55869685",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)에이투",
+      "title": "전시기획 직원 채용(박물관·과학관·홍보관)",
+      "region": "서울",
+      "place": "서울 마포구 동교로23길 28",
+      "career": "신입·경력 5년↓ · 정규직(수습 2개월)",
+      "newbie": true,
+      "deadline": "2027-01-16",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55868769",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)프리미어플랜",
+      "title": "[경력2년/대리급] MICE 컨벤션 전시기획 및 운영",
+      "region": "서울",
+      "place": "서울 구로구 디지털로 288",
+      "career": "경력 2년↑ · 정규직(수습 3개월)",
+      "newbie": false,
+      "deadline": "2027-02-12",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55869721",
+      "site": "사람인"
+    },
+    {
+      "company": "㈜트래블이지",
+      "title": "인바운드 여행사(투어·MICE) OP 매니저",
+      "region": "서울",
+      "place": "서울 광진구 광나루로 478",
+      "career": "신입·경력 1년↑ · 정규직(수습 3개월)·계약직 3개월",
+      "newbie": true,
+      "deadline": "2027-01-17",
+      "pay": "면접 후 결정",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50557111",
+      "site": "잡코리아"
+    },
+    {
+      "company": "(주)비티씨커뮤니케이션즈",
+      "title": "MICE / BTL / 프로모션 / 전시 기획 및 연출",
+      "region": "서울",
+      "place": "서울 강남구 역삼로92길 51",
+      "career": "경력 1년↑ · 정규직·계약직(전환가능)",
+      "newbie": false,
+      "deadline": "2027-01-15",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55580222",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)투앰",
+      "title": "[MICE/PCO] MICE기획팀 경력직 모집",
+      "region": "부산",
+      "place": "부산 남구",
+      "career": "경력(연수무관) · 정규직",
+      "newbie": false,
+      "deadline": "2027-01-15",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55582902",
+      "site": "사람인"
     }
   ]
 }
