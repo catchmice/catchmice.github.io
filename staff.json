@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
+    {
+      "title": "2026 서울아트쇼 스태프 모집 (전시판매·VIP라운지 운영)",
+      "org": "서울아트쇼 운영위원회",
+      "kind": "스태프·운영요원",
+      "event": "2026 서울아트쇼 (코엑스 A홀)",
+      "region": "서울",
+      "period": "2026.12.23~2026.12.27",
+      "deadline": "2026-12-20",
+      "pay": "시급 면접 후 결정",
+      "url": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=96095",
+      "src": "아트모아"
+    },
+    {
+      "title": "World ARTFESTA 2027 아트링커 7기 모집 (전시장 운영 스태프)",
+      "org": "월드아트페스타",
+      "kind": "스태프·운영요원",
+      "event": "World ARTFESTA 2027 (코엑스 Hall C)",
+      "region": "서울",
+      "period": "2027.01.21~2027.01.24 (사전교육 1.15)",
+      "deadline": "2027-01-03",
+      "pay": "식사 제공",
+      "url": "https://www.all-con.co.kr/view/contest/546209",
+      "src": "올콘"
+    },
+    {
+      "title": "카페&베이커리페어 공식 서포터즈 '카베러' (블로그·영상) 모집",
+      "org": "카페&베이커리페어 사무국",
+      "kind": "서포터즈·기자단",
+      "event": "카페&베이커리페어 공식 서포터즈",
+      "region": "전국",
+      "period": "2027.01.25~2027.03.07",
+      "deadline": "2027-01-19",
+      "pay": "전일 무료입장권·초청장 5매·카베러팩(약 10만 원)",
+      "url": "https://www.tomatodle.com/activity/7a1025d7-0a5c-4f90-9fd0-98647903f78f",
+      "src": "토마토들"
+    },
     {
       "title": "국립세계문자박물관 모우먼트(MoWment) 기자단 2기 모집",
       "org": "국립세계문자박물관",
@@ -35,18 +71,6 @@
       "deadline": "상시모집",
       "pay": "시급 10,320원 · 중식 제공",
       "url": "https://www.albamon.com/jobs/detail/120692618",
-      "src": "알바몬"
-    },
-    {
-      "title": "쿠퍼비전 코리아 본사 행사운영요원 구인",
-      "org": "(주)두리커뮤니케이션",
-      "kind": "스태프·운영요원",
-      "event": "쿠퍼비전 코리아 본사 행사",
-      "region": "서울 강남구",
-      "period": "12.18~12.19",
-      "deadline": "2026-12-19",
-      "pay": "시급 11,000원 · 중식 제공",
-      "url": "https://www.albamon.com/jobs/detail/120740822",
       "src": "알바몬"
     },
     {
@@ -156,18 +180,6 @@
       "pay": "월급 280만 원",
       "url": "https://zighang.com/recruitment/dc435de8-f959-4f25-af05-80aaa48e8507",
       "src": "직행"
-    },
-    {
-      "title": "2027 충청 유니버시아드대회 대학생 서포터즈 4기 「2027유니크루」",
-      "org": "2027 충청 유니버시아드대회",
-      "kind": "서포터즈·기자단",
-      "event": "2027 충청 유니버시아드대회",
-      "region": "충청",
-      "period": "2027-01 ~ 2027-08",
-      "deadline": "2026-12-19",
-      "pay": "활동혜택·수료증",
-      "url": "https://www.daejeon.go.kr/ist/IstBoardView.do?boardId=normal_0148&menuSeq=&ntatcSeq=1530454038",
-      "src": "대전광역시"
     },
     {
       "title": "제16회 서울국제조각페스타 서포터즈 2기 모집",

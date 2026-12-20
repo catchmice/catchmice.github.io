@@ -1,6 +1,84 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
+    {
+      "title": "2027~2028년도 대구예술발전소·수창청춘맨숀 전시운영 용역",
+      "org": "재단법인 대구문화예술진흥원",
+      "type": "전시·박람회",
+      "region": "대구",
+      "budget": "848,890,820원",
+      "posted": "2026-12-15",
+      "deadline": "2026-12-23",
+      "method": "일반경쟁 · 적격심사",
+      "no": "R26BK01904394-000",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904394",
+      "src": "나라장터"
+    },
+    {
+      "title": "딸기엑스포 행사장 미디어 영상장치(LED) 구매 및 설치[긴급]",
+      "org": "충청남도 논산시",
+      "type": "부스·시설",
+      "region": "충남",
+      "budget": "459,410,000원",
+      "posted": "2026-12-17",
+      "deadline": "2026-12-23",
+      "method": "지명경쟁 · 적격심사",
+      "no": "R26BK01909074-000",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01909074",
+      "src": "나라장터"
+    },
+    {
+      "title": "2027 UAE 두바이 비타쇼 한국관 전시디자인설치공사 입찰",
+      "org": "(주)글로벌무역진흥원",
+      "type": "부스·시설",
+      "region": "전국",
+      "budget": "59,829,660원",
+      "posted": "2026-12-16",
+      "deadline": "2026-12-28",
+      "method": "제한경쟁 · 협상에 의한 계약",
+      "no": "R26BK01909160-000",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01909160",
+      "src": "나라장터"
+    },
+    {
+      "title": "2027 베오그라드엑스포 한국관 건축 공사",
+      "org": "대한무역투자진흥공사",
+      "type": "부스·시설",
+      "region": "전국",
+      "budget": "3,500,000,000원",
+      "posted": "2026-12-16",
+      "deadline": "2026-12-28",
+      "method": "일반경쟁 · 적격심사",
+      "no": "R26BK01909156-000",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01909156",
+      "src": "나라장터"
+    },
+    {
+      "title": "2027 스페인 바르셀로나 비타푸드 전시회 한국관 전시디자인설치공사 입찰 공고",
+      "org": "(사)한국의약품수출입협회",
+      "type": "부스·시설",
+      "region": "전국",
+      "budget": "183,348EUR",
+      "posted": "2026-12-17",
+      "deadline": "2027-01-25",
+      "method": "양자계약",
+      "no": "KPTA-2027-VITAFOODS",
+      "url": "https://www.akei.or.kr/bbs/board.php?bo_table=bid_g2b&wr_id=2017",
+      "src": "한국전시산업진흥회"
+    },
+    {
+      "title": "부산국민안전체험관 전시·체험시설 설계 및 제작·설치",
+      "org": "부산광역시",
+      "type": "부스·시설",
+      "region": "부산",
+      "budget": "8,000,000,000원",
+      "posted": "2026-12-16",
+      "deadline": "2027-01-26",
+      "method": "제한경쟁 · 협상에 의한 계약",
+      "no": "R26BK01908455-000",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01908455",
+      "src": "나라장터"
+    },
     {
       "title": "2028 충청남도 국제밤산업박람회 BI 개발 용역",
       "org": "재단법인 충청남도국제밤산업박람회조직위원회",
@@ -533,19 +611,6 @@
       "no": "R26BK01881077",
       "url": "https://nara.salusai.kr/notice/1094383",
       "src": "나라공고"
-    },
-    {
-      "title": "기업 재생에너지 매칭 Day 행사대행 선정 입찰",
-      "org": "대한상공회의소",
-      "type": "행사대행",
-      "region": "전국",
-      "budget": "3,500만 원",
-      "posted": "2026-12-01",
-      "deadline": "2026-12-12",
-      "method": "협상에의한계약",
-      "no": "R26BK01867706",
-      "url": "https://seoul.bid/bids/R26BK01867706",
-      "src": "나라장터"
     },
     {
       "title": "2026 글로벌 신기술 박람회 참여 지원 프로그램 운영 용역",
