@@ -38,6 +38,18 @@
       "site": "사람인"
     },
     {
+      "company": "(주)코엑스",
+      "title": "코엑스 이벤트서비스 운영 및 홍보 마케팅",
+      "region": "서울",
+      "place": "서울 강남구",
+      "career": "경력무관 · 계약직(12개월)",
+      "newbie": true,
+      "deadline": "2026-12-22",
+      "pay": "회사 내규",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50542517",
+      "site": "잡코리아"
+    },
+    {
       "company": "(주)비케이미디어",
       "title": "Convention Planner(국제회의, 전시) 채용 공고",
       "region": "부산",
@@ -182,6 +194,18 @@
       "site": "잡코리아"
     },
     {
+      "company": "(주)이멘션",
+      "title": "국제회의 기업이벤트 운영 PM 신입/경력",
+      "region": "서울",
+      "place": "서울 마포구",
+      "career": "경력(년수무관) · 계약직(정규직·인턴 협의)",
+      "newbie": false,
+      "deadline": "2026-12-26",
+      "pay": "면접 후 결정",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611260001900",
+      "site": "인크루트"
+    },
+    {
       "company": "(사)파주출판문화정보국가산업단지입주기업체협의회",
       "title": "파주출판도시 입주기업체협의회 홍보·문화사업 운영(투어·갤러리 운영)",
       "region": "경기",
@@ -276,6 +300,18 @@
       "pay": "월급 260만원",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55704432",
       "site": "사람인"
+    },
+    {
+      "company": "(주)티에스엠",
+      "title": "국제회의, 포럼, 기업행사, 컨퍼런스 법인영업직원 모집",
+      "region": "서울",
+      "place": "서울 광진구",
+      "career": "경력무관 · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2026-12-30",
+      "pay": "연봉 협의",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611300000990",
+      "site": "인크루트"
     },
     {
       "company": "(유)대현아이앤이",
@@ -599,6 +635,18 @@
       "deadline": "2027-01-05",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55753309",
+      "site": "사람인"
+    },
+    {
+      "company": "(재)여성기업종합지원센터",
+      "title": "여성기업종합지원센터 직원 채용(영남권 지역센터 운영관리)",
+      "region": "경북",
+      "place": "경북 구미시",
+      "career": "경력(년수무관) · 정규직(수습 3개월)",
+      "newbie": false,
+      "deadline": "2027-01-05",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55881714",
       "site": "사람인"
     },
     {
@@ -1142,6 +1190,18 @@
       "site": "사람인"
     },
     {
+      "company": "사단법인 한국애견연맹",
+      "title": "사)한국애견연맹 사무처 전략기획팀 신입직원 모집",
+      "region": "서울",
+      "place": "서울 도봉구",
+      "career": "경력무관 · 정규직(수습 2개월)",
+      "newbie": true,
+      "deadline": "2027-01-17",
+      "pay": "연봉 3,200~3,400만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55879469",
+      "site": "사람인"
+    },
+    {
       "company": "(주)제이디스",
       "title": "전시/행사대행 및 기획파트 팀원 채용 (경력무관)",
       "region": "부산",
@@ -1163,6 +1223,30 @@
       "deadline": "2027-01-18",
       "pay": "월급 300만원",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55621875",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)올림커뮤니케이션즈",
+      "title": "[신입] 행사기획자 모집",
+      "region": "충북",
+      "place": "충북 청주시",
+      "career": "신입 · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2027-01-18",
+      "pay": "면접 후 결정",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50561915",
+      "site": "잡코리아"
+    },
+    {
+      "company": "(주)제이비컴즈",
+      "title": "축제,공연,프로모션 기획,연출",
+      "region": "서울",
+      "place": "서울 광진구",
+      "career": "경력무관 · 정규직(수습 2개월)",
+      "newbie": true,
+      "deadline": "2027-01-19",
+      "pay": "월급 300만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55887900",
       "site": "사람인"
     },
     {
@@ -1298,6 +1382,18 @@
       "site": "사람인"
     },
     {
+      "company": "(주)고암",
+      "title": "청주오스코 컨벤션센터 행사지원팀원 채용(컨벤션·AV운영)",
+      "region": "충북",
+      "place": "충북 청주시",
+      "career": "경력무관 · 계약직(3개월 수습·갱신)",
+      "newbie": true,
+      "deadline": "2027-01-31",
+      "pay": "월급 270~290만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55819295",
+      "site": "사람인"
+    },
+    {
       "company": "(주)일리스트",
       "title": "(주)일리스트 국제회의&이벤트 기획자 채용 공고 [신입/경력]",
       "region": "서울",
@@ -1427,6 +1523,18 @@
       "deadline": "2027-02-16",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55880556",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)제이비엔텀쇼비즈",
+      "title": "공연,축제 기획,연출",
+      "region": "서울",
+      "place": "서울 광진구",
+      "career": "경력무관 · 정규직(수습 2개월)",
+      "newbie": true,
+      "deadline": "2027-02-18",
+      "pay": "연봉 3,600만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55887888",
       "site": "사람인"
     },
     {
@@ -1670,18 +1778,6 @@
       "site": "사람인"
     },
     {
-      "company": "(주)디에이블크리에이티브",
-      "title": "[기획/연출] 이벤트 프로모션 2027 상반기 신입&경력 채용",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "경력무관(신입 가능) · 정규직",
-      "newbie": true,
-      "deadline": "채용시 마감",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836701",
-      "site": "사람인"
-    },
-    {
       "company": "(주)앙코르서울",
       "title": "국제학술대회 프로그램 기획·운영 담당자",
       "region": "서울",
@@ -1703,18 +1799,6 @@
       "deadline": "채용시",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55844005",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)풀문",
-      "title": "행사기획자 모집 (입찰·제안·현장운영)",
-      "region": "제주",
-      "place": "제주 제주시 남녕로 40",
-      "career": "신입·경력 2년↑ · 정규직(수습 3개월)",
-      "newbie": true,
-      "deadline": "상시채용",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55693464",
       "site": "사람인"
     },
     {
@@ -1742,30 +1826,6 @@
       "site": "사람인"
     },
     {
-      "company": "썬밸리호텔",
-      "title": "(썬밸리그룹) 썬밸리호텔 마케팅(MICE) 신입 및 경력 직원모집",
-      "region": "서울",
-      "place": "서울 강서구",
-      "career": "신입 · 경력1년↑",
-      "newbie": true,
-      "deadline": "채용시 마감",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815034",
-      "site": "사람인"
-    },
-    {
-      "company": "이스터마케팅서비스(주)",
-      "title": "MICE-프로모션, 국제회의, 행사기획, 컨벤션 정기채용 (신입)",
-      "region": "서울",
-      "place": "서울 중구",
-      "career": "신입 · 정규직",
-      "newbie": true,
-      "deadline": "상시채용",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55702910",
-      "site": "사람인"
-    },
-    {
       "company": "제이쓰리컴퍼니",
       "title": "[기획팀 모집] 행사 프로젝트 기획자 (MICE, 기업행사 등)",
       "region": "강원",
@@ -1787,6 +1847,54 @@
       "deadline": "채용시",
       "pay": "",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773072",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)디에이블크리에이티브",
+      "title": "[기획/연출] 이벤트 프로모션 2027 상반기 신입&경력 채용",
+      "region": "서울",
+      "place": "서울 강남구",
+      "career": "경력무관(신입 가능) · 정규직",
+      "newbie": true,
+      "deadline": "채용시 마감",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836701",
+      "site": "사람인"
+    },
+    {
+      "company": "썬밸리호텔",
+      "title": "(썬밸리그룹) 썬밸리호텔 마케팅(MICE) 신입 및 경력 직원모집",
+      "region": "서울",
+      "place": "서울 강서구",
+      "career": "신입 · 경력1년↑",
+      "newbie": true,
+      "deadline": "채용시 마감",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815034",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)풀문",
+      "title": "행사기획자 모집 (입찰·제안·현장운영)",
+      "region": "제주",
+      "place": "제주 제주시 남녕로 40",
+      "career": "신입·경력 2년↑ · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "상시채용",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55693464",
+      "site": "사람인"
+    },
+    {
+      "company": "이스터마케팅서비스(주)",
+      "title": "MICE-프로모션, 국제회의, 행사기획, 컨벤션 정기채용 (신입)",
+      "region": "서울",
+      "place": "서울 중구",
+      "career": "신입 · 정규직",
+      "newbie": true,
+      "deadline": "상시채용",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55702910",
       "site": "사람인"
     }
   ]
