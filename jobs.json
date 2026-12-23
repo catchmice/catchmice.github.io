@@ -1,42 +1,6 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
-    {
-      "company": "(주)메쎄이상",
-      "title": "[수원메쎄] 전시영업 및 운영 채용",
-      "region": "경기",
-      "place": "경기 수원시 권선구",
-      "career": "경력무관(신입포함) · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-22",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55717517",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)수원메쎄",
-      "title": "[주식회사 수원메쎄] 전시운영 영업 담당자 채용공고",
-      "region": "경기",
-      "place": "경기 수원시 권선구",
-      "career": "신입·경력 1~10년 · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-22",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55716666",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)코엑스",
-      "title": "코엑스 이벤트서비스 운영 및 홍보 마케팅",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "경력무관 · 계약직(12개월)",
-      "newbie": true,
-      "deadline": "2026-12-22",
-      "pay": "회사 내규",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50542517",
-      "site": "잡코리아"
-    },
     {
       "company": "(주)비케이미디어",
       "title": "Convention Planner(국제회의, 전시) 채용 공고",
@@ -98,6 +62,18 @@
       "site": "사람인"
     },
     {
+      "company": "제이엠컴퍼니(jmcompany)",
+      "title": "[jmcompany] 전시회 및 박람회 기획/마케팅/운영 (신입·경력직)",
+      "region": "부산",
+      "place": "부산 해운대구 센텀중앙로 97 센텀스카이비즈 B동 508호",
+      "career": "경력 2년↑ · 대졸(2,3년)↑ · 정규직(수습 3개월)",
+      "newbie": false,
+      "deadline": "2026-12-24",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55658186",
+      "site": "사람인"
+    },
+    {
       "company": "(사)한국인공지능게임협회",
       "title": "사업기획&행사운영 담당자 모집",
       "region": "서울",
@@ -132,18 +108,6 @@
       "pay": "",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55666167",
       "site": "사람인"
-    },
-    {
-      "company": "에이플(주) (aT센터 MICE사업단)",
-      "title": "한국농수산식품유통공사(aT) 자회사 에이플㈜ MICE사업단 행정직 6급(홍보팀) 채용",
-      "region": "서울",
-      "place": "서울 서초구 (양재동 aT센터)",
-      "career": "경력무관 · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-25",
-      "pay": "연봉 3,340만원",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50429045",
-      "site": "잡코리아"
     },
     {
       "company": "(주)에디커뮤니케이션즈",
@@ -194,6 +158,18 @@
       "site": "사람인"
     },
     {
+      "company": "(사)한국독성학회",
+      "title": "한국독성학회 학회 사무국 직원 채용",
+      "region": "서울",
+      "place": "서울 중구",
+      "career": "신입·경력 1~4년 · 대졸(4년)↑ · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2026-12-27",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55904295",
+      "site": "사람인"
+    },
+    {
       "company": "(주)마이스풀",
       "title": "MICE사업 및 박람회(대한민국라면박람회 등) 담당자 모집",
       "region": "대전",
@@ -227,6 +203,18 @@
       "deadline": "2026-12-28",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55870502",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)인사이트모션",
+      "title": "(주)인사이트모션 신입/경력 직원 채용",
+      "region": "서울",
+      "place": "서울 영등포구",
+      "career": "신입·경력 3년↓·3년↑ · 학력무관 · 정규직·계약직",
+      "newbie": true,
+      "deadline": "2026-12-28",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55891578",
       "site": "사람인"
     },
     {
@@ -266,18 +254,6 @@
       "site": "사람인"
     },
     {
-      "company": "(주)하루컴퍼니",
-      "title": "행사·축제 수주 및 기획 매니저 채용",
-      "region": "광주·전남",
-      "place": "전남광주 담양군",
-      "career": "경력무관 · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-30",
-      "pay": "월급 260만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55704432",
-      "site": "사람인"
-    },
-    {
       "company": "(주)티에스엠",
       "title": "국제회의, 포럼, 기업행사, 컨퍼런스 법인영업직원 모집",
       "region": "서울",
@@ -288,6 +264,18 @@
       "pay": "연봉 협의",
       "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611300000990",
       "site": "인크루트"
+    },
+    {
+      "company": "(주)하루컴퍼니",
+      "title": "행사·축제 수주 및 기획 매니저 채용",
+      "region": "광주·전남",
+      "place": "전남광주 담양군",
+      "career": "경력무관 · 정규직",
+      "newbie": true,
+      "deadline": "2026-12-30",
+      "pay": "월급 260만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55704432",
+      "site": "사람인"
     },
     {
       "company": "(유)대현아이앤이",
@@ -362,16 +350,16 @@
       "site": "잡코리아"
     },
     {
-      "company": "(주)인터컴",
-      "title": "[(주)인터컴] 국제회의기획자 PCO 정기채용 - 신입/경력",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "신입·경력 2년↑ · 정규직(수습 3개월)",
-      "newbie": true,
-      "deadline": "2027-01-17",
-      "pay": "회사 내규",
-      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612010002161",
-      "site": "인크루트"
+      "company": "(주)이너프미디어",
+      "title": "[이너프미디어] 박물관·전시 콘텐츠 제안 기획자 채용",
+      "region": "경기",
+      "place": "경기 성남시 분당구 황새울로200번길 28 오너스타워 707호",
+      "career": "경력 1~5년 · 대졸(2,3년)↑ · 정규직(수습 3개월) · 포트폴리오 필수",
+      "newbie": false,
+      "deadline": "2026-12-31",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55813327",
+      "site": "사람인"
     },
     {
       "company": "(주)플랜업컴퍼니",
@@ -482,6 +470,18 @@
       "site": "잡코리아"
     },
     {
+      "company": "(주)더클라우드",
+      "title": "[신입/경력] MICE/전시/컨벤션/세미나 기획인재 모집",
+      "region": "서울",
+      "place": "서울 마포구 토정로14길 24 클라우드빌딩",
+      "career": "신입·경력 · 초대졸↑ · 정규직(수습 3개월)/계약직 6개월(전환 가능)",
+      "newbie": true,
+      "deadline": "2027-01-01",
+      "pay": "연봉 2,800만원 이상",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50287043",
+      "site": "잡코리아"
+    },
+    {
       "company": "(주)월드전람",
       "title": "[프랜차이즈 창업박람회] 전시기획팀 신입·경력 채용",
       "region": "경기",
@@ -539,6 +539,18 @@
       "deadline": "2027-01-03",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55746071",
+      "site": "사람인"
+    },
+    {
+      "company": "CSCOMPANY(CS컴퍼니)",
+      "title": "[정규직] 국제 행사(MICE) 기획 및 운영(PCO) 경력무관 채용",
+      "region": "경기",
+      "place": "경기 성남시 분당구 정자일로 1 코오롱트리폴리스1 (미금역 500m)",
+      "career": "경력무관(신입포함) · 대졸(2,3년)↑ · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2027-01-03",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55892757",
       "site": "사람인"
     },
     {
@@ -602,18 +614,6 @@
       "site": "잡코리아"
     },
     {
-      "company": "(주)스타원코퍼레이션",
-      "title": "[팬플리] K-POP 행사(사인회 등)관리 및 기획 운영",
-      "region": "경기",
-      "place": "경기 안양시 만안구",
-      "career": "신입·경력 · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-05",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55753309",
-      "site": "사람인"
-    },
-    {
       "company": "(재)여성기업종합지원센터",
       "title": "여성기업종합지원센터 직원 채용(영남권 지역센터 운영관리)",
       "region": "경북",
@@ -623,6 +623,18 @@
       "deadline": "2027-01-05",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55881714",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)스타원코퍼레이션",
+      "title": "[팬플리] K-POP 행사(사인회 등)관리 및 기획 운영",
+      "region": "경기",
+      "place": "경기 안양시 만안구",
+      "career": "신입·경력 · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-05",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55753309",
       "site": "사람인"
     },
     {
@@ -647,6 +659,18 @@
       "deadline": "2027-01-06",
       "pay": "",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55770978",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)빌드만",
+      "title": "[빌드만] 디지털전시 현장 운용 분야 채용",
+      "region": "서울",
+      "place": "서울 마포구",
+      "career": "경력무관(신입포함) · 학력무관 · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2027-01-06",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55912464",
       "site": "사람인"
     },
     {
@@ -782,6 +806,18 @@
       "site": "사람인"
     },
     {
+      "company": "가온컴퍼니",
+      "title": "MICE·전시·이벤트 기획 및 운영 프로젝트 매니저(PM) 채용",
+      "region": "대전",
+      "place": "대전 중구 태평동 265-24 광성빌딩 2층",
+      "career": "경력 2~10년 · 고졸↑ · 정규직(수습 3개월)/계약직",
+      "newbie": false,
+      "deadline": "2027-01-08",
+      "pay": "연봉 3,500만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55699643",
+      "site": "사람인"
+    },
+    {
       "company": "(주)버니커뮤니케이션즈",
       "title": "BTL 이벤트 프로모션 팝업 기획 등 PM채용",
       "region": "서울",
@@ -902,6 +938,18 @@
       "site": "잡코리아"
     },
     {
+      "company": "메디에이",
+      "title": "심포지엄/의료 컨벤션 기획 - 신입,경력(MICE,행사기획,홍보)",
+      "region": "서울",
+      "place": "서울 광진구 동일로 218 제이와이타워 5층",
+      "career": "신입·경력 1년↑ · 학력무관 · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2027-01-11",
+      "pay": "연봉 3,000~5,000만원",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50353799",
+      "site": "잡코리아"
+    },
+    {
       "company": "(주)소통하는나무",
       "title": "[수입자동차 브랜드] 팝업·전시·이벤트 BTL 기획자(AE) 채용",
       "region": "서울",
@@ -971,6 +1019,18 @@
       "deadline": "2027-01-15",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55580222",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)애프터눈",
+      "title": "[PCO/MICE] 문화예술 프로젝트 운영 담당 채용 (영어 필수)",
+      "region": "서울",
+      "place": "서울 마포구",
+      "career": "경력 3년↑ · 대졸(4년)↑ · 정규직·계약직",
+      "newbie": false,
+      "deadline": "2027-01-15",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55907526",
       "site": "사람인"
     },
     {
@@ -1130,6 +1190,18 @@
       "site": "사람인"
     },
     {
+      "company": "(주)인터컴",
+      "title": "[(주)인터컴] 국제회의기획자 PCO 정기채용 - 신입/경력",
+      "region": "서울",
+      "place": "서울 강남구",
+      "career": "신입·경력 2년↑ · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2027-01-17",
+      "pay": "회사 내규",
+      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612010002161",
+      "site": "인크루트"
+    },
+    {
       "company": "(주)플랜마이스터",
       "title": "[신입/경력] MICE / 컨벤션 / 국제회의",
       "region": "서울",
@@ -1154,6 +1226,18 @@
       "site": "잡코리아"
     },
     {
+      "company": "사단법인 한국애견연맹",
+      "title": "사)한국애견연맹 사무처 전략기획팀 신입직원 모집",
+      "region": "서울",
+      "place": "서울 도봉구",
+      "career": "경력무관 · 정규직(수습 2개월)",
+      "newbie": true,
+      "deadline": "2027-01-17",
+      "pay": "연봉 3,200~3,400만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55879469",
+      "site": "사람인"
+    },
+    {
       "company": "코리아컨벤션서비스",
       "title": "국제회의기획자 모집(세계청신경종양학회)",
       "region": "서울",
@@ -1166,16 +1250,16 @@
       "site": "사람인"
     },
     {
-      "company": "사단법인 한국애견연맹",
-      "title": "사)한국애견연맹 사무처 전략기획팀 신입직원 모집",
-      "region": "서울",
-      "place": "서울 도봉구",
-      "career": "경력무관 · 정규직(수습 2개월)",
+      "company": "(주)올림커뮤니케이션즈",
+      "title": "[신입] 행사기획자 모집",
+      "region": "충북",
+      "place": "충북 청주시",
+      "career": "신입 · 정규직(수습 3개월)",
       "newbie": true,
-      "deadline": "2027-01-17",
-      "pay": "연봉 3,200~3,400만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55879469",
-      "site": "사람인"
+      "deadline": "2027-01-18",
+      "pay": "면접 후 결정",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50561915",
+      "site": "잡코리아"
     },
     {
       "company": "(주)제이디스",
@@ -1202,18 +1286,6 @@
       "site": "사람인"
     },
     {
-      "company": "(주)올림커뮤니케이션즈",
-      "title": "[신입] 행사기획자 모집",
-      "region": "충북",
-      "place": "충북 청주시",
-      "career": "신입 · 정규직(수습 3개월)",
-      "newbie": true,
-      "deadline": "2027-01-18",
-      "pay": "면접 후 결정",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50561915",
-      "site": "잡코리아"
-    },
-    {
       "company": "(주)제이비컴즈",
       "title": "축제,공연,프로모션 기획,연출",
       "region": "서울",
@@ -1223,6 +1295,18 @@
       "deadline": "2027-01-19",
       "pay": "월급 300만원",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55887900",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)광장이엔티",
+      "title": "MICE, 공공기관 이벤트 경력 기획자 모집",
+      "region": "서울",
+      "place": "서울 마포구",
+      "career": "경력무관(신입제외) · 학력무관 · 정규직",
+      "newbie": false,
+      "deadline": "2027-01-20",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55891382",
       "site": "사람인"
     },
     {
@@ -1248,6 +1332,66 @@
       "pay": "회사 내규(면접 후 결정)",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50542014",
       "site": "잡코리아"
+    },
+    {
+      "company": "(주)엔아이에이",
+      "title": "[엔아이에이] 전시기획팀 기획자 채용",
+      "region": "서울",
+      "place": "서울 성동구 연무장길 76 성수 AK밸리 804호",
+      "career": "경력무관(신입제외) · 대졸(4년)↑ · 정규직(수습 3개월) · 영어 능통 필수",
+      "newbie": false,
+      "deadline": "2027-01-20",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55892402",
+      "site": "사람인"
+    },
+    {
+      "company": "한국수퍼마켓협동조합연합회",
+      "title": "한국수퍼마켓협동조합연합회에서 홍보 및 대외협력 담당자를 찾고 있어요",
+      "region": "서울",
+      "place": "서울 영등포구",
+      "career": "경력 2~3년 · 대졸(4년)↑ · 정규직(수습 3개월)",
+      "newbie": false,
+      "deadline": "2027-01-20",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55890378",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)리컴스위드",
+      "title": "2027년 이벤트컨벤션 사업부 정규직 채용",
+      "region": "서울",
+      "place": "서울 성동구",
+      "career": "신입·경력 10년↓ · 학력무관 · 정규직·계약직·인턴직",
+      "newbie": true,
+      "deadline": "2027-01-21",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55901346",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)컬처스원",
+      "title": "[행사기획] 기업행사·BTL·MICE·축제 기획/운영 경력직 채용",
+      "region": "서울",
+      "place": "서울 마포구",
+      "career": "경력 1년↑ · 학력무관 · 정규직",
+      "newbie": false,
+      "deadline": "2027-01-21",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55906066",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)프리미엄패스인터내셔널",
+      "title": "영어권 전략기획실 채용공고",
+      "region": "서울",
+      "place": "서울 강서구",
+      "career": "신입·경력(년수무관) · 대졸(2,3년)↑ · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2027-01-21",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55903388",
+      "site": "사람인"
     },
     {
       "company": "㈜제이피앤씨",
@@ -1310,6 +1454,18 @@
       "site": "사람인"
     },
     {
+      "company": "(주)고암",
+      "title": "청주오스코 컨벤션센터 행사지원팀원 채용(컨벤션·AV운영)",
+      "region": "충북",
+      "place": "충북 청주시",
+      "career": "경력무관 · 계약직(3개월 수습·갱신)",
+      "newbie": true,
+      "deadline": "2027-01-31",
+      "pay": "월급 270~290만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55819295",
+      "site": "사람인"
+    },
+    {
       "company": "(주)리짓컴",
       "title": "행사 기획 및 진행 마케팅 담당자",
       "region": "서울",
@@ -1319,6 +1475,18 @@
       "deadline": "2027-01-31",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55832404",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)시지바이오",
+      "title": "[CGBIO] CEM팀 Convention · Education 담당 채용",
+      "region": "서울",
+      "place": "서울 성동구",
+      "career": "경력 2년↑ · 대졸(4년)↑ · 정규직",
+      "newbie": false,
+      "deadline": "2027-01-31",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55903780",
       "site": "사람인"
     },
     {
@@ -1355,18 +1523,6 @@
       "deadline": "2027-01-31",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55733496",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)고암",
-      "title": "청주오스코 컨벤션센터 행사지원팀원 채용(컨벤션·AV운영)",
-      "region": "충북",
-      "place": "충북 청주시",
-      "career": "경력무관 · 계약직(3개월 수습·갱신)",
-      "newbie": true,
-      "deadline": "2027-01-31",
-      "pay": "월급 270~290만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55819295",
       "site": "사람인"
     },
     {
@@ -1562,6 +1718,30 @@
       "site": "사람인"
     },
     {
+      "company": "(주)프롬에이스",
+      "title": "행사, 축제, 이벤트, MICE 분야 경력 및 신입사원 모집",
+      "region": "충북",
+      "place": "충북 청주시 청원구 무심동로660번길 40",
+      "career": "경력무관(신입포함) · 대졸(2,3년)↑ · 정규직(수습 3개월)/계약직 1개월",
+      "newbie": true,
+      "deadline": "상시",
+      "pay": "연봉 2,880만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55897220",
+      "site": "사람인"
+    },
+    {
+      "company": "대한결핵 및 호흡기학회",
+      "title": "[대한결핵 및 호흡기학회] 일반 사무직 직원 채용 공고",
+      "region": "서울",
+      "place": "서울 서초구 반포대로 58 서초아트자이 101-605",
+      "career": "경력무관 · 초대졸↑ · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "상시",
+      "pay": "회사 내규",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50313249",
+      "site": "잡코리아"
+    },
+    {
       "company": "덱스코",
       "title": "[덱스코 포항] AI 활용 MICE 기획·제안서 신입·경력 채용",
       "region": "경북",
@@ -1742,6 +1922,42 @@
       "site": "사람인"
     },
     {
+      "company": "(주)풀문",
+      "title": "행사기획자 모집 (입찰·제안·현장운영)",
+      "region": "제주",
+      "place": "제주 제주시 남녕로 40",
+      "career": "신입·경력 2년↑ · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "상시채용",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55693464",
+      "site": "사람인"
+    },
+    {
+      "company": "이스터마케팅서비스(주)",
+      "title": "MICE-프로모션, 국제회의, 행사기획, 컨벤션 정기채용 (신입)",
+      "region": "서울",
+      "place": "서울 중구",
+      "career": "신입 · 정규직",
+      "newbie": true,
+      "deadline": "상시채용",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55702910",
+      "site": "사람인"
+    },
+    {
+      "company": "(사)한국바이오의약품협회",
+      "title": "한국바이오의약품협회 신규직원 상시채용",
+      "region": "서울",
+      "place": "서울 강남구",
+      "career": "신입·경력 · 대졸(4년)↑ · 정규직/계약직",
+      "newbie": true,
+      "deadline": "채용시",
+      "pay": "회사 내규",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388214",
+      "site": "잡코리아"
+    },
+    {
       "company": "(사)한국핀테크산업협회",
       "title": "한국핀테크산업협회 회원지원팀 직원채용 공고",
       "region": "서울",
@@ -1751,6 +1967,30 @@
       "deadline": "채용시",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759262",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)씨포스트제주",
+      "title": "축제, 문화행사, 전시 및 컨벤션 행사기획자 채용 (신입, 경력)",
+      "region": "제주",
+      "place": "제주 제주시",
+      "career": "신입·경력 3년↑ · 학력무관 · 정규직(신입 인턴 3개월 후 전환)",
+      "newbie": true,
+      "deadline": "채용시",
+      "pay": "연봉 3,000만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55892851",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)아트나",
+      "title": "주식회사 아트나 전시기획 기획·전략 기획자 채용 공고",
+      "region": "서울",
+      "place": "서울 마포구 성미산로 28-1",
+      "career": "경력무관(신입제외) · 학력무관 · 정규직(수습 3개월)",
+      "newbie": false,
+      "deadline": "채용시",
+      "pay": "연봉 3,000만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55404371",
       "site": "사람인"
     },
     {
@@ -1775,6 +2015,18 @@
       "deadline": "채용시",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55844005",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)위드커뮤니케이션즈",
+      "title": "문화콘텐츠(MICE) 행사 기획 및 운영 분야(경력) 채용",
+      "region": "대구",
+      "place": "대구 남구 현충로 206 신화빌딩 3층",
+      "career": "경력 1년↑ · 대졸(4년)↑ · 정규직(수습 3개월)",
+      "newbie": false,
+      "deadline": "채용시",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55599478",
       "site": "사람인"
     },
     {
@@ -1826,6 +2078,18 @@
       "site": "사람인"
     },
     {
+      "company": "현대프라퍼티(주)",
+      "title": "[충주/현대그룹계열사] 현대엘리베이터 의전·MICE 운영 담당자 채용",
+      "region": "충북",
+      "place": "충북 충주시 충주산단1로 128 현대엘리베이터 충주 본사",
+      "career": "경력무관 · 대졸↑ · 계약직 12개월(정규직 전환 가능)",
+      "newbie": true,
+      "deadline": "채용시",
+      "pay": "회사 내규",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50438208",
+      "site": "잡코리아"
+    },
+    {
       "company": "(주)디에이블크리에이티브",
       "title": "[기획/연출] 이벤트 프로모션 2027 상반기 신입&경력 채용",
       "region": "서울",
@@ -1848,198 +2112,6 @@
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815034",
       "site": "사람인"
-    },
-    {
-      "company": "(주)풀문",
-      "title": "행사기획자 모집 (입찰·제안·현장운영)",
-      "region": "제주",
-      "place": "제주 제주시 남녕로 40",
-      "career": "신입·경력 2년↑ · 정규직(수습 3개월)",
-      "newbie": true,
-      "deadline": "상시채용",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55693464",
-      "site": "사람인"
-    },
-    {
-      "company": "이스터마케팅서비스(주)",
-      "title": "MICE-프로모션, 국제회의, 행사기획, 컨벤션 정기채용 (신입)",
-      "region": "서울",
-      "place": "서울 중구",
-      "career": "신입 · 정규직",
-      "newbie": true,
-      "deadline": "상시채용",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55702910",
-      "site": "사람인"
-    },
-    {
-      "company": "CSCOMPANY(CS컴퍼니)",
-      "title": "[정규직] 국제 행사(MICE) 기획 및 운영(PCO) 경력무관 채용",
-      "region": "경기",
-      "place": "경기 성남시 분당구 정자일로 1 코오롱트리폴리스1 (미금역 500m)",
-      "career": "경력무관(신입포함) · 대졸(2,3년)↑ · 정규직(수습 3개월)",
-      "newbie": true,
-      "deadline": "2027-01-03",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55892757",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)프롬에이스",
-      "title": "행사, 축제, 이벤트, MICE 분야 경력 및 신입사원 모집",
-      "region": "충북",
-      "place": "충북 청주시 청원구 무심동로660번길 40",
-      "career": "경력무관(신입포함) · 대졸(2,3년)↑ · 정규직(수습 3개월)/계약직 1개월",
-      "newbie": true,
-      "deadline": "상시",
-      "pay": "연봉 2,880만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55897220",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)위드커뮤니케이션즈",
-      "title": "문화콘텐츠(MICE) 행사 기획 및 운영 분야(경력) 채용",
-      "region": "대구",
-      "place": "대구 남구 현충로 206 신화빌딩 3층",
-      "career": "경력 1년↑ · 대졸(4년)↑ · 정규직(수습 3개월)",
-      "newbie": false,
-      "deadline": "채용시",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55599478",
-      "site": "사람인"
-    },
-    {
-      "company": "가온컴퍼니",
-      "title": "MICE·전시·이벤트 기획 및 운영 프로젝트 매니저(PM) 채용",
-      "region": "대전",
-      "place": "대전 중구 태평동 265-24 광성빌딩 2층",
-      "career": "경력 2~10년 · 고졸↑ · 정규직(수습 3개월)/계약직",
-      "newbie": false,
-      "deadline": "2027-01-08",
-      "pay": "연봉 3,500만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55699643",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)씨포스트제주",
-      "title": "축제, 문화행사, 전시 및 컨벤션 행사기획자 채용 (신입, 경력)",
-      "region": "제주",
-      "place": "제주 제주시",
-      "career": "신입·경력 3년↑ · 학력무관 · 정규직(신입 인턴 3개월 후 전환)",
-      "newbie": true,
-      "deadline": "채용시",
-      "pay": "연봉 3,000만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55892851",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)엔아이에이",
-      "title": "[엔아이에이] 전시기획팀 기획자 채용",
-      "region": "서울",
-      "place": "서울 성동구 연무장길 76 성수 AK밸리 804호",
-      "career": "경력무관(신입제외) · 대졸(4년)↑ · 정규직(수습 3개월) · 영어 능통 필수",
-      "newbie": false,
-      "deadline": "2027-01-20",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55892402",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)아트나",
-      "title": "주식회사 아트나 전시기획 기획·전략 기획자 채용 공고",
-      "region": "서울",
-      "place": "서울 마포구 성미산로 28-1",
-      "career": "경력무관(신입제외) · 학력무관 · 정규직(수습 3개월)",
-      "newbie": false,
-      "deadline": "채용시",
-      "pay": "연봉 3,000만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55404371",
-      "site": "사람인"
-    },
-    {
-      "company": "제이엠컴퍼니(jmcompany)",
-      "title": "[jmcompany] 전시회 및 박람회 기획/마케팅/운영 (신입·경력직)",
-      "region": "부산",
-      "place": "부산 해운대구 센텀중앙로 97 센텀스카이비즈 B동 508호",
-      "career": "경력 2년↑ · 대졸(2,3년)↑ · 정규직(수습 3개월)",
-      "newbie": false,
-      "deadline": "2026-12-24",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55658186",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)이너프미디어",
-      "title": "[이너프미디어] 박물관·전시 콘텐츠 제안 기획자 채용",
-      "region": "경기",
-      "place": "경기 성남시 분당구 황새울로200번길 28 오너스타워 707호",
-      "career": "경력 1~5년 · 대졸(2,3년)↑ · 정규직(수습 3개월) · 포트폴리오 필수",
-      "newbie": false,
-      "deadline": "2026-12-31",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55813327",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)더클라우드",
-      "title": "[신입/경력] MICE/전시/컨벤션/세미나 기획인재 모집",
-      "region": "서울",
-      "place": "서울 마포구 토정로14길 24 클라우드빌딩",
-      "career": "신입·경력 · 초대졸↑ · 정규직(수습 3개월)/계약직 6개월(전환 가능)",
-      "newbie": true,
-      "deadline": "2027-01-01",
-      "pay": "연봉 2,800만원 이상",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50287043",
-      "site": "잡코리아"
-    },
-    {
-      "company": "메디에이",
-      "title": "심포지엄/의료 컨벤션 기획 - 신입,경력(MICE,행사기획,홍보)",
-      "region": "서울",
-      "place": "서울 광진구 동일로 218 제이와이타워 5층",
-      "career": "신입·경력 1년↑ · 학력무관 · 정규직(수습 3개월)",
-      "newbie": true,
-      "deadline": "2027-01-11",
-      "pay": "연봉 3,000~5,000만원",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50353799",
-      "site": "잡코리아"
-    },
-    {
-      "company": "현대프라퍼티(주)",
-      "title": "[충주/현대그룹계열사] 현대엘리베이터 의전·MICE 운영 담당자 채용",
-      "region": "충북",
-      "place": "충북 충주시 충주산단1로 128 현대엘리베이터 충주 본사",
-      "career": "경력무관 · 대졸↑ · 계약직 12개월(정규직 전환 가능)",
-      "newbie": true,
-      "deadline": "채용시",
-      "pay": "회사 내규",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50438208",
-      "site": "잡코리아"
-    },
-    {
-      "company": "(사)한국바이오의약품협회",
-      "title": "한국바이오의약품협회 신규직원 상시채용",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "신입·경력 · 대졸(4년)↑ · 정규직/계약직",
-      "newbie": true,
-      "deadline": "채용시",
-      "pay": "회사 내규",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388214",
-      "site": "잡코리아"
-    },
-    {
-      "company": "대한결핵 및 호흡기학회",
-      "title": "[대한결핵 및 호흡기학회] 일반 사무직 직원 채용 공고",
-      "region": "서울",
-      "place": "서울 서초구 반포대로 58 서초아트자이 101-605",
-      "career": "경력무관 · 초대졸↑ · 정규직(수습 3개월)",
-      "newbie": true,
-      "deadline": "상시",
-      "pay": "회사 내규",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50313249",
-      "site": "잡코리아"
     }
   ]
 }
