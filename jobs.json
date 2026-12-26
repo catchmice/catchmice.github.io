@@ -1214,6 +1214,18 @@
       "site": "사람인"
     },
     {
+      "company": "(사)한국첨단자동차기술협회",
+      "title": "(사)한국첨단자동차기술협회 기술사업팀 경력 채용",
+      "region": "경기",
+      "place": "경기 성남시 수정구",
+      "career": "경력 3년↓(상세요강 경력 3년↑·주임급) · 대졸(4년)↑ · 정규직(수습 3개월)",
+      "newbie": false,
+      "deadline": "2027-01-20",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55920914",
+      "site": "사람인"
+    },
+    {
       "company": "(주)광장이엔티",
       "title": "MICE, 공공기관 이벤트 경력 기획자 모집",
       "region": "서울",
@@ -1271,18 +1283,6 @@
       "deadline": "2027-01-20",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55890378",
-      "site": "사람인"
-    },
-    {
-      "company": "(사)한국첨단자동차기술협회",
-      "title": "(사)한국첨단자동차기술협회 기술사업팀 경력 채용",
-      "region": "경기",
-      "place": "경기 성남시 수정구",
-      "career": "경력 3년↓(상세요강 경력 3년↑·주임급) · 대졸(4년)↑ · 정규직(수습 3개월)",
-      "newbie": false,
-      "deadline": "2027-01-20",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55920914",
       "site": "사람인"
     },
     {
@@ -1346,39 +1346,15 @@
       "site": "잡코리아"
     },
     {
-      "company": "(주)유니드마이스",
-      "title": "주식회사유니드마이스 여행사 기획·전략 사무보조 및 OP 채용 공고",
+      "company": "(주)옥터파트너스",
+      "title": "(주)옥터파트너스에서 정부사업과 오프라인 행사를 함께 만들어가요",
       "region": "서울",
-      "place": "서울 종로구",
-      "career": "경력무관 · 정규직",
-      "newbie": true,
+      "place": "서울 영등포구 (영등포구청역)",
+      "career": "경력무관(신입제외) · 학력무관 · 정규직(수습 3개월)",
+      "newbie": false,
       "deadline": "2027-01-23",
       "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55658054",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)위플커뮤니케이션",
-      "title": "공감 할 줄 아는 감각 있는 기획자를 찾습니다",
-      "region": "서울",
-      "place": "서울 마포구 (홍대입구역)",
-      "career": "신입·경력 3년↓ · 학력무관 · 정규직(수습 3개월)",
-      "newbie": true,
-      "deadline": "2027-01-23",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55923340",
-      "site": "사람인"
-    },
-    {
-      "company": "주식회사 피앤엠(P&M)",
-      "title": "국제회의, 정부 및 공공기관, 제약세미나 기획 및 운영",
-      "region": "서울",
-      "place": "서울 강남구 (선릉역)",
-      "career": "신입·경력 3년↑ · 대졸(2,3년)↑ · 정규직(수습 3개월) · TOEIC 750↑",
-      "newbie": true,
-      "deadline": "2027-01-23",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55921880",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55926418",
       "site": "사람인"
     },
     {
@@ -1394,6 +1370,30 @@
       "site": "사람인"
     },
     {
+      "company": "(주)위플커뮤니케이션",
+      "title": "공감 할 줄 아는 감각 있는 기획자를 찾습니다",
+      "region": "서울",
+      "place": "서울 마포구 (홍대입구역)",
+      "career": "신입·경력 3년↓ · 학력무관 · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2027-01-23",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55923340",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)유니드마이스",
+      "title": "주식회사유니드마이스 여행사 기획·전략 사무보조 및 OP 채용 공고",
+      "region": "서울",
+      "place": "서울 종로구",
+      "career": "경력무관 · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-23",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55658054",
+      "site": "사람인"
+    },
+    {
       "company": "(주)이씨온플러스",
       "title": "스포츠 이벤트 & 프로스포츠(축구,배구 등) 운영 총괄",
       "region": "충북",
@@ -1406,15 +1406,39 @@
       "site": "사람인"
     },
     {
-      "company": "(주)옥터파트너스",
-      "title": "(주)옥터파트너스에서 정부사업과 오프라인 행사를 함께 만들어가요",
+      "company": "주식회사 피앤엠(P&M)",
+      "title": "국제회의, 정부 및 공공기관, 제약세미나 기획 및 운영",
       "region": "서울",
-      "place": "서울 영등포구 (영등포구청역)",
-      "career": "경력무관(신입제외) · 학력무관 · 정규직(수습 3개월)",
-      "newbie": false,
+      "place": "서울 강남구 (선릉역)",
+      "career": "신입·경력 3년↑ · 대졸(2,3년)↑ · 정규직(수습 3개월) · TOEIC 750↑",
+      "newbie": true,
       "deadline": "2027-01-23",
       "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55926418",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55921880",
+      "site": "사람인"
+    },
+    {
+      "company": "피엠인터내셔널코리아(유)",
+      "title": "[육아휴직 대체] 이벤트 기획·운영 담당자(Event Planner)",
+      "region": "서울",
+      "place": "서울 영등포구 (국회의사당역)",
+      "career": "경력무관(신입포함) · 대졸(4년)↑ · 계약직 1년(육아휴직 대체)",
+      "newbie": true,
+      "deadline": "2027-01-23",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55921694",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)탑스탠다드",
+      "title": "MICE/심포지엄 운영기획 채용",
+      "region": "경기",
+      "place": "경기 시흥시",
+      "career": "경력 · 고졸↑ · 정규직",
+      "newbie": false,
+      "deadline": "2027-01-24",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55925730",
       "site": "사람인"
     },
     {
@@ -2030,6 +2054,18 @@
       "site": "사람인"
     },
     {
+      "company": "(주)엠앤씨 이노베이션",
+      "title": "[신입/경력] MICE 분야 수출상담회·해외전시회 기획 운영",
+      "region": "서울",
+      "place": "서울 강서구 (가양역)",
+      "career": "경력무관(신입포함) · 대졸(4년)↑ · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "채용시",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55916737",
+      "site": "사람인"
+    },
+    {
       "company": "(주)위드커뮤니케이션즈",
       "title": "문화콘텐츠(MICE) 행사 기획 및 운영 분야(경력) 채용",
       "region": "대구",
@@ -2136,42 +2172,6 @@
       "pay": "회사 내규",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50438208",
       "site": "잡코리아"
-    },
-    {
-      "company": "(주)엠앤씨 이노베이션",
-      "title": "[신입/경력] MICE 분야 수출상담회·해외전시회 기획 운영",
-      "region": "서울",
-      "place": "서울 강서구 (가양역)",
-      "career": "경력무관(신입포함) · 대졸(4년)↑ · 정규직(수습 3개월)",
-      "newbie": true,
-      "deadline": "채용시",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55916737",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)탑스탠다드",
-      "title": "MICE/심포지엄 운영기획 채용",
-      "region": "경기",
-      "place": "경기 시흥시",
-      "career": "경력 · 고졸↑ · 정규직",
-      "newbie": false,
-      "deadline": "2027-01-24",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55925730",
-      "site": "사람인"
-    },
-    {
-      "company": "피엠인터내셔널코리아(유)",
-      "title": "[육아휴직 대체] 이벤트 기획·운영 담당자(Event Planner)",
-      "region": "서울",
-      "place": "서울 영등포구 (국회의사당역)",
-      "career": "경력무관(신입포함) · 대졸(4년)↑ · 계약직 1년(육아휴직 대체)",
-      "newbie": true,
-      "deadline": "2027-01-23",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55921694",
-      "site": "사람인"
     }
   ]
 }
