@@ -1,30 +1,6 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
-    {
-      "company": "(주)탑스탠다드",
-      "title": "MICE/심포지엄 운영기획 채용",
-      "region": "경기",
-      "place": "경기 시흥시",
-      "career": "경력 · 정규직",
-      "newbie": false,
-      "deadline": "2026-12-25",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55677664",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)피아이오컴퍼니",
-      "title": "[PIOVERSE] MICE·전시·팝업 오프라인팀 팀원 채용",
-      "region": "서울",
-      "place": "서울 금천구 (가산디지털단지역)",
-      "career": "경력 1년↑ · 정규직",
-      "newbie": false,
-      "deadline": "2026-12-25",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55666167",
-      "site": "사람인"
-    },
     {
       "company": "(주)에디커뮤니케이션즈",
       "title": "축제/행사/프로모션기획자 신입/경력 모집",
@@ -2171,6 +2147,30 @@
       "deadline": "채용시",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55916737",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)탑스탠다드",
+      "title": "MICE/심포지엄 운영기획 채용",
+      "region": "경기",
+      "place": "경기 시흥시",
+      "career": "경력 · 고졸↑ · 정규직",
+      "newbie": false,
+      "deadline": "2027-01-24",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55925730",
+      "site": "사람인"
+    },
+    {
+      "company": "피엠인터내셔널코리아(유)",
+      "title": "[육아휴직 대체] 이벤트 기획·운영 담당자(Event Planner)",
+      "region": "서울",
+      "place": "서울 영등포구 (국회의사당역)",
+      "career": "경력무관(신입포함) · 대졸(4년)↑ · 계약직 1년(육아휴직 대체)",
+      "newbie": true,
+      "deadline": "2027-01-23",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55921694",
       "site": "사람인"
     }
   ]

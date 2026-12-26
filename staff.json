@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
-    {
-      "title": "창원컨벤션센터 전시장 친환경제품 판매사원 모집",
-      "org": "에센시에르",
-      "kind": "스태프·운영요원",
-      "event": "창원컨벤션센터 전시장",
-      "region": "경남 창원시",
-      "period": "단기(1주일 이하) · 주4일 · 시간협의",
-      "deadline": "2026-12-25",
-      "pay": "시급 11,000원",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148848854",
-      "src": "알바천국"
-    },
     {
       "title": "[4일/1일] 코엑스 2026 서울일러스트레이션페어 STAFF 모집",
       "org": "㈜시스포유",
@@ -576,6 +564,30 @@
       "pay": "시급 10,320원 (주휴별도)",
       "url": "https://firstdot.co.kr/news/index.php?section=10930",
       "src": "퍼스트닷"
+    },
+    {
+      "title": "2027 대구국제섬유박람회(PID) 전시회 보조 단기인력 모집",
+      "org": "(사)대구경북섬유산업연합회",
+      "kind": "스태프·운영요원",
+      "event": "2027 대구국제섬유박람회(PID)",
+      "region": "대구 동구",
+      "period": "계약직 3개월 · 주 5일 09:00~18:00",
+      "deadline": "2026-12-30",
+      "pay": "시급 10,700원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55924448",
+      "src": "사람인"
+    },
+    {
+      "title": "[NC전주웨이브] 겨울방학 곤충 특별전 운영 아르바이트 모집",
+      "org": "옐로우지브라",
+      "kind": "스태프·운영요원",
+      "event": "NC전주웨이브 「최강 곤충 배틀전」",
+      "region": "전북 전주시 완산구",
+      "period": "2027-01-05~03-01 · 10:30~19:30",
+      "deadline": "2027-01-03",
+      "pay": "월 230만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55933882",
+      "src": "사람인"
     }
   ]
 }
