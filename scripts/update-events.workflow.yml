@@ -1,0 +1,41 @@
+name: Refresh CatchMICE events and search pages
+on:
+  schedule:
+    - cron: '10 23 * * *' # 08:10 KST, after existing 07:00 job/news update
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: catchmice-events-data
+  cancel-in-progress: false
+jobs:
+  update:
+    # Only the approved production default branch can publish data.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Collect validated public schedule metadata
+        id: events
+        continue-on-error: true
+        run: python scripts/update_events.py
+      - name: Record collection failure without deleting events
+        if: steps.events.outcome == 'failure'
+        run: echo "::warning::Event collection failed; previous event data preserved."
+      - name: Refresh crawlable pages and inventory history
+        run: python scripts/build_site.py
+      - name: Commit only generated data and pages
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add events.json sitemap.xml rss.xml calendar/ events/ jobs/ bids/ staff/ news/ papers/ guide/ walk/ crew/ ai/ data/history/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore(data): refresh event calendar and SEO inventory"
+          git pull --rebase origin main
+          git push origin HEAD:main

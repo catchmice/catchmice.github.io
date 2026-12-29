@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-29",
   "items": [
     {
       "title": "2026 대전미래교육박람회",
@@ -14,18 +14,6 @@
       "src": "MICE365"
     },
     {
-      "title": "2026 블록체인 진흥주간",
-      "type": "컨벤션",
-      "region": "서울",
-      "venue": "코엑스 컨퍼런스룸 E",
-      "start": "2026-11-25",
-      "end": "2026-11-26",
-      "deadline": null,
-      "desc": "과기정통부가 여는 블록체인 행사로 강연·전시와 법률·해외진출·취업 상담이 무료로 열려요.",
-      "url": "https://www.kmjournal.net/news/articleView.html?idxno=14258",
-      "src": "KMJ"
-    },
-    {
       "title": "2026 대한민국 정부혁신박람회",
       "type": "전시회",
       "region": "경기",
@@ -36,6 +24,18 @@
       "desc": "행정안전부가 여는 정부혁신 박람회로, AI·거브테크 솔루션 전시와 포럼을 무료로 볼 수 있어요.",
       "url": "https://www.kintex.com/web/ko/event/view.do?seq=26060815",
       "src": "킨텍스"
+    },
+    {
+      "title": "2026 블록체인 진흥주간",
+      "type": "컨벤션",
+      "region": "서울",
+      "venue": "코엑스 컨퍼런스룸 E",
+      "start": "2026-11-25",
+      "end": "2026-11-26",
+      "deadline": null,
+      "desc": "과기정통부가 여는 블록체인 행사로 강연·전시와 법률·해외진출·취업 상담이 무료로 열려요.",
+      "url": "https://www.kmjournal.net/news/articleView.html?idxno=14258",
+      "src": "KMJ"
     },
     {
       "title": "2026 스마트건설·안전·AI 엑스포",
@@ -50,16 +50,16 @@
       "src": "킨텍스"
     },
     {
-      "title": "디자인코리아 2026",
+      "title": "2026 코리아 핀테크 위크",
       "type": "전시회",
       "region": "서울",
-      "venue": "코엑스 B홀",
+      "venue": "aT센터 제1·2전시장",
       "start": "2026-11-25",
-      "end": "2026-11-29",
+      "end": "2026-11-27",
       "deadline": null,
-      "desc": "산업통상부와 한국디자인진흥원이 여는 종합 디자인 박람회로, 생성형 AI 디자인과 GD 선정작 등을 볼 수 있어요.",
-      "url": "https://www.coex.co.kr/exhibitions/%eb%94%94%ec%9e%90%ec%9d%b8%ec%bd%94%eb%a6%ac%ec%95%84-2026/?var_page=-1&list_type=CAL&cy=2026&cm=11",
-      "src": "코엑스"
+      "desc": "핀테크 기업 기술 전시와 세미나, 스타트업 투자설명회가 함께 열리는 금융 기술 행사예요.",
+      "url": "https://www.mice365.com/exhibitions/코리아-핀테크-위크-635bc2a0",
+      "src": "MICE365"
     },
     {
       "title": "IQT KOREA 2026",
@@ -74,16 +74,16 @@
       "src": "MICE365"
     },
     {
-      "title": "2026 코리아 핀테크 위크",
+      "title": "디자인코리아 2026",
       "type": "전시회",
       "region": "서울",
-      "venue": "aT센터 제1·2전시장",
+      "venue": "코엑스 B홀",
       "start": "2026-11-25",
-      "end": "2026-11-27",
+      "end": "2026-11-29",
       "deadline": null,
-      "desc": "핀테크 기업 기술 전시와 세미나, 스타트업 투자설명회가 함께 열리는 금융 기술 행사예요.",
-      "url": "https://www.mice365.com/exhibitions/코리아-핀테크-위크-635bc2a0",
-      "src": "MICE365"
+      "desc": "산업통상부와 한국디자인진흥원이 여는 종합 디자인 박람회로, 생성형 AI 디자인과 GD 선정작 등을 볼 수 있어요.",
+      "url": "https://www.coex.co.kr/exhibitions/%eb%94%94%ec%9e%90%ec%9d%b8%ec%bd%94%eb%a6%ac%ec%95%84-2026/?var_page=-1&list_type=CAL&cy=2026&cm=11",
+      "src": "코엑스"
     },
     {
       "title": "소싱인마켓 2026",
@@ -122,15 +122,39 @@
       "src": "MICE365"
     },
     {
-      "title": "제11회 대한민국 소프트웨어 대전, 소프트웨이브 2026",
+      "title": "2026 대한민국발명특허대전",
       "type": "전시회",
       "region": "서울",
-      "venue": "코엑스 A홀",
+      "venue": "코엑스 C홀",
       "start": "2026-12-02",
-      "end": "2026-12-04",
+      "end": "2026-12-05",
       "deadline": null,
-      "desc": "AI, 융합SW, 게임·콘텐츠 SW 등 소프트웨어 제품이 고객을 만나는 무료 입장 비즈니스 전시회예요.",
-      "url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c11%ed%9a%8c-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad-%ec%86%8c%ed%94%84%ed%8a%b8%ec%9b%a8%ec%96%b4-%eb%8c%80%ec%a0%84-%ec%86%8c%ed%94%84%ed%8a%b8%ec%9b%a8%ec%9d%b4%eb%b8%8c-2026/?var_page=-1&list_type=CAL&cy=2026&cm=11",
+      "desc": "국내 우수 발명품과 특허 기술을 소개하는 발명·특허 전시회예요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?var_page=2&search_start_date=2026.11.21&search_end_date=2026.12.21&list_type=LIST",
+      "src": "코엑스"
+    },
+    {
+      "title": "2026 서울국제발명전시회",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 C홀",
+      "start": "2026-12-02",
+      "end": "2026-12-05",
+      "deadline": null,
+      "desc": "세계 각국의 발명품과 신기술이 출품되어 시상과 기술거래가 이뤄지는 국제 발명 전시회예요.",
+      "url": "https://www.kipa.org/siif_en/jsp/2025/visitSchedule.jsp",
+      "src": "한국발명진흥회"
+    },
+    {
+      "title": "2026 월드 웹툰 페스티벌",
+      "type": "축제",
+      "region": "서울",
+      "venue": "코엑스 B홀",
+      "start": "2026-12-02",
+      "end": "2026-12-06",
+      "deadline": null,
+      "desc": "문화체육관광부와 한국콘텐츠진흥원이 함께하는 웹툰 축제로, 웹툰 전시와 팬 프로그램을 즐길 수 있어요.",
+      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%9b%94%eb%93%9c-%ec%9b%b9%ed%88%b0-%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c/?var_page=-1&list_type=CAL&cy=2026&cm=11",
       "src": "코엑스"
     },
     {
@@ -146,39 +170,15 @@
       "src": "대한민국 ESG엑스포"
     },
     {
-      "title": "2026 서울국제발명전시회",
+      "title": "제11회 대한민국 소프트웨어 대전, 소프트웨이브 2026",
       "type": "전시회",
       "region": "서울",
-      "venue": "코엑스 C홀",
+      "venue": "코엑스 A홀",
       "start": "2026-12-02",
-      "end": "2026-12-05",
+      "end": "2026-12-04",
       "deadline": null,
-      "desc": "세계 각국의 발명품과 신기술이 출품되어 시상과 기술거래가 이뤄지는 국제 발명 전시회예요.",
-      "url": "https://www.kipa.org/siif_en/jsp/2025/visitSchedule.jsp",
-      "src": "한국발명진흥회"
-    },
-    {
-      "title": "2026 대한민국발명특허대전",
-      "type": "전시회",
-      "region": "서울",
-      "venue": "코엑스 C홀",
-      "start": "2026-12-02",
-      "end": "2026-12-05",
-      "deadline": null,
-      "desc": "국내 우수 발명품과 특허 기술을 소개하는 발명·특허 전시회예요.",
-      "url": "https://www.coex.co.kr/event/full-schedules/?var_page=2&search_start_date=2026.11.21&search_end_date=2026.12.21&list_type=LIST",
-      "src": "코엑스"
-    },
-    {
-      "title": "2026 월드 웹툰 페스티벌",
-      "type": "축제",
-      "region": "서울",
-      "venue": "코엑스 B홀",
-      "start": "2026-12-02",
-      "end": "2026-12-06",
-      "deadline": null,
-      "desc": "문화체육관광부와 한국콘텐츠진흥원이 함께하는 웹툰 축제로, 웹툰 전시와 팬 프로그램을 즐길 수 있어요.",
-      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%9b%94%eb%93%9c-%ec%9b%b9%ed%88%b0-%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c/?var_page=-1&list_type=CAL&cy=2026&cm=11",
+      "desc": "AI, 융합SW, 게임·콘텐츠 SW 등 소프트웨어 제품이 고객을 만나는 무료 입장 비즈니스 전시회예요.",
+      "url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c11%ed%9a%8c-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad-%ec%86%8c%ed%94%84%ed%8a%b8%ec%9b%a8%ec%96%b4-%eb%8c%80%ec%a0%84-%ec%86%8c%ed%94%84%ed%8a%b8%ec%9b%a8%ec%9d%b4%eb%b8%8c-2026/?var_page=-1&list_type=CAL&cy=2026&cm=11",
       "src": "코엑스"
     },
     {
@@ -194,18 +194,6 @@
       "src": "MICE365"
     },
     {
-      "title": "애니메이션 X 게임 페스티벌 2026 (AGF 2026)",
-      "type": "축제",
-      "region": "경기",
-      "venue": "킨텍스 제1전시장",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "deadline": null,
-      "desc": "애니·게임 체험 부스와 무대 이벤트, 굿즈 판매가 열리는 서브컬처 축제예요.",
-      "url": "https://www.invenglobal.com/articles/22963/agf-2026-confirmed-for-december-4-at-kintex-ilsan",
-      "src": "Inven Global"
-    },
-    {
       "title": "2026 더골프쇼&더캠핑쇼 in광주",
       "type": "전시회",
       "region": "광주",
@@ -216,6 +204,18 @@
       "desc": "골프·캠핑 장비 브랜드가 모이는 광주의 레저 박람회예요.",
       "url": "https://kdjcenter.gjto.or.kr/events/42532/view",
       "src": "김대중컨벤션센터"
+    },
+    {
+      "title": "애니메이션 X 게임 페스티벌 2026 (AGF 2026)",
+      "type": "축제",
+      "region": "경기",
+      "venue": "킨텍스 제1전시장",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "deadline": null,
+      "desc": "애니·게임 체험 부스와 무대 이벤트, 굿즈 판매가 열리는 서브컬처 축제예요.",
+      "url": "https://www.invenglobal.com/articles/22963/agf-2026-confirmed-for-december-4-at-kintex-ilsan",
+      "src": "Inven Global"
     },
     {
       "title": "K-DEX 2026 대한민국 국제 지상군 방산전시회",
@@ -242,18 +242,6 @@
       "src": "MICE365"
     },
     {
-      "title": "컴업 2026 (COMEUP 2026)",
-      "type": "컨벤션",
-      "region": "서울",
-      "venue": "코엑스",
-      "start": "2026-12-09",
-      "end": "2026-12-11",
-      "deadline": null,
-      "desc": "국내외 스타트업과 투자자가 모이는 글로벌 스타트업 행사예요.",
-      "url": "https://www.mice365.com/exhibitions/%EC%BB%B4%EC%97%85-2026-89a3fd73",
-      "src": "MICE365"
-    },
-    {
       "title": "2026 코리아 테크 페스티벌",
       "type": "전시회",
       "region": "서울",
@@ -263,6 +251,18 @@
       "deadline": null,
       "desc": "국가 R&D 성과와 신기술을 한자리에서 보는 기술 전시회예요.",
       "url": "https://www.mice365.com/exhibitions/2026-%EC%BD%94%EB%A6%AC%EC%95%84-%ED%85%8C%ED%81%AC-%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C-004503b4",
+      "src": "MICE365"
+    },
+    {
+      "title": "컴업 2026 (COMEUP 2026)",
+      "type": "컨벤션",
+      "region": "서울",
+      "venue": "코엑스",
+      "start": "2026-12-09",
+      "end": "2026-12-11",
+      "deadline": null,
+      "desc": "국내외 스타트업과 투자자가 모이는 글로벌 스타트업 행사예요.",
+      "url": "https://www.mice365.com/exhibitions/%EC%BB%B4%EC%97%85-2026-89a3fd73",
       "src": "MICE365"
     },
     {
@@ -360,6 +360,292 @@
       "desc": "소상공인시장진흥공단이 지원 정책과 우수 제품·서비스를 소개하는 박람회예요.",
       "url": "https://www.mice365.com/exhibitions/2026년-소상공인박람회-d2fb0fcc",
       "src": "MICE365"
+    },
+    {
+      "title": "2027 맘스홀릭베이비 페어",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 Hall A",
+      "start": "2027-01-14",
+      "end": "2027-01-17",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2027.01.26&search_start_date=2026.12.26&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "2027 가낳지모 캣페어",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 Hall D",
+      "start": "2027-01-15",
+      "end": "2027-01-17",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2027.01.26&search_start_date=2026.12.26&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "2027 유학박람회",
+      "type": "컨벤션",
+      "region": "서울",
+      "venue": "코엑스 컨퍼런스룸(남) 3층 307, 308호",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2027.01.26&search_start_date=2026.12.26&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "2027 호텔페어",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 Hall D",
+      "start": "2027-01-20",
+      "end": "2027-01-22",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2027.01.26&search_start_date=2026.12.26&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "2027 대한민국 조경*정원 박람회",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 Hall B1",
+      "start": "2027-01-21",
+      "end": "2027-01-24",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2027.01.26&search_start_date=2026.12.26&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "2027 하우징브랜드페어/서울 툴&세이프티쇼",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 Hall A",
+      "start": "2027-01-21",
+      "end": "2027-01-24",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2027.01.26&search_start_date=2026.12.26&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "월드 아트페스타",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 Hall C",
+      "start": "2027-01-21",
+      "end": "2027-01-24",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2027.01.26&search_start_date=2026.12.26&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "제11회 서울 건강산업 박람회",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 Hall B2",
+      "start": "2027-01-21",
+      "end": "2027-01-24",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2027.01.26&search_start_date=2026.12.26&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "유학네트 유학박람회",
+      "type": "컨벤션",
+      "region": "서울",
+      "venue": "코엑스 컨퍼런스룸(남) 3F",
+      "start": "2027-01-22",
+      "end": "2027-01-23",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2027.01.26&search_start_date=2026.12.26&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "제52회 호주유학박람회",
+      "type": "컨벤션",
+      "region": "서울",
+      "venue": "코엑스 컨퍼런스룸(남) 4층 402호",
+      "start": "2027-01-23",
+      "end": "2027-01-24",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2027.01.26&search_start_date=2026.12.26&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "2027 대한민국 교육박람회",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 Hall A, B",
+      "start": "2027-01-27",
+      "end": "2027-01-29",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2029.12.31&search_start_date=2027.01.01&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "K-일러스트레이션페어 서울 2027",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 Hall D",
+      "start": "2027-01-28",
+      "end": "2027-01-31",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2029.12.31&search_start_date=2027.01.01&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "제16회 서울국제조각페스타2027",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 Hall C",
+      "start": "2027-01-28",
+      "end": "2027-01-31",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2029.12.31&search_start_date=2027.01.01&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "일렉스 코리아 2027",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 Hall A",
+      "start": "2027-02-02",
+      "end": "2027-02-04",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2029.12.31&search_start_date=2027.01.01&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "코리아 스마트 그리드 엑스포 2027",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 Hall A, B",
+      "start": "2027-02-02",
+      "end": "2027-02-04",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2029.12.31&search_start_date=2027.01.01&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "2027 코리아빌드위크 (킨텍스)",
+      "type": "전시회",
+      "region": "경기",
+      "venue": "킨텍스 제1전시장 전관",
+      "start": "2027-02-17",
+      "end": "2027-02-20",
+      "deadline": null,
+      "desc": "주최사 공식 발표 일정입니다. 세부 관람 안내는 원문에서 확인하세요.",
+      "url": "https://koreabuild.co.kr/kintex/about/overview/",
+      "src": "코리아빌드위크 공식 홈페이지",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "세미콘 코리아 2027",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 전관",
+      "start": "2027-02-17",
+      "end": "2027-02-19",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2029.12.31&search_start_date=2027.01.01&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "제32회 서울리빙디자인페어 2027",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 전관",
+      "start": "2027-02-23",
+      "end": "2027-02-27",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2029.12.31&search_start_date=2027.01.01&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "인터배터리 2027",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 전관",
+      "start": "2027-03-10",
+      "end": "2027-03-12",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2029.12.31&search_start_date=2027.01.01&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "제42회 국제 의료기기 및 병원설비 전시회",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 전관",
+      "start": "2027-03-18",
+      "end": "2027-03-21",
+      "deadline": null,
+      "desc": "코엑스 공식 등록 일정입니다. 관람 안내와 변동 여부는 원문에서 확인하세요.",
+      "url": "https://www.coex.co.kr/event/full-schedules/?list_type=LIST&search_end_date=2029.12.31&search_start_date=2027.01.01&var_page=2",
+      "src": "코엑스",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "2027 코리아빌드위크 (코엑스)",
+      "type": "전시회",
+      "region": "서울",
+      "venue": "코엑스 B·D홀 및 그랜드볼룸",
+      "start": "2027-08-04",
+      "end": "2027-08-07",
+      "deadline": null,
+      "desc": "주최사 공식 발표 일정입니다. 세부 관람 안내는 원문에서 확인하세요.",
+      "url": "https://koreabuild.co.kr/kintex/about/overview/",
+      "src": "코리아빌드위크 공식 홈페이지",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "title": "2027 코리아빌드위크 (킨텍스 가을)",
+      "type": "전시회",
+      "region": "경기",
+      "venue": "킨텍스 제2전시장 7·8홀",
+      "start": "2027-10-13",
+      "end": "2027-10-16",
+      "deadline": null,
+      "desc": "주최사 공식 발표 일정입니다. 세부 관람 안내는 원문에서 확인하세요.",
+      "url": "https://koreabuild.co.kr/kintex/about/overview/",
+      "src": "코리아빌드위크 공식 홈페이지",
+      "last_checked": "2026-12-29"
     }
   ]
 }

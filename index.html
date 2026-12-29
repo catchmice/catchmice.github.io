@@ -658,6 +658,9 @@ nav.tabbar a[aria-current="page"]{color:var(--accent);font-weight:700}
 .opportunity-card .meta span{overflow-wrap:anywhere}
 .opportunity-card .meta b{margin-inline-end:4px}
 </style>
+<link rel="stylesheet" href="assets/css/home-v2.css">
+<link rel="canonical" href="https://catchmice.github.io/">
+<script src="assets/js/analytics.js"></script>
 </head>
 <body>
 <div class="shell">
@@ -699,43 +702,32 @@ nav.tabbar a[aria-current="page"]{color:var(--accent);font-weight:700}
       <div class="wrap">
       <!-- HOME -->
       <section class="view" id="v-home" aria-label="홈">
-        <div class="portal-hero">
-          <div class="ph-top">
-            <div class="ph-text">
-              <span class="ph-eyebrow"><i></i>MICE 산업·커리어 포털</span>
-              <h1>행사부터 채용까지,<br>MICE의 오늘을 한 번에</h1>
-              <p class="lede">전국 전시·컨벤션 일정, 업계 한입뉴스, MICE 채용공고와 취업 준비 자료를 매일 아침 모아 정리해 드려요.</p>
-            </div>
-            <div class="ph-stats" id="portalStats" aria-label="오늘의 요약"></div>
+        <section class="cm-hero" aria-label="CatchMICE">
+          <div>
+            <div class="cm-kicker" data-no-translate>MICE · NEWS · CAREERS</div>
+            <h1>MICE의 흐름을 읽다.<br>새로운 기회를 찾다.</h1>
+            <p>전시·컨벤션 일정부터 업계 뉴스, 채용과 입찰까지. MICE 실무자와 예비 전문가를 위한 정보 허브.</p>
+            <div class="searchbar"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="allQ" class="search big" placeholder="행사·뉴스·채용·논문 통합 검색" aria-label="전체 검색"></div>
+            <div class="stack" id="allRes" hidden></div><div id="sinceBox" hidden></div>
+            <div class="cm-hero-actions"><a href="./jobs/" data-go="jobs">채용공고 보기</a><a href="./calendar/" data-go="calendar">행사 일정 보기</a><a href="./data-lab.html">데이터랩</a></div>
           </div>
-          <div class="toolbar">
-            <div class="searchbar">
-              <svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-              <input type="search" id="allQ" class="search big" placeholder="행사·뉴스·채용·논문 통합 검색" aria-label="전체 검색 (예: 코엑스, PCO, ESG)">
-            </div>
-            <div class="stack" id="allRes" hidden></div>
-            <a class="btn ghost" href="./data-lab.html">MICE 데이터랩 · Venue Map</a>
-            <div id="sinceBox" hidden></div>
-            <div class="portal-chips" aria-label="빠른 메뉴">
-              <button type="button" class="f" data-go="calendar">행사 일정</button>
-              <button type="button" class="f" data-go="news">한입뉴스</button>
-              <button type="button" class="f" data-go="jobs">채용공고</button>
-              <button type="button" class="f" data-go="guide">취업 가이드</button>
-              <button type="button" class="f" data-go="ai">AI 스터디</button>
-            </div>
-          </div>
+          <a class="cm-hero-media" href="./crew/" data-go="crew" aria-label="CatchMICE 기자단 소개"><img src="img/hero.jpg" width="900" height="611" alt="CatchMICE의 Micy, Veny, Exy, Aily 기자단"></a>
+        </section>
+        <nav class="cm-dashboard" id="portalStats" aria-label="주요 정보"></nav>
+        <div class="cm-editorial">
+          <div class="cm-section"><div class="sec-head"><h2>오늘의 주요 이슈</h2><a class="link" href="./news/" data-go="news">뉴스 전체 보기</a></div><div id="featuredNews"></div></div>
+          <div class="cm-section"><div class="sec-head"><h2>최신 산업 뉴스</h2><a class="link" href="./news/" data-go="news">더 보기</a></div><div class="stack" id="homeNews"></div></div>
         </div>
-        <div class="home-top">
-          <div class="hcol">
-            <figure class="hero">
-              <img src="img/hero.jpg" alt="Veny, Micy, Exy, Aily가 함께 달려오는 모습" width="900" height="611">
-              <figcaption class="cap"><span><b>MICE를 캐치하는 기자단</b>전시·컨벤션 현장부터 업계 뉴스까지</span><button type="button" class="link" data-go="crew">기자단 소개</button></figcaption>
-            </figure>
-            <div class="guide">
-              <img class="av" src="img/micy.jpg" width="76" height="76" alt="Micy">
-              <button class="bubble" id="greet" data-go="briefing" data-who="micy" aria-label="캐릭터 브리핑 열기">이번 주 놓치기 아까운 행사를 알려드릴게요!<small>Micy · MICE 종합</small></button>
-            </div>
-          </div>
+        <section class="cm-section">
+          <div class="sec-head"><h2>다가오는 전시·행사</h2><a class="link" href="./calendar/" data-go="calendar">캘린더 보기</a></div>
+          <div class="cm-stale" id="eventFreshness"></div><div class="hscroll" id="soonList"></div>
+        </section>
+        <div class="cm-opps">
+          <div class="cm-section"><div class="sec-head"><h2>마감 임박 채용</h2><a class="link" href="./jobs/" data-go="jobs">채용 전체 보기</a></div><div class="stack" id="homeJobs"></div></div>
+          <div class="cm-section"><div class="sec-head"><h2>입찰 레이더</h2><a class="link" href="./bids/" data-go="bids">입찰 전체 보기</a></div><div class="cm-mini-list" id="homeBids"></div><div class="sec-head"><h2>스태프·서포터즈</h2><a class="link" href="./staff/" data-go="staff">모집 전체 보기</a></div><div class="cm-mini-list" id="homeStaff"></div></div>
+        </div>
+        <a href="./data-lab.html" class="cm-lab-banner"><div class="cm-lab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3v18h18M7 16v-5m5 5V7m5 9v-8"/></svg></div><div><h2>MICE DATA LAB</h2><p>채용·입찰·행사·뉴스를 데이터로 분석하고, 지역별 및 분야별 흐름을 확인하세요.</p></div><span class="arrow" aria-hidden="true">→</span></a>
+        <div class="cm-brief-wrap"><div class="guide"><img class="av" src="img/micy.jpg" width="52" height="52" alt="Micy"><button class="bubble" id="greet" data-go="briefing" data-who="micy">이번 주 놓치기 아까운 행사를 알려드릴게요!<small>Micy · MICE 종합</small></button></div>
           <section class="card brief" id="briefPanel" aria-label="캐릭터 일일 브리핑과 질문">
             <div class="brief-head">
               <div>
@@ -763,31 +755,9 @@ nav.tabbar a[aria-current="page"]{color:var(--accent);font-weight:700}
             <div id="briefAns" hidden></div>
             <p class="sub" id="briefNote" style="margin:0">답변은 jobs.json · news.json · events.json · papers.json에 있는 내용만으로 만들어요. 데이터에 없는 건 지어내지 않고 전체 검색으로 안내해요.</p>
           </section>
-          <div class="ncol">
-            <div class="sec-head"><h2>오늘의 한입뉴스</h2><button class="link" data-go="news">전체 보기</button></div>
-            <div class="stack" id="homeNews"></div>
-          </div>
         </div>
-
-        <div class="stack">
-          <div class="sec-head"><h2>다가오는 행사</h2><button class="link" data-go="calendar">캘린더 보기</button></div>
-          <div class="hscroll" id="soonList"></div>
-        </div>
-
-        <div class="home-mid">
-          <div>
-            <div class="sec-head"><h2>마감 임박 채용</h2><button class="link" data-go="jobs">공고 전체 보기</button></div>
-            <div class="stack" id="homeJobs"></div>
-          </div>
-          <div>
-            <div class="sec-head"><h2>내 지원·저장</h2><button class="link" data-go="jobs">채용 탭</button></div>
-            <div id="appliedSummary"></div>
-            <div class="stack" id="savedList"></div>
-          </div>
-        </div>
-
-        <div class="sec-head"><h2>바로 가기</h2></div>
-        <div class="quickstrip" id="quickStrip"></div>
+        <div class="home-mid"><div><div class="sec-head"><h2>내 지원 현황</h2><a class="link" href="./jobs/" data-go="jobs">채용 탭</a></div><div id="appliedSummary"></div></div><div><div class="sec-head"><h2>내 저장 목록</h2></div><div class="stack" id="savedList"></div></div></div>
+        <div class="sec-head"><h2>실무 자료 및 기자단</h2></div><div class="quickstrip" id="quickStrip"></div>
       </section>
 
       <!-- CALENDAR -->
@@ -1025,16 +995,9 @@ nav.tabbar a[aria-current="page"]{color:var(--accent);font-weight:700}
 /* 문의 연락처: 준비되면 여기에 이메일이나 SNS(Threads) 주소를 넣으세요. 비어 있으면 "준비 중"으로 보여요. */
 const CONTACT = "ihm12526@naver.com";
 /* 방문 통계: Google Analytics 4 측정 ID(G-로 시작)를 넣으면 catchmice.github.io 에서만 켜져요. */
-const GA_ID = "G-W0GSDY4VL7";
-const ANALYTICS_ON = !!(GA_ID && window.CM_STANDALONE);
-if(ANALYTICS_ON){
-  window.dataLayer=window.dataLayer||[]; window.gtag=function(){dataLayer.push(arguments)};
-  gtag("js",new Date()); gtag("config",GA_ID,{send_page_view:false});
-  const s=document.createElement("script"); s.async=true; s.src="https://www.googletagmanager.com/gtag/js?id="+GA_ID; document.head.appendChild(s);
-}
-const VIEW_TITLE={home:"홈",calendar:"MICE 캘린더",walk:"동네 한 바퀴",news:"한입뉴스",jobs:"MICE 채용",ai:"AI 스터디",papers:"MICE 논문",guide:"취업 가이드",crew:"기자단 소개"};
-function track(name,params){ if(!ANALYTICS_ON) return; try{gtag("event",name,params||{})}catch(e){} }
-
+const ANALYTICS_ON=!!window.CatchMICEAnalytics?.enabled;
+const VIEW_TITLE={home:"홈",calendar:"MICE 캘린더",walk:"동네 한 바퀴",news:"한입뉴스",jobs:"MICE 채용",ai:"AI 스터디",papers:"MICE 논문",guide:"취업 가이드",crew:"기자단 소개",bids:"MICE 입찰 레이더",staff:"행사 스태프·서포터즈"};
+function track(name,params){window.CatchMICEAnalytics?.event(name,params)}
 /* Today in Korea time */
 const kst=new Date(Date.now()+(540+new Date().getTimezoneOffset())*60000);
 const TODAY=new Date(kst.getFullYear(),kst.getMonth(),kst.getDate());
@@ -1206,10 +1169,11 @@ async function load(name){
 const LIVE_DATA_BASE="https://catchmice.github.io/";
 async function loadLive(name){
   try{
-    const r=await fetch(LIVE_DATA_BASE+name+".json",{cache:"no-store"});
+    const remote=location.hostname==="catchmice.github.io"?"https://raw.githubusercontent.com/catchmice/catchmice.github.io/main/":LIVE_DATA_BASE;
+    const r=await fetch(remote+name+".json",{cache:"no-store",signal:AbortSignal.timeout(5000)});
     if(!r.ok) return;
     const j=await r.json();
-    if(!j||!Array.isArray(j.items)||!j.items.length) return;
+    if(!j||!Array.isArray(j.items)||!j.items.length||!j.items.every(item=>item&&typeof item.title==="string")) return;
     const prev=DATA[name].updated||"";
     if(j.updated&&prev&&j.updated<=prev) return;
     DATA[name]={items:j.items,updated:j.updated||"",state:"ok"};
@@ -1284,24 +1248,35 @@ function renderHome(){
   renderAll(); renderSince();
   const up=EVENTS.filter(e=>dayDiff(e.e)>=0).slice(0,6);
   $("#soonList").innerHTML=DATA.events.state!=="ok"?(stateMsg("events","행사 일정")||""):(up.length?up.map(evCard).join(""):'<div class="card empty">예정된 행사가 아직 없어요.</div>');
-  $("#homeNews").innerHTML=DATA.news.state!=="ok"?stateMsg("news","뉴스"):DATA.news.items.slice(0,4).map(n=>newsItem(n)).join("");
+  $("#eventFreshness").textContent=DATA.events.updated?"일정 최종 갱신: "+DATA.events.updated+" · 방문 전 공식 페이지를 확인하세요.":"";
+  const news=[...DATA.news.items].sort((a,b)=>b.date.localeCompare(a.date));const n=news[0];
+  $("#featuredNews").innerHTML=n?`<a class="cm-feature-card news" href="${safeUrl(n.url)}" target="_blank" rel="noopener noreferrer"><div class="cm-feature-visual">${svg("news")} ${esc(displayField("news",n,"cat"))}</div><div class="cm-feature-copy"><h3>${esc(displayField("news",n,"title"))}</h3><p>${esc(displayField("news",n,"sum"))}</p><div class="cm-feature-footer"><span>${esc(n.date)} · ${esc(n.source)}</span><b>기사 원문 ↗</b></div></div></a>`:stateMsg("news","뉴스");
+  $("#homeNews").innerHTML=DATA.news.state!=="ok"?stateMsg("news","뉴스"):news.slice(1,5).map(n=>newsItem(n,true)).join("");
   const js=openJobs().filter(j=>/^\d{4}-/.test(j.deadline)).slice(0,3);
   $("#homeJobs").innerHTML=DATA.jobs.state!=="ok"?stateMsg("jobs","채용공고"):(js.length?js.map(jobCard).join(""):'<div class="card empty">마감이 가까운 공고가 없어요.</div>');
   renderMyTracker();
   const live=EVENTS.filter(e=>dayDiff(e.s)<=0&&dayDiff(e.e)>=0).length;
-  if(DATA.events.state==="ok") $("#greet").innerHTML=`${live?`오늘 열리고 있는 행사가 ${live}개 있어요!`:"이번 주 놓치기 아까운 행사를 알려드릴게요!"}<small>Micy · MICE 종합 · ${language?.english?fmt(TODAY):`${TODAY.getMonth()+1}월 ${TODAY.getDate()}일 ${DOW[TODAY.getDay()]}요일`}</small>`;
-  const statsBox=$("#portalStats");
-  if(statsBox){
-    const openCnt=DATA.jobs.state==="ok"?openJobs().length:null;
-    const latest=[DATA.news.updated,DATA.jobs.updated,DATA.papers.updated].filter(Boolean).sort().pop();
-    statsBox.innerHTML=[
-      [live+"개","진행 중 행사"],
-      [openCnt===null?"—":openCnt+"건","모집 중 공고"],
-      [latest?`${+latest.slice(5,7)}.${+latest.slice(8,10)}`:"—","최근 업데이트"]
-    ].map(([v,l])=>`<span class="stat"><b>${v}</b><span>${l}</span></span>`).join("");
+  if(DATA.events.state==="ok") $("#greet").innerHTML=`${live?`오늘 열리고 있는 행사가 ${live}개 있어요!`:"이번 주 놓치기 아까운 행사를 알려드릴게요!"}<small>Micy · MICE 종합</small>`;
+  if($("#portalStats")) {
+    const stats=[
+      ["jobs","채용공고",DATA.jobs.state==="ok"?openJobs().length:null,"마감일 미경과·상시 등",DATA.jobs.updated],
+      ["bids","입찰 레이더",activeOpp("bids")?.length??null,"마감일 미경과 등",opportunityState.bids.updated],
+      ["calendar","예정·진행 행사",DATA.events.state==="ok"?EVENTS.filter(e=>dayDiff(e.e)>=0).length:null,"공식 일정 기준",DATA.events.updated],
+      ["staff","스태프·서포터즈",activeOpp("staff")?.length??null,"마감일 미경과 등",opportunityState.staff.updated]
+    ];
+    $("#portalStats").innerHTML=stats.map(([key,label,v,sub,updated])=>`<a class="cm-stat" href="./${key}/" data-go="${key}"><span class="stat-top">${esc(label)}${svg(key)}</span><strong>${v===null?"—":v.toLocaleString()+"건"}</strong><small>${esc(sub)}${updated?" · "+esc(updated.slice(5)):""}</small></a>`).join("");
   }
-  renderQuickStrip();
-  renderBrief();
+  for(const key of ["bids","staff"]){
+    const rows=activeOpp(key);
+    const box=$(key==="bids"?"#homeBids":"#homeStaff");
+    box.innerHTML=rows===null?'<div class="cm-empty">공고를 확인하는 중이에요.</div>':rows.length?rows.slice(0,3).map(item=>`<a class="cm-mini-row" href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer" data-track="${key==="bids"?"bid_click":"staff_click"}"><span class="cm-mini-meta"><span>${esc(item.region||"전국")}</span><span>${esc(item.deadline||"원문 확인")}</span></span><strong>${esc(displayField(key,item,"title"))}</strong><small>${esc(displayField(key,item,"org")||"")}${item.budget?" · "+esc(item.budget):""}</small></a>`).join(""):'<div class="cm-empty">현재 표시할 공고가 없어요.</div>';
+    if(opportunityState[key].state==="error")box.innerHTML='<div class="cm-empty">공고 조회 실패 · 전체 메뉴에서 다시 시도하세요.</div>';
+  }
+  renderQuickStrip(); renderBrief();
+}
+function activeOpp(key){
+  const state=opportunityState[key];if(state.state!=="ok")return null;
+  return state.items.filter(item=>{const d=opportunityDate(item.deadline)||opportunityDate(item.active_until);return !d||dayDiff(d)>=0}).sort((a,b)=>(opportunityDate(a.deadline)?.getTime()??Infinity)-(opportunityDate(b.deadline)?.getTime()??Infinity));
 }
 
 /* 내 지원·저장 현황 (홈 오른쪽 칼럼) */
@@ -1955,7 +1930,7 @@ async function askBrief(q){
   }catch(err){ html=""; }
   if(!html) html=localAnswer(text);
   box.innerHTML=html;
-  track("assistant_ask",{who:briefWho,via:via,q:text.slice(0,60)});
+  track("assistant_ask",{who:briefWho,via:via});
 }
 
 /* ---------- 결과에서 해당 탭/카드로 이동 ---------- */
@@ -2255,6 +2230,7 @@ async function loadOpportunities(key){
     state.state="error";
   }
   renderOpportunities(key);
+  if(curView==="home")renderHome();
 }
 for(const key of Object.keys(opportunityConfig)){
   for(const [suffix,event,field] of [
@@ -2280,13 +2256,13 @@ const ICONS={
   guide:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/>'
 };
 const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[k]}</svg>`;
-const MOBILE_TABS=[["home","홈"],["calendar","캘린더"],["walk","동네"],["news","뉴스"],["jobs","채용"],["ai","스터디"]];
+const MOBILE_TABS=[["home","홈"],["news","뉴스"],["jobs","채용"],["calendar","행사"],["ai","스터디"]];
 const careerViews=["jobs","bids","staff"];
 ICONS.bids='<path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/>';
 ICONS.staff=ICONS.crew;
 const SIDE_TABS=[["home","홈"],["calendar","MICE 캘린더"],["news","한입뉴스"],["jobs","MICE 채용"],["bids",opportunityText("입찰 레이더","Bid Radar")],["staff",opportunityText("스태프·서포터즈","Event Staff")],["guide","취업 가이드"],["walk","동네 한 바퀴"],["ai","AI 스터디"],["papers","MICE 논문"],["crew","기자단 소개"]];
-$("#tabbar").innerHTML=MOBILE_TABS.map(t=>`<a href="#${t[0]}" data-tab="${t[0]}">${svg(t[0])}${t[1]}</a>`).join("");
-$("#sidenav").innerHTML=SIDE_TABS.map(t=>`<a href="#${t[0]}" data-tab="${t[0]}">${svg(t[0])}${t[1]}</a>`).join("");
+$("#tabbar").innerHTML=MOBILE_TABS.map(t=>`<a href="#${t[0]}" data-tab="${t[0]}">${svg(t[0])}${t[1]}</a>`).join("")+'<a href="./data-lab.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18M7 16v-5m5 5V7m5 9v-8"/></svg>데이터랩</a>';
+$("#sidenav").innerHTML=SIDE_TABS.map(t=>`<a href="${["home","ai"].includes(t[0])?"#"+t[0]:"./"+t[0]+"/"}" data-go="${t[0]}" data-tab="${t[0]}">${svg(t[0])}${t[1]}</a>`).join("");
 $("#sidenav").insertAdjacentHTML("beforeend",`<a href="./data-lab.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3v18h18M7 16v-5m5 5V7m5 9v-8"/></svg>MICE 데이터랩</a>`);
 const R={home:renderHome,calendar:renderCal,walk:renderWalk,news:renderNews,jobs:renderJobs,bids:()=>renderOpportunities("bids"),staff:()=>renderOpportunities("staff"),ai:renderAI,papers:renderPapers,guide:renderGuide,crew:renderCrew};
 let curView="";
@@ -2297,7 +2273,7 @@ function route(keepScroll){
   document.querySelectorAll("#tabbar [data-tab]").forEach(a=>{if(a.dataset.tab===v||(v==="papers"&&a.dataset.tab==="ai")||((v==="guide"||careerViews.includes(v))&&a.dataset.tab==="jobs")) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current")});
   document.querySelectorAll("#sidenav [data-tab]").forEach(a=>{if(a.dataset.tab===v) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current")});
   R[v]();
-  if(v!==curView){ track("page_view",{page_title:"CatchMICE · "+(VIEW_TITLE[v]||opportunityConfig[v]?.title[0]||v),page_location:location.origin+location.pathname+location.search+"#"+v}); }
+  if(v!==curView){ const title="CatchMICE · "+(VIEW_TITLE[v]||v); document.title=title; window.CatchMICEAnalytics?.page(v==="home"?"/":"/"+v+"/",title); }
   if(v!==curView&&!keepScroll) window.scrollTo(0,0);
   curView=v;
   if(raw==="briefing") setTimeout(()=>{const el=$("#briefPanel"); if(el&&el.scrollIntoView) el.scrollIntoView({block:"start"})},40);
@@ -2318,7 +2294,7 @@ window.addEventListener("hashchange",()=>route());
 document.addEventListener("click",ev=>{
   const t=ev.target.closest("button,[data-go]"); if(!t) return;
   const ds=t.dataset;
-  if(ds.go){ if(ds.who&&BWHO[ds.who]) briefWho=ds.who; go(ds.go); }
+  if(ds.go){ if(t.tagName==="A")ev.preventDefault(); if(ds.who&&BWHO[ds.who]) briefWho=ds.who; go(ds.go); }
   else if(ds.bwho){ briefWho=ds.bwho; hideBriefAns(); renderBrief(); track("assistant_who",{who:ds.bwho}) }
   else if(ds.bchip!==undefined){ askBrief(ds.bchip); }
   else if(ds.bjob){ jumpJob(ds.bjob); }
@@ -2355,8 +2331,8 @@ document.addEventListener("click",ev=>{
   else if(ds.act==="about") go("crew");
   else if(ds.act==="contact"){ contactSheet(); track("contact_open",{}) }
   else if(ds.act==="copycontact") copyText(CONTACT,"연락처를 복사했어요");
-  else if(ds.save){const k=ds.save; saved.has(k)?saved.delete(k):saved.add(k); store.set("cm_saved2",[...saved]); toast(saved.has(k)?"저장했어요. 홈에서 다시 볼 수 있어요":"저장을 취소했어요"); route(true)}
-  else if(ds.detail){ eventSheet(ds.detail); track("event_detail",{label:ds.detail.slice(0,90)}) }
+  else if(ds.save){const k=ds.save; saved.has(k)?saved.delete(k):saved.add(k); store.set("cm_saved2",[...saved]); track("save_item",{section:curView,action:saved.has(k)?"save":"remove",item_type:k.startsWith("job|")?"job":"event"}); toast(saved.has(k)?"저장했어요. 홈에서 다시 볼 수 있어요":"저장을 취소했어요"); route(true)}
+  else if(ds.detail){ eventSheet(ds.detail); track("event_click",{section:curView,action:"detail"}) }
   else if(ds.day){const x=new Date(+ds.day); selDay=(selDay&&sameDay(selDay,x))?null:x; if(x.getMonth()!==calMonth.getMonth()) calMonth=new Date(x.getFullYear(),x.getMonth(),1); renderCal()}
   else if(ds.region){region=ds.region; selDay=null; renderCal()}
   else if(ds.etype){etype=ds.etype; selDay=null; renderCal()}
@@ -2398,19 +2374,27 @@ document.addEventListener("input",e=>{
   else if(id==="mtermQ"){mtermQ=e.target.value; renderMterms()}
 });
 
-/* 클릭 통계: 채용공고·기사·논문·행사 링크 */
+/* Categorized source-link clicks; do not send arbitrary query strings or personal text. */
 document.addEventListener("click",ev=>{
-  const a=ev.target.closest("a[href^='http']"); if(!a||!ANALYTICS_ON) return;
-  const h=a.href, sec=(location.hash||"#home").slice(1);
-  if(/threads\.com/.test(h)) track("threads_join",{section:sec,placement:a.dataset.social||""});
-  else if(/saramin|jobkorea|visitkorea|incruit/.test(h)&&a.closest(".job,.res")) track("job_click",{link_url:h,section:sec,label:((a.closest(".job")&&a.closest(".job").querySelector(".co")||a).textContent||"").trim().slice(0,80)});
-  else if(a.closest(".news")||(a.closest(".res")&&sec==="home")) track("news_click",{link_url:h,section:sec});
-  else if(a.closest(".paper")) track("paper_click",{link_url:h,section:sec});
-  else if(/calendar\.google\.com/.test(h)) track("calendar_add",{link_url:h});
-  else if(/map\.naver\.com/.test(h)) track("map_click",{link_url:h,section:sec});
-  else track("outbound_click",{link_url:h,section:sec});
+  const a=ev.target.closest("a[href]");if(!a||!ANALYTICS_ON)return;
+  let u;try{u=new URL(a.href)}catch{return}
+  if(u.origin===location.origin)return;
+  const section=curView||"home";let name=a.dataset.track;
+  if(!name){
+    if(a.closest(".job"))name="job_click";
+    else if(a.closest(".news"))name="news_click";
+    else if(a.closest(".paper"))name="paper_click";
+    else if(a.closest("#v-bids"))name="bid_click";
+    else if(a.closest("#v-staff"))name="staff_click";
+    else if(a.closest("#sheet")&&!/calendar\.google|map\.naver/.test(u.hostname))name="event_source_click";
+    else if(/threads\.com$/.test(u.hostname))name="threads_join";
+    else if(/calendar\.google/.test(u.hostname))name="calendar_add";
+    else if(/map\.naver/.test(u.hostname))name="map_click";
+  }
+  if(name)track(name,{section,source_domain:u.hostname});
 },true);
 route();
+Promise.all(["bids","staff"].map(loadOpportunities));
 /* 서비스 워커는 웹(브라우저)에서만 — 앱 안에서는 번들 파일을 그대로 쓰고, 업데이트는 APK로 옵니다 */
 if(window.CM_STANDALONE&&!window.CM_NATIVE&&"serviceWorker" in navigator){try{navigator.serviceWorker.register("sw.js")}catch(e){}}
 /* 네이티브 앱: target="_blank" 링크는 WebView에 새 창이 없어 눌러도 반응이 없으므로 휴대폰 기본 브라우저로 엽니다 */
@@ -2438,7 +2422,7 @@ function finishLoad(){
 }
 ["events","news","jobs","papers"].forEach(n=>load(n).then(()=>{if(n==="events") prepEvents(); if(--pending===0) finishLoad(); route(true)}));
 /* 네이티브 앱에서만: 첫 화면이 뜬 뒤 최신 데이터를 한 번 확인합니다 */
-if(window.CM_NATIVE) setTimeout(()=>["events","news","jobs","papers"].forEach(n=>loadLive(n)),1500);
+if(window.CM_NATIVE||location.hostname==="catchmice.github.io") setTimeout(()=>["events","news","jobs","papers"].forEach(n=>loadLive(n)),1500);
 })();
 </script>
 
