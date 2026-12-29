@@ -49,4 +49,16 @@ jobs:
           fi
           git add jobs.json news.json
           git commit -m "chore(data): $(TZ=Asia/Seoul date +%Y-%m-%d) MICE 데이터 자동 업데이트"
-          git push
+          # 같은 시각에 실행되는 다른 워크플로(Instagram approval 등)가 먼저 푸시하면
+          # push가 거부(fetch first)되므로, 원격 변경을 rebase로 얹은 뒤 푸시한다.
+          # 같은 데이터 파일이 겹쳐 충돌하면 이번 실행이 모은 값(-X ours)을 남긴다.
+          for attempt in 1 2 3; do
+            git pull --rebase -X ours origin main
+            if git push; then
+              break
+            fi
+            if [ "$attempt" = 3 ]; then
+              exit 1
+            fi
+            sleep 10
+          done
