@@ -1,54 +1,6 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
-    {
-      "company": "(재)경산문화관광재단",
-      "title": "2026년 제1차 경산문화관광재단 직원 채용 (문예진흥팀 6급)",
-      "region": "경북",
-      "place": "경북 경산시",
-      "career": "경력 6년↑(자격기준) · 정규직(6급)",
-      "newbie": false,
-      "deadline": "2026-12-28",
-      "pay": "연봉 3,861만~5,033만 원",
-      "url": "https://www.gacf.kr/home/sub1/sub6.asp?aseq=12568&bseq=13&cat=-1&mode=view&page=1&sk=&sv=&yy=",
-      "site": "경북문화재단"
-    },
-    {
-      "company": "(주)유아림",
-      "title": "전시팀(박람회) 신입 및 경력직원 채용",
-      "region": "서울",
-      "place": "서울 중구",
-      "career": "신입·경력 1~2년 · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-28",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55870502",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)인사이트모션",
-      "title": "(주)인사이트모션 신입/경력 직원 채용",
-      "region": "서울",
-      "place": "서울 영등포구",
-      "career": "신입·경력 3년↓·3년↑ · 학력무관 · 정규직·계약직",
-      "newbie": true,
-      "deadline": "2026-12-28",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55891578",
-      "site": "사람인"
-    },
-    {
-      "company": "한국수목원정원관리원",
-      "title": "26년 제4차 신규직원 채용(4급/공무직_전시기획)",
-      "region": "세종",
-      "place": "세종 (4급 전국)",
-      "career": "신입·경력 3년↑ · 정규직·공무직 · 4급은 정학예사 3급 필수",
-      "newbie": false,
-      "deadline": "2026-12-28",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55830313",
-      "site": "사람인"
-    },
     {
       "company": "(주)엠서클",
       "title": "[엠서클] 닥터빌 컨퍼런스 기획 및 운영",
@@ -59,18 +11,6 @@
       "deadline": "2026-12-29",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55864724",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)고이",
-      "title": "행사기획 운영지원 담당자",
-      "region": "강원",
-      "place": "강원 원주시",
-      "career": "경력무관 · 정규직",
-      "newbie": true,
-      "deadline": "2026-12-30",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55702489",
       "site": "사람인"
     },
     {
@@ -95,18 +35,6 @@
       "deadline": "2026-12-30",
       "pay": "월급 260만원",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55704432",
-      "site": "사람인"
-    },
-    {
-      "company": "(유)대현아이앤이",
-      "title": "2026년 전시기획, 행사기획 및 운영/ 제안서 작성 행사 운영",
-      "region": "서울",
-      "place": "서울 금천구",
-      "career": "경력 1년↑ · 정규직",
-      "newbie": false,
-      "deadline": "2026-12-31",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55717499",
       "site": "사람인"
     },
     {
@@ -1442,6 +1370,18 @@
       "site": "사람인"
     },
     {
+      "company": "(주)배다리문화원",
+      "title": "(주)배다리문화원 강릉선교장 사무실(문화예술국) 직원채용공고",
+      "region": "강원",
+      "place": "강원 강릉시",
+      "career": "경력무관(신입포함) · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2027-01-27",
+      "pay": "월 230만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55945294",
+      "site": "사람인"
+    },
+    {
       "company": "(주)엠투커뮤니티",
       "title": "[경력] 컨벤션기획/PCO/학회/학술행사(국제/국내)MICE",
       "region": "서울",
@@ -1499,6 +1439,18 @@
       "deadline": "2027-01-31",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55903780",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)엑스포럼",
+      "title": "글로벌 MICE 주최 선도기업 - 전시 기획 및 영업 [신입/경력]",
+      "region": "서울",
+      "place": "서울 송파구",
+      "career": "신입·경력 1년↑ · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2027-01-31",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55949423",
       "site": "사람인"
     },
     {
@@ -1691,6 +1643,42 @@
       "deadline": "2027-02-18",
       "pay": "연봉 3,600만원",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55887888",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)나는베짱이",
+      "title": "국외연수 및 국내 컨퍼런스 행사 기획자(MICE분야)를 찾습니다.",
+      "region": "충북",
+      "place": "충북 청주시 상당구",
+      "career": "신입·경력 2~5년 · 정규직(수습 2개월)",
+      "newbie": true,
+      "deadline": "2027-02-26",
+      "pay": "연봉 3,600만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55939246",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)리드플렉스",
+      "title": "컨벤션 기획 및 운영 분야 신입(인턴) 모집",
+      "region": "서울",
+      "place": "서울 중구",
+      "career": "신입 · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2027-02-26",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55942104",
+      "site": "사람인"
+    },
+    {
+      "company": "사단법인한국프랜차이즈산업협회부산울산경남지회",
+      "title": "한국프랜차이즈산업협회 부산울산경남지회 박람회팀 채용",
+      "region": "부산",
+      "place": "부산 사상구",
+      "career": "경력무관(신입포함) · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2027-02-26",
+      "pay": "월 240만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55940576",
       "site": "사람인"
     },
     {
@@ -1967,6 +1955,18 @@
       "deadline": "채용시",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759262",
+      "site": "사람인"
+    },
+    {
+      "company": "(주)디앤씨컴퍼니",
+      "title": "[디앤씨컴퍼니/전남광주지사] 제안·기획자",
+      "region": "광주·전남",
+      "place": "전남광주 동구",
+      "career": "경력 1년↑ · 정규직(수습 1개월)",
+      "newbie": false,
+      "deadline": "채용시",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55942306",
       "site": "사람인"
     },
     {
