@@ -1,0 +1,62 @@
+/* Original CatchMICE brand, editorial homepage. Uses existing theme variables. */
+#v-home{gap:26px}
+.cm-hero{border:0;border-radius:24px;background:#102744;color:#fff;overflow:hidden;position:relative;padding:32px;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(230px,1fr);gap:25px;align-items:center;box-shadow:0 14px 35px #152b4b14}
+.cm-hero h1{font-size:clamp(32px,4.1vw,59px);line-height:1.13;letter-spacing:-.055em;margin:8px 0 14px;font-weight:850;color:white}
+.cm-hero .cm-kicker{font-size:12px;font-weight:750;letter-spacing:.13em;color:#b9d7ff}
+.cm-hero p{color:#d5e5fa;line-height:1.6;font-size:15px;margin:0 0 20px;max-width:43ch}
+.cm-hero .cm-hero-media{border-radius:15px;overflow:hidden;background:#e7effd;aspect-ratio:900/611;position:relative}
+.cm-hero-media img{display:block;width:100%;height:100%;object-fit:cover}
+.cm-hero .searchbar{background:#fff;border-radius:12px;padding:0;position:relative}
+.cm-hero .searchbar input{background:white!important;color:#182d49!important;min-height:48px;border-radius:12px}
+.cm-hero .searchbar input::placeholder{color:#526578}
+.cm-hero .searchbar .si{color:#466080}
+.cm-hero #allRes{color:var(--ink);background:var(--card);border-radius:12px;padding:9px;margin-top:8px}
+.cm-hero #sinceBox{margin-top:10px;color:var(--ink)}
+.cm-hero-actions{display:flex;gap:9px;margin-top:12px;flex-wrap:wrap}
+.cm-hero-actions a{font-size:13px;color:white;border:1px solid #ffffff53;border-radius:9px;padding:9px 13px;text-decoration:none;font-weight:650}
+.cm-hero-actions a:hover{background:#ffffff20}
+.cm-dashboard{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cm-stat{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:16px;text-decoration:none;color:var(--ink);min-width:0;display:grid;gap:6px;transition:transform .16s,border-color .16s}
+.cm-stat:hover{transform:translateY(-2px);border-color:var(--accent)}
+.cm-stat .stat-top{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:650;color:var(--muted)}
+.cm-stat .stat-top svg{width:19px;height:19px;color:var(--accent)}
+.cm-stat strong{color:var(--ink);font-size:clamp(25px,3vw,34px);line-height:1.1;font-weight:820;letter-spacing:-.05em}
+.cm-stat small{color:var(--muted2);font-size:11.5px;line-height:1.4}
+.cm-editorial{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:22px;align-items:start}
+.cm-editorial>div{min-width:0}
+.cm-feature-card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink)}
+.cm-feature-card .cm-feature-copy{padding:21px;display:grid;gap:10px}
+.cm-feature-card h3{font-size:clamp(20px,2.5vw,29px);line-height:1.28;letter-spacing:-.035em;margin:0}
+.cm-feature-card p{font-size:14px;color:var(--muted);line-height:1.65;margin:0}
+.cm-feature-card .cm-feature-footer{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--muted2)}
+.cm-feature-card .cm-feature-footer b{color:var(--accent)}
+.cm-feature-visual{display:flex;gap:10px;padding:16px 21px;background:#dce9ff;color:#193b72;align-items:center;font-size:12px;font-weight:750;letter-spacing:.03em}
+.cm-feature-visual svg{width:23px;height:23px}
+.cm-editorial #homeNews .news{padding:13px 16px;gap:6px}
+.cm-editorial #homeNews .news h3{font-size:16px;line-height:1.45}
+.cm-editorial #homeNews .news .go{font-size:12px}
+.cm-section{display:grid;gap:11px;min-width:0}
+.cm-section .sec-head h2,.cm-editorial .sec-head h2{font-size:20px;letter-spacing:-.025em}
+.cm-opps{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.cm-opps>div{min-width:0}
+.cm-mini-list{display:grid;gap:8px}
+.cm-mini-row{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 15px;display:grid;gap:5px;color:var(--ink);text-decoration:none}
+.cm-mini-row:hover{border-color:var(--accent)}
+.cm-mini-row strong{font-size:14px;line-height:1.45;overflow-wrap:anywhere}
+.cm-mini-row small{color:var(--muted);font-size:12px;line-height:1.4}
+.cm-mini-row .cm-mini-meta{display:flex;justify-content:space-between;gap:8px;align-items:center;color:var(--accent);font-size:12px;font-weight:700}
+.cm-lab-banner{display:flex;align-items:center;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;text-decoration:none;color:var(--ink)}
+.cm-lab-banner .cm-lab-icon{width:58px;height:58px;border-radius:15px;background:var(--soft);color:var(--accent);display:grid;place-items:center;flex:none}
+.cm-lab-icon svg{width:30px;height:30px}
+.cm-lab-banner h2{margin:0 0 5px;font-size:22px;letter-spacing:-.035em}
+.cm-lab-banner p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+.cm-lab-banner .arrow{margin-left:auto;color:var(--accent);font-size:25px}
+.cm-brief-wrap{display:grid;gap:12px}
+.cm-brief-wrap .guide{display:flex;align-items:center;gap:12px;margin:0}
+.cm-brief-wrap .guide .av{width:52px;height:52px}
+.cm-brief-wrap .brief{margin:0}
+.cm-stale{font-size:12px;color:var(--muted2);line-height:1.5}
+.cm-empty{padding:15px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--muted);font-size:13px}
+@media(max-width:850px){.cm-hero{padding:23px;grid-template-columns:1fr 0.65fr;gap:16px}.cm-hero h1{font-size:36px}.cm-dashboard{grid-template-columns:repeat(2,minmax(0,1fr))}.cm-editorial{gap:14px}.cm-opps{gap:14px}}
+@media(max-width:620px){#v-home{gap:21px}.cm-hero{grid-template-columns:1fr;padding:21px;border-radius:18px}.cm-hero-media{display:none}.cm-hero h1{font-size:35px}.cm-hero p{font-size:13px}.cm-dashboard{gap:8px}.cm-stat{padding:13px;border-radius:12px}.cm-editorial,.cm-opps{grid-template-columns:1fr}.cm-feature-card .cm-feature-copy{padding:17px}.cm-lab-banner{padding:16px;gap:12px}.cm-lab-banner .cm-lab-icon{width:46px;height:46px}.cm-lab-banner h2{font-size:19px}.cm-lab-banner p{font-size:12px}.cm-brief-wrap .brief{padding:13px}.cm-hero-actions a{padding:8px 10px}.cm-section .sec-head h2{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.cm-stat{transition:none}}
