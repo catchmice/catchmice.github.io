@@ -1,0 +1,351 @@
+{
+  "baseline": "2026-12-16",
+  "asof": "2026-12-30",
+  "method": "First observed in one daily repository snapshot, deduplicated since baseline; not publication counts or market growth.",
+  "days": [
+    {
+      "date": "2026-12-16",
+      "source_commit": "aa4a1de021869becf83b29822d15d911c1f4365e",
+      "jobs": {
+        "registered": 128,
+        "first_seen": null,
+        "updated": "2026-12-16",
+        "distribution": {}
+      },
+      "bids": {
+        "registered": 63,
+        "first_seen": null,
+        "updated": "2026-12-16",
+        "distribution": {}
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "source_commit": "d4e093a6c19b55018b24c4c76e4cb5976e7c19eb",
+      "jobs": {
+        "registered": 132,
+        "first_seen": 8,
+        "updated": "2026-12-17",
+        "distribution": {
+          "서울": 3,
+          "경남": 2,
+          "경기": 1,
+          "세종": 1,
+          "충북": 1
+        }
+      },
+      "bids": {
+        "registered": 64,
+        "first_seen": 3,
+        "updated": "2026-12-17",
+        "distribution": {
+          "행사대행": 1,
+          "전시·박람회": 2
+        }
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "source_commit": "3cd9ff28efcc93b886260d682d7a504458e57fd0",
+      "jobs": {
+        "registered": 135,
+        "first_seen": 6,
+        "updated": "2026-12-18",
+        "distribution": {
+          "전북": 1,
+          "부산": 1,
+          "서울": 4
+        }
+      },
+      "bids": {
+        "registered": 63,
+        "first_seen": 2,
+        "updated": "2026-12-18",
+        "distribution": {
+          "행사대행": 1,
+          "부스·시설": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "source_commit": "1e6f197cab0f789c8d28a06e4c02bffa9f148cc2",
+      "jobs": {
+        "registered": 130,
+        "first_seen": 6,
+        "updated": "2026-12-19",
+        "distribution": {
+          "서울": 4,
+          "부산": 1,
+          "경기": 1
+        }
+      },
+      "bids": {
+        "registered": 66,
+        "first_seen": 7,
+        "updated": "2026-12-19",
+        "distribution": {
+          "전시·박람회": 5,
+          "행사대행": 1,
+          "부스·시설": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "source_commit": "de02f1d10dc7bcf3f9100332c9678053b5483f61",
+      "jobs": {
+        "registered": 159,
+        "first_seen": 35,
+        "updated": "2026-12-20",
+        "distribution": {
+          "서울": 21,
+          "경기": 8,
+          "대구": 2,
+          "강원": 1,
+          "광주·전남": 1,
+          "제주": 1,
+          "전북": 1
+        }
+      },
+      "bids": {
+        "registered": 71,
+        "first_seen": 6,
+        "updated": "2026-12-20",
+        "distribution": {
+          "전시·박람회": 1,
+          "부스·시설": 5
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "source_commit": "55381444562f845dab197482007640b1ae12a1fc",
+      "jobs": {
+        "registered": 158,
+        "first_seen": 9,
+        "updated": "2026-12-21",
+        "distribution": {
+          "서울": 6,
+          "경북": 1,
+          "충북": 2
+        }
+      },
+      "bids": {
+        "registered": 75,
+        "first_seen": 5,
+        "updated": "2026-12-21",
+        "distribution": {
+          "축제": 1,
+          "국제회의": 1,
+          "행사대행": 1,
+          "전시·박람회": 2
+        }
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "source_commit": "16221f5a34a987c98aa6f037da272ec7421eb475",
+      "jobs": {
+        "registered": 170,
+        "first_seen": 14,
+        "updated": "2026-12-22",
+        "distribution": {
+          "경기": 2,
+          "충북": 2,
+          "대구": 1,
+          "대전": 1,
+          "제주": 1,
+          "서울": 6,
+          "부산": 1
+        }
+      },
+      "bids": {
+        "registered": 66,
+        "first_seen": 3,
+        "updated": "2026-12-22",
+        "distribution": {
+          "행사대행": 3
+        }
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "source_commit": "df4e4c452431823c2b434e97431c9d551fb93cb3",
+      "jobs": {
+        "registered": 177,
+        "first_seen": 11,
+        "updated": "2026-12-23",
+        "distribution": {
+          "서울": 11
+        }
+      },
+      "bids": {
+        "registered": 69,
+        "first_seen": 6,
+        "updated": "2026-12-23",
+        "distribution": {
+          "부스·시설": 2,
+          "행사대행": 1,
+          "전시·박람회": 3
+        }
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "source_commit": "a52d2db82fef839c09617c96c7245a43b302dbae",
+      "jobs": {
+        "registered": 177,
+        "first_seen": 4,
+        "updated": "2026-12-24",
+        "distribution": {
+          "서울": 4
+        }
+      },
+      "bids": {
+        "registered": 72,
+        "first_seen": 7,
+        "updated": "2026-12-24",
+        "distribution": {
+          "행사대행": 5,
+          "축제": 1,
+          "국제회의": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "source_commit": "a7df205cf84e81f0f118b31653cf0cf9021aa28b",
+      "jobs": {
+        "registered": 181,
+        "first_seen": 7,
+        "updated": "2026-12-25",
+        "distribution": {
+          "경기": 1,
+          "서울": 5,
+          "충북": 1
+        }
+      },
+      "bids": {
+        "registered": 80,
+        "first_seen": 13,
+        "updated": "2026-12-25",
+        "distribution": {
+          "행사대행": 3,
+          "부스·시설": 2,
+          "전시·박람회": 2,
+          "축제": 5,
+          "국제회의": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "source_commit": "4368bbec0da6b4d2bd5f5233d47d7aac998c3178",
+      "jobs": {
+        "registered": 181,
+        "first_seen": 2,
+        "updated": "2026-12-26",
+        "distribution": {
+          "서울": 1,
+          "경기": 1
+        }
+      },
+      "bids": {
+        "registered": 80,
+        "first_seen": 0,
+        "updated": "2026-12-26",
+        "distribution": {}
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "source_commit": "b54758974b1e5bd2a9694ecd1a8d89b12558436b",
+      "jobs": {
+        "registered": 179,
+        "first_seen": 1,
+        "updated": "2026-12-27",
+        "distribution": {
+          "경기": 1
+        }
+      },
+      "bids": {
+        "registered": 80,
+        "first_seen": 0,
+        "updated": "2026-12-26",
+        "distribution": {}
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "source_commit": "6748fdff60bf1c41ddce449d40f2e59ce9756125",
+      "jobs": {
+        "registered": 179,
+        "first_seen": 3,
+        "updated": "2026-12-28",
+        "distribution": {
+          "서울": 2,
+          "경기": 1
+        }
+      },
+      "bids": {
+        "registered": 86,
+        "first_seen": 6,
+        "updated": "2026-12-28",
+        "distribution": {
+          "전시·박람회": 3,
+          "행사대행": 2,
+          "축제": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "source_commit": "3a70b059e6f4f6ec4a43a974b6bc92875ca1a14d",
+      "jobs": {
+        "registered": 179,
+        "first_seen": 6,
+        "updated": "2026-12-29",
+        "distribution": {
+          "강원": 1,
+          "서울": 2,
+          "충북": 1,
+          "부산": 1,
+          "광주·전남": 1
+        }
+      },
+      "bids": {
+        "registered": 82,
+        "first_seen": 6,
+        "updated": "2026-12-29",
+        "distribution": {
+          "전시·박람회": 3,
+          "행사대행": 1,
+          "부스·시설": 2
+        }
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "source_commit": "92efc062e63651252cd839ccdd64a0154a9f3dc8",
+      "jobs": {
+        "registered": 185,
+        "first_seen": 8,
+        "updated": "2026-12-30",
+        "distribution": {
+          "부산": 1,
+          "경북": 2,
+          "서울": 5
+        }
+      },
+      "bids": {
+        "registered": 77,
+        "first_seen": 5,
+        "updated": "2026-12-30",
+        "distribution": {
+          "전시·박람회": 5
+        }
+      }
+    }
+  ]
+}

@@ -75,3 +75,7 @@ history=sorted([r for r in history if r["date"]!=today]+[snapshot],key=lambda r:
 save("data/history/index.json",json.dumps(history,ensure_ascii=False,indent=2)+"\n")
 save(f"data/history/{today}.json",json.dumps(snapshot,ensure_ascii=False,indent=2)+"\n")
 print(f"Generated {len(urls)} sitemap URLs; {len(datasets['events']['items'])} event pages; {len(history)} history snapshots")
+
+# Persist first-observed public opportunity signals separately from total counts.
+from update_opportunity_activity import update as update_opportunity_activity
+update_opportunity_activity(ROOT, today)

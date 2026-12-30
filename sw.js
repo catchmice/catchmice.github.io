@@ -5,7 +5,7 @@
    - VERSION을 올리면 activate에서 예전 캐시를 자동으로 지웁니다.
    ※ 배포할 때 index.html·이미지가 바뀌면 아래 VERSION 숫자를 함께 올려 주세요.
 */
-const VERSION = "v11-2026-12-30-biz-lab";
+const VERSION = "v12-2026-12-30-decision-lab";
 const CACHE = "catchmice-" + VERSION;
 const OFFLINE_HTML = "404.html";
 
@@ -19,9 +19,11 @@ const CORE = [
   "assets/css/intelligence.css",
   "assets/css/biz.css",
   "assets/css/lab-v2.css",
+  "assets/css/decision-lab.css",
   "assets/js/intelligence-core.js",
   "assets/js/biz.js",
   "assets/js/lab-v2.js",
+  "assets/js/decision-lab.js",
   "i18n-data.js",
   "i18n.js",
   "manifest.webmanifest",

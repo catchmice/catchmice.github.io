@@ -130,6 +130,6 @@ A?.page('/data-lab.html','CatchMICE · 데이터랩');A?.event('datalab_view');
 Promise.all([...keys.map(async k=>{try{data[k]=await C.load(k,k+'.json')}catch{}}),(async()=>{try{if(window.CatchMICE_SNAPSHOT?.history)history=window.CatchMICE_SNAPSHOT.history;else{const r=await fetch('data/history/index.json',{cache:'no-store'});if(r.ok){const h=await r.json();if(Array.isArray(h))history=h}}}catch{}})()]).then(()=>{
  $('asof').textContent='조회 '+now+' · 갱신일은 분야별 표시';
  for(const k of keys){const d=data[k],b=add($('kpis'),'button',undefined,'kpi-tile');b.type='button';b.dataset.key=k;const top=add(b,'span',C.labels[k]+' 등록');add(top,'span','↗','kpi-mark');add(b,'strong',d?N(d.items.length):'—');add(b,'small',d?'갱신 '+(d.updated||'미상'):'조회 실패');b.onclick=()=>choose(k,true)}
- initMap();choose('all');
+ initMap();choose('all');window.CatchMICE_LAB_DATA={data,history,asof:now};window.dispatchEvent(new Event('cm:lab-data'));
 });
 })();

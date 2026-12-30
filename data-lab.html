@@ -3,12 +3,16 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#F4F6FA">
 <title>MICE 데이터랩 | CatchMICE</title><meta name="description" content="CatchMICE가 수집한 행사·채용·입찰·스태프·뉴스·연구 데이터를 통해 지역, 마감, 운영 기회를 분석하는 데이터랩.">
 <link rel="canonical" href="https://catchmice.github.io/data-lab.html"><meta property="og:title" content="MICE 데이터랩 | CatchMICE"><meta property="og:image" content="https://catchmice.github.io/img/hero.jpg"><link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="assets/css/intelligence.css"><link rel="stylesheet" href="assets/css/lab-v2.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="assets/css/intelligence.css"><link rel="stylesheet" href="assets/css/lab-v2.css"><link rel="stylesheet" href="assets/css/decision-lab.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
 <script defer src="assets/js/analytics.js"></script><script defer src="assets/js/intelligence-core.js"></script>
 </head><body class="lab-page">
 <header class="lab-header"><div><a class="lab-brand" href="./">Catch<span>MICE</span><small>Data Lab</small></a><nav aria-label="메인 메뉴"><a href="./">포털</a><a href="./biz/">비즈니스</a><a href="data-lab.html" aria-current="page">데이터랩</a></nav><a class="lab-header-action" href="#analysis">분석 탐색</a></div></header>
 <main class="lab-main">
 <section class="lab-masthead"><div><h1>MICE 산업 데이터랩</h1><p>채용시장, 입찰 기회, 행사 일정과 산업 동향을 한눈에.</p></div><div class="asof" id="asof">데이터를 불러오는 중</div></section>
+<section class="decision-hub" aria-label="의사결정 브리핑">
+  <section class="decision-section"><div class="decision-head"><div><h2>이번 주, 어떤 기회가 달라졌나</h2><p>깃허브 일별 등록 자료에서 처음 확인된 공고의 변화를 비교합니다.</p></div><span class="decision-date" id="decisionPeriod">비교 자료 조회 중</span></div><div class="brief-grid" id="weeklyBrief"></div><p id="activityMethod" class="brief-method">등록 자료의 수집 변화이며 시장 성장·감소율이 아닙니다.</p></section>
+  <section class="decision-section"><div class="decision-head"><div><h2>내가 지금 알아야 할 것은?</h2><p>목적과 조건을 선택하면 실제 등록 데이터로 확인할 기회와 다음 행동을 안내합니다.</p></div></div><nav id="decisionPersonas" class="decision-personas" aria-label="분석 목적"><button data-persona="career" aria-pressed="true">취업 준비</button><button data-persona="sales" aria-pressed="false">기업 영업·입찰</button><button data-persona="event" aria-pressed="false">전시·행사 기획</button></nav><div class="decision-controls" id="decisionControls"></div><div class="decision-output" id="decisionOutput"><p class="decision-empty">등록 자료를 불러오는 중입니다.</p></div></section>
+</section>
 <div id="kpis" class="kpis-v2" aria-label="분야별 등록 건수"></div>
 <section class="insight-section"><div class="section-heading"><div><h2 id="insightTitle">핵심 인사이트</h2><p>등록 자료에서 계산한 변화, 집중도와 사업기회의 신호</p></div><span id="insightScope" class="section-note">전체 자료</span></div><div class="insight-grid" id="insights"></div></section>
 <section class="lab-workspace" id="analysis">
@@ -23,5 +27,5 @@
 <section class="venue-section"><div class="section-heading"><div><h2>주요 전시장</h2><p>8개 시설의 참고 위치와 등록 행사 수</p></div></div><div class="venue-panel"><div class="venue-map" id="map" aria-label="주요 전시장 지도"></div><div id="venues" class="venue-list-v2"></div></div></section>
 <footer class="lab-footer"><strong>데이터 해석 안내</strong><p>CatchMICE에 등록된 자료만 집계하며 전수 통계가 아닙니다. 마감일 미확인 건은 별도로 표시합니다. 입찰 표기 금액은 배정예산·추정가격 등의 기준이 다르므로 합산하지 않습니다. 등록 건수 스냅샷은 수집 범위 변화도 포함하므로 시장 성장률이나 신규 공고 수로 해석할 수 없습니다.</p><p>시각화: <a href="https://github.com/apache/echarts" target="_blank" rel="noopener noreferrer">Apache ECharts</a> (Apache-2.0) · 지도: Leaflet/OpenStreetMap · <a href="./">CatchMICE 홈</a></p></footer>
 </main>
-<script defer src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script><script defer src="assets/js/lab-v2.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script><script defer src="assets/js/lab-v2.js"></script><script defer src="assets/js/decision-lab.js"></script>
 </body></html>
