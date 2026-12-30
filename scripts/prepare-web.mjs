@@ -38,7 +38,7 @@ const OPTIONAL_FILES = ["robots.txt"];
 
 /** 이미지·아이콘과 섹션별 짧은 주소(index.html 리다이렉트 스텁) 폴더 */
 const REQUIRED_DIRS = ["icons", "img", "assets/css", "assets/js"];
-const OPTIONAL_DIRS = ["home", "jobs", "news", "papers", "guide", "calendar", "crew", "walk", "bids", "staff", "ai", "events", "data/history"];
+const OPTIONAL_DIRS = ["home", "jobs", "news", "papers", "guide", "calendar", "crew", "walk", "bids", "staff", "ai", "events", "data/history", "biz"];
 
 async function isDir(p) {
   try {

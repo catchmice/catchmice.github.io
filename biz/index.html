@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#F4F6FA">
+<title>기업 사업기회 레이더 | CatchMICE Biz</title>
+<meta name="description" content="전시·MICE 기업을 위한 사업기회 레이더. 입찰공고를 용역 분야, 지역, 예산, 마감일로 찾고 관심 행사와 공고를 관리하세요.">
+<link rel="canonical" href="https://catchmice.github.io/biz/"><link rel="icon" href="../icons/icon-192.png">
+<link rel="stylesheet" href="../assets/css/intelligence.css"><link rel="stylesheet" href="../assets/css/biz.css">
+<script defer src="../assets/js/analytics.js"></script><script defer src="../assets/js/intelligence-core.js"></script><script defer src="../assets/js/biz.js"></script>
+</head>
+<body class="biz-page">
+<header class="biz-top">
+  <div class="biz-top-inner"><a class="biz-brand" href="../" aria-label="CatchMICE 홈">Catch<span>MICE</span><small>Biz</small></a><nav aria-label="주요 메뉴"><a href="../">포털</a><a href="../data-lab.html">데이터랩</a><a href="./" aria-current="page">비즈니스</a></nav><a class="top-contact" href="#beta">베타 문의</a></div>
+</header>
+<main class="biz-main">
+  <section class="biz-hero">
+    <div><div class="hero-eyebrow">기업 사업기회 레이더</div><h1>우리 기업의 다음<br>사업 기회를 찾으세요.</h1><p>내 사업 분야와 예산에 맞는 입찰을 선별하고, 공식 전시 일정을 함께 관리하세요.</p>
+      <a class="biz-primary hero-cta" href="#radar">맞춤 기회 찾기 <span aria-hidden="true">→</span></a></div>
+    <div class="hero-metrics" aria-label="오늘의 등록 자료">
+      <div class="hero-metric"><span>마감일 미경과 입찰</span><strong id="heroOpen">—</strong><small id="bidUpdate">데이터 조회 중</small></div>
+      <div class="hero-metric"><span>7일 이내 마감</span><strong id="heroUrgent">—</strong><small>오늘 포함 · 날짜 확인 건</small></div>
+      <div class="hero-metric full"><span>예정·진행 행사</span><strong id="heroEvents">—</strong><small id="eventUpdate">데이터 조회 중</small></div>
+    </div>
+  </section>
+  <div class="biz-workspace" id="radar">
+    <aside class="biz-filter" aria-label="맞춤 조건">
+      <div class="filter-head"><div><h2>내 사업 조건</h2><p>필요한 정보만 골라 보세요.</p></div><button type="button" id="reset" class="text-button">초기화</button></div>
+      <form id="profileForm">
+        <div class="field"><label for="type">용역 분야</label><select id="type"><option value="">전체 용역</option></select></div>
+        <div class="field"><label for="region">지역</label><select id="region"><option value="">전체 지역</option></select><small>해당 지역과 전국 공고 포함</small></div>
+        <div class="field"><label for="keyword">관심 키워드</label><input id="keyword" type="search" maxlength="100" placeholder="예: 전시, 운영, 홍보"><small>쉼표 또는 공백으로 여러 키워드 입력 (하나라도 일치)</small></div>
+        <fieldset class="field"><legend>입찰 표기 금액</legend><div class="budget-range"><select id="minBudget" aria-label="최소 금액"><option value="">최소 제한 없음</option><option value="50000000">5천만원</option><option value="100000000">1억원</option><option value="300000000">3억원</option><option value="1000000000">10억원</option></select><select id="maxBudget" aria-label="최대 금액"><option value="">최대 제한 없음</option><option value="50000000">5천만원</option><option value="100000000">1억원</option><option value="300000000">3억원</option><option value="1000000000">10억원</option></select></div><small>추정·배정 등 기준이 다른 원문 표기 금액이며, 미확인 금액은 범위 적용 시 제외합니다.</small></fieldset>
+        <div class="field"><label for="horizon">마감 범위</label><select id="horizon"><option value="">전체 예정</option><option value="7">7일 이내</option><option value="14">14일 이내</option><option value="30">30일 이내</option><option value="90">90일 이내</option></select></div>
+        <label class="flag"><input id="includeUnknown" type="checkbox"> 마감일 미확인 공고 포함</label>
+        <button class="biz-primary apply" type="submit">맞춤 조건 적용</button>
+        <button id="saveProfile" class="biz-secondary apply" type="button">이 조건 기억하기</button>
+        <p id="filterMsg" role="status" aria-live="polite" class="helper">조건은 이 브라우저에만 저장됩니다.</p>
+      </form>
+    </aside>
+    <section class="biz-results" aria-label="사업기회">
+      <nav class="biz-tabs" aria-label="사업기회 종류">
+        <button data-view="bids" aria-pressed="true">입찰 레이더 <span id="tabBids">—</span></button>
+        <button data-view="events" aria-pressed="false">전시·행사 <span id="tabEvents">—</span></button>
+        <button data-view="saved" aria-pressed="false">관심 목록 <span id="tabSaved">0</span></button>
+      </nav>
+      <div class="result-summary">
+        <div><h2 id="resultTitle">추천 입찰공고</h2><p id="resultMeta" role="status" aria-live="polite">등록 자료를 불러오고 있어요.</p></div>
+        <div class="result-actions"><label class="sr-only" for="sort">정렬</label><select id="sort"><option value="match">조건 일치순</option><option value="due">마감·일정 임박순</option><option value="budget">표기 금액 높은 순</option><option value="recent">최근 게시순</option></select><button class="biz-secondary" type="button" id="export">CSV</button></div>
+      </div>
+      <div id="eventFilters" class="event-filters" hidden><label>참가 관심 분야<input id="eventQuery" type="search" placeholder="예: 의료, 건설, AI" maxlength="100"></label><label>개최 지역<select id="eventRegion"><option value="">전체 지역</option></select></label><p>공개 개최 일정입니다. 참가 모집 여부·비용은 주최사에 확인하세요.</p></div>
+      <div id="resultInsight" class="result-insight" aria-live="polite"></div>
+      <div id="results" class="result-list"><div class="empty-result">데이터를 불러오는 중입니다…</div></div>
+      <button class="biz-secondary more" id="more" type="button" hidden>더 보기</button>
+    </section>
+  </div>
+  <section class="beta" id="beta"><div><h2>우리 기업에 맞는 정보를 더 받고 싶다면</h2><p>기업별 이메일 알림과 맞춤 분석은 베타 수요를 확인하고 개발할 예정입니다. 필요한 업무와 기능을 알려주세요.</p></div><a class="biz-primary" href="mailto:ihm12526@naver.com?subject=CatchMICE%20Biz%20%EB%B2%A0%ED%83%80%20%EB%AC%B8%EC%9D%98">베타 참여 문의 ↗</a></section>
+  <footer class="biz-foot">등록 자료 기반 참고용 탐색 도구입니다. 입찰 자격, 정확한 예산·일정, 제출 서류는 원문을 확인하세요. 신청·결제·자동 이메일 발송은 제공하지 않습니다. <a href="../">CatchMICE 홈</a> · <a href="../data-lab.html">데이터랩</a></footer>
+</main>
+</body>
+</html>

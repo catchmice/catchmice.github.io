@@ -527,7 +527,7 @@ nav.tabbar{
 @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
   nav.tabbar{background:var(--card-blur);-webkit-backdrop-filter:saturate(180%) blur(14px);backdrop-filter:saturate(180%) blur(14px)}
 }
-nav.tabbar .in{max-width:760px;margin:0 auto;display:grid;grid-template-columns:repeat(6,1fr)}
+nav.tabbar .in{max-width:760px;margin:0 auto;display:grid;grid-template-columns:repeat(7,1fr)}
 nav.tabbar a{text-decoration:none;color:var(--muted2);display:grid;justify-items:center;gap:3px;font-size:10.5px;font-weight:600;padding:5px 0;border-radius:10px;letter-spacing:-0.01em}
 nav.tabbar a:hover{text-decoration:none;color:var(--muted)}
 nav.tabbar svg,.side nav svg{width:21px;height:21px}
@@ -709,7 +709,7 @@ nav.tabbar a[aria-current="page"]{color:var(--accent);font-weight:700}
             <p>전시·컨벤션 일정부터 업계 뉴스, 채용과 입찰까지. MICE 실무자와 예비 전문가를 위한 정보 허브.</p>
             <div class="searchbar"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="allQ" class="search big" placeholder="행사·뉴스·채용·논문 통합 검색" aria-label="전체 검색"></div>
             <div class="stack" id="allRes" hidden></div><div id="sinceBox" hidden></div>
-            <div class="cm-hero-actions"><a href="./jobs/" data-go="jobs">채용공고 보기</a><a href="./calendar/" data-go="calendar">행사 일정 보기</a><a href="./data-lab.html">데이터랩</a></div>
+            <div class="cm-hero-actions"><a href="./jobs/" data-go="jobs">채용공고 보기</a><a href="./calendar/" data-go="calendar">행사 일정 보기</a><a href="./data-lab.html">데이터랩</a><a class="cm-biz-cta" href="./biz/">CatchMICE Biz ↗</a></div>
           </div>
           <a class="cm-hero-media" href="./crew/" data-go="crew" aria-label="CatchMICE 기자단 소개"><img src="img/hero.jpg" width="900" height="611" alt="CatchMICE의 Micy, Veny, Exy, Aily 기자단"></a>
         </section>
@@ -2261,9 +2261,9 @@ const careerViews=["jobs","bids","staff"];
 ICONS.bids='<path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8M8 16h6"/>';
 ICONS.staff=ICONS.crew;
 const SIDE_TABS=[["home","홈"],["calendar","MICE 캘린더"],["news","한입뉴스"],["jobs","MICE 채용"],["bids",opportunityText("입찰 레이더","Bid Radar")],["staff",opportunityText("스태프·서포터즈","Event Staff")],["guide","취업 가이드"],["walk","동네 한 바퀴"],["ai","AI 스터디"],["papers","MICE 논문"],["crew","기자단 소개"]];
-$("#tabbar").innerHTML=MOBILE_TABS.map(t=>`<a href="#${t[0]}" data-tab="${t[0]}">${svg(t[0])}${t[1]}</a>`).join("")+'<a href="./data-lab.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18M7 16v-5m5 5V7m5 9v-8"/></svg>데이터랩</a>';
+$("#tabbar").innerHTML=MOBILE_TABS.map(t=>`<a href="#${t[0]}" data-tab="${t[0]}">${svg(t[0])}${t[1]}</a>`).join("")+'<a href="./data-lab.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18M7 16v-5m5 5V7m5 9v-8"/></svg>데이터랩</a><a href="./biz/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 7h18v13H3zM8 7V4h8v3M3 13h18"/></svg>Biz</a>';
 $("#sidenav").innerHTML=SIDE_TABS.map(t=>`<a href="${["home","ai"].includes(t[0])?"#"+t[0]:"./"+t[0]+"/"}" data-go="${t[0]}" data-tab="${t[0]}">${svg(t[0])}${t[1]}</a>`).join("");
-$("#sidenav").insertAdjacentHTML("beforeend",`<a href="./data-lab.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3v18h18M7 16v-5m5 5V7m5 9v-8"/></svg>MICE 데이터랩</a>`);
+$("#sidenav").insertAdjacentHTML("beforeend",`<a href="./data-lab.html"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3v18h18M7 16v-5m5 5V7m5 9v-8"/></svg>MICE 데이터랩</a><a href="./biz/"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h18v13H3zM8 7V4h8v3M3 13h18"/></svg>CatchMICE Biz</a>`);
 const R={home:renderHome,calendar:renderCal,walk:renderWalk,news:renderNews,jobs:renderJobs,bids:()=>renderOpportunities("bids"),staff:()=>renderOpportunities("staff"),ai:renderAI,papers:renderPapers,guide:renderGuide,crew:renderCrew};
 let curView="";
 function route(keepScroll){

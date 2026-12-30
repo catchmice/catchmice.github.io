@@ -1,10 +1,27 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MICE 데이터랩 | CatchMICE</title><meta name="description" content="CatchMICE가 수집한 전시·채용·입찰·뉴스·연구 자료를 분야별, 지역별로 비교하는 MICE 데이터랩."><link rel="canonical" href="https://catchmice.github.io/data-lab.html"><meta property="og:title" content="MICE 데이터랩 | CatchMICE"><meta property="og:description" content="행사, 채용, 입찰, 뉴스, 연구 자료 분석"><meta property="og:image" content="https://catchmice.github.io/img/hero.jpg"><link rel="icon" href="icons/icon-192.png"><link rel="stylesheet" href="assets/css/intelligence.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"><script src="assets/js/analytics.js"></script></head><body>
-<header class="sitebar"><div class="sitebar-inner"><a class="brand" href="./">Catch<span>MICE</span></a><nav aria-label="메뉴"><a href="./news/">뉴스</a><a href="./jobs/">채용</a><a href="./calendar/">행사</a><a href="./bids/">입찰</a><a href="./staff/">스태프</a></nav></div></header>
-<main><section class="lab-hero"><div><span class="lab-kicker">CATCHMICE INTELLIGENCE</span><h1>MICE DATA LAB</h1><p>산업 정보를 숫자로 읽습니다. 전시·컨벤션, 채용, 입찰, 스태프, 뉴스와 연구 자료의 분포를 비교하세요.</p></div><aside id="asof">데이터 불러오는 중</aside></section>
-<div id="kpis" class="kpis" aria-label="등록 자료"></div>
-<nav id="tabs" class="tabs" aria-label="분석 분야"></nav>
-<section class="panel"><div class="panel-top"><h2 id="heading">산업 종합</h2><div class="controls"><label for="rowStatus">범위</label><select id="rowStatus" class="control"><option value="all">전체 등록 자료</option><option value="open">예정·마감 미경과</option><option value="closed">종료·마감 경과</option><option value="unknown">마감일 미확인</option></select><label for="region">지역</label><select id="region" class="control"><option value="">전체</option></select><label for="month">월</label><select id="month" class="control"><option value="">전체</option></select><button id="export" class="action">집계 CSV</button></div></div><p id="status" class="status" role="status" aria-live="polite"></p><p id="insight" class="insight"></p></section>
-<div id="charts" class="chart-grid"></div>
-<section class="panel" style="margin-top:18px"><div class="panel-top"><h2>주요 전시장</h2><span class="status">8개 시설 위치 · 전체 시설 목록 아님</span></div><div class="venue-grid" style="margin-top:15px"><div id="map" class="map" aria-label="전시장 지도"></div><div id="venues" class="venue-list"></div></div></section>
-<footer class="foot">방법론: 원본 JSON 등록 자료만 집계하며 전국 전수 통계가 아닙니다. 마감일·날짜 미확인은 별도 분류합니다. 자료마다 수집 범위와 갱신 주기가 다릅니다. 스냅샷 기록은 수집 시작 이후의 등록 건수이며 실제 시장 성장률을 의미하지 않습니다. 원문과 날짜를 확인하세요.</footer></main>
-<script defer src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script><script defer src="assets/js/data-lab.js"></script></body></html>
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#F4F6FA">
+<title>MICE 데이터랩 | CatchMICE</title><meta name="description" content="CatchMICE가 수집한 행사·채용·입찰·스태프·뉴스·연구 데이터를 통해 지역, 마감, 운영 기회를 분석하는 데이터랩.">
+<link rel="canonical" href="https://catchmice.github.io/data-lab.html"><meta property="og:title" content="MICE 데이터랩 | CatchMICE"><meta property="og:image" content="https://catchmice.github.io/img/hero.jpg"><link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="assets/css/intelligence.css"><link rel="stylesheet" href="assets/css/lab-v2.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<script defer src="assets/js/analytics.js"></script><script defer src="assets/js/intelligence-core.js"></script>
+</head><body class="lab-page">
+<header class="lab-header"><div><a class="lab-brand" href="./">Catch<span>MICE</span><small>Data Lab</small></a><nav aria-label="메인 메뉴"><a href="./">포털</a><a href="./biz/">비즈니스</a><a href="data-lab.html" aria-current="page">데이터랩</a></nav><a class="lab-header-action" href="#analysis">분석 탐색</a></div></header>
+<main class="lab-main">
+<section class="lab-masthead"><div><h1>MICE 산업 데이터랩</h1><p>채용시장, 입찰 기회, 행사 일정과 산업 동향을 한눈에.</p></div><div class="asof" id="asof">데이터를 불러오는 중</div></section>
+<div id="kpis" class="kpis-v2" aria-label="분야별 등록 건수"></div>
+<section class="insight-section"><div class="section-heading"><div><h2 id="insightTitle">핵심 인사이트</h2><p>등록 자료에서 계산한 변화, 집중도와 사업기회의 신호</p></div><span id="insightScope" class="section-note">전체 자료</span></div><div class="insight-grid" id="insights"></div></section>
+<section class="lab-workspace" id="analysis">
+<div class="work-head"><div><h2>데이터 탐색</h2><p>관심 분야를 선택하고 실제 등록 자료의 분포를 비교해 보세요.</p></div><a href="./biz/" class="lab-biz-link">사업기회 레이더 ↗</a></div>
+<nav id="tabs" class="lab-tabs" aria-label="분석 분야"></nav>
+<section class="lab-filter"><div><h3 id="heading">산업 종합</h3><p id="status" role="status" aria-live="polite">등록 자료 조회 중</p></div><div class="lab-controls">
+<label>범위<select id="rowStatus"><option value="all">전체 자료</option><option value="open">예정·마감 미경과</option><option value="closed">종료·마감 경과</option><option value="unknown">마감일 미확인</option></select></label>
+<label>지역<select id="region"><option value="">전체 지역</option></select></label>
+<label>월<select id="month"><option value="">전체 월</option></select></label><button id="export" class="export-button" type="button">집계 CSV</button></div></section>
+<div id="charts" class="lab-charts"></div>
+</section>
+<section class="venue-section"><div class="section-heading"><div><h2>주요 전시장</h2><p>8개 시설의 참고 위치와 등록 행사 수</p></div></div><div class="venue-panel"><div class="venue-map" id="map" aria-label="주요 전시장 지도"></div><div id="venues" class="venue-list-v2"></div></div></section>
+<footer class="lab-footer"><strong>데이터 해석 안내</strong><p>CatchMICE에 등록된 자료만 집계하며 전수 통계가 아닙니다. 마감일 미확인 건은 별도로 표시합니다. 입찰 표기 금액은 배정예산·추정가격 등의 기준이 다르므로 합산하지 않습니다. 등록 건수 스냅샷은 수집 범위 변화도 포함하므로 시장 성장률이나 신규 공고 수로 해석할 수 없습니다.</p><p>시각화: <a href="https://github.com/apache/echarts" target="_blank" rel="noopener noreferrer">Apache ECharts</a> (Apache-2.0) · 지도: Leaflet/OpenStreetMap · <a href="./">CatchMICE 홈</a></p></footer>
+</main>
+<script defer src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script><script defer src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script><script defer src="assets/js/lab-v2.js"></script>
+</body></html>

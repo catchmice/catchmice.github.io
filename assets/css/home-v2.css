@@ -60,3 +60,5 @@
 @media(max-width:850px){.cm-hero{padding:23px;grid-template-columns:1fr 0.65fr;gap:16px}.cm-hero h1{font-size:36px}.cm-dashboard{grid-template-columns:repeat(2,minmax(0,1fr))}.cm-editorial{gap:14px}.cm-opps{gap:14px}}
 @media(max-width:620px){#v-home{gap:21px}.cm-hero{grid-template-columns:1fr;padding:21px;border-radius:18px}.cm-hero-media{display:none}.cm-hero h1{font-size:35px}.cm-hero p{font-size:13px}.cm-dashboard{gap:8px}.cm-stat{padding:13px;border-radius:12px}.cm-editorial,.cm-opps{grid-template-columns:1fr}.cm-feature-card .cm-feature-copy{padding:17px}.cm-lab-banner{padding:16px;gap:12px}.cm-lab-banner .cm-lab-icon{width:46px;height:46px}.cm-lab-banner h2{font-size:19px}.cm-lab-banner p{font-size:12px}.cm-brief-wrap .brief{padding:13px}.cm-hero-actions a{padding:8px 10px}.cm-section .sec-head h2{font-size:18px}}
 @media(prefers-reduced-motion:reduce){.cm-stat{transition:none}}
+
+.cm-hero-actions .cm-biz-cta{background:#fff;color:#102744;border-color:#fff}.cm-hero-actions .cm-biz-cta:hover{background:#dbeaff;color:#102744}

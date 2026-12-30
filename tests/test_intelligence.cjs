@@ -1,0 +1,22 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const C=require('../assets/js/intelligence-core.js');
+const year='2026-12-30',read=k=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',k+'.json'),'utf8'));
+assert(C.validDate(year));assert(!C.validDate('2027-02-29'));assert.equal(C.days('2027-01-01',year),2);
+assert.equal(C.budget('3억 6,633만원'),366330000);assert.equal(C.budget('추정 2.18억원'),218000000);assert.equal(C.budget('배정예산 453,730,000원'),453730000);assert.equal(C.budget('협의'),null);
+assert.equal(C.salaryBand({pay:'연봉 3,000만원'}),'3천만~4천만원 미만');assert.equal(C.salaryBand({pay:'연봉 3,000~4,000만원'}),'고정 연봉 미확인');
+assert.equal(C.safeUrl('javascript:alert(1)'),null);assert.equal(C.safeUrl('https://example.org/'),'https://example.org/');
+assert(C.csv([['=HYPERLINK("x")','정상']]).includes("'=HYPERLINK"));assert.equal(C.pct(0,0),0);
+assert.equal(C.status('bids',{deadline:'2026-12-29'},year),'closed');assert.equal(C.status('bids',{deadline:'상시'},year),'unknown');
+const b=read('bids').items, e=read('events').items, j=read('jobs').items;
+const active=b.filter(x=>C.status('bids',x,year)==='open');
+assert(active.length>0);assert.equal(b.map(x=>C.matchBid(x,{},year)).filter(Boolean).length,active.length);
+const min=100000000, matched=b.map(x=>C.matchBid(x,{region:'서울',minBudget:min,keyword:'행사 전시',horizon:30},year)).filter(Boolean);
+assert(matched.every(x=>['서울','전국'].includes(x.row.region)&&C.budget(x.row.budget)>=min&&x.d>=0&&x.d<=30&&x.reasons.length));
+const national={title:'전시 행사 운영',type:'행사대행',region:'전국',budget:'3억원',deadline:'2027-01-02'};
+assert(C.matchBid(national,{region:'서울',type:'행사대행',keyword:'전시',minBudget:1e8,horizon:7},year));
+assert.equal(C.matchBid(national,{type:'축제'},year),null);assert.equal(C.matchBid(national,{maxBudget:1e8},year),null);
+assert.equal(C.matchBid({...national,deadline:null},{},year),null);assert(C.matchBid({...national,deadline:null},{includeUnknown:true},year));
+assert(new Set(e.map(r=>C.key('events',r))).size===e.length);assert.equal(C.count(j,'region').reduce((n,[,count])=>n+count,0),j.length);
+for(const k of ['bids','jobs','events','staff']){const rows=read(k).items;const counts=['open','closed','unknown'].map(s=>rows.filter(r=>C.status(k,r,year)===s).length);assert.equal(counts.reduce((a,b)=>a+b),rows.length)}
+console.log('PASS: dates/status, monetary parsing, safe URLs, CSV injection defense, filters, key uniqueness, aggregation conservation');
+console.log({activeBids:active.length,urgentBids:active.filter(r=>C.days(r.deadline,year)<=7).length,eventUpcoming:e.filter(r=>C.status('events',r,year)==='open').length,jobRegions:C.count(j,'region').slice(0,4),sampleMatched:matched.length});
