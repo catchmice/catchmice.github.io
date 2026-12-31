@@ -17,7 +17,7 @@ def save(path,text):
     p=ROOT/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(text,encoding="utf-8")
 def event_id(r):return hashlib.sha256((r["title"]+"|"+r["start"]+"|"+r.get("region","")).encode()).hexdigest()[:14]
 names={"calendar":"전시·컨벤션 행사 일정","jobs":"MICE 채용공고","bids":"MICE 입찰 레이더","staff":"행사 스태프·서포터즈","news":"MICE 산업 뉴스","papers":"MICE 연구·논문","guide":"MICE 취업 가이드","walk":"전시장 주변 정보","crew":"CatchMICE 기자단","ai":"AI 스터디"}
-nav='<header class="sitebar"><div class="sitebar-inner"><a class="brand" href="/">Catch<span>MICE</span></a><nav aria-label="메뉴">'+''.join(f'<a href="/{p}/">{t}</a>' for p,t in [('news','뉴스'),('jobs','채용'),('calendar','행사'),('bids','입찰'),('staff','스태프')])+'<a href="/data-lab.html">데이터랩</a><a href="/biz/">비즈니스</a></nav></div></header>'
+nav='<header class="sitebar"><div class="sitebar-inner"><a class="brand" href="/">Catch<span>MICE</span></a><nav aria-label="메뉴">'+''.join(f'<a href="/{p}/">{t}</a>' for p,t in [('news','뉴스'),('jobs','채용'),('calendar','행사'),('seminars','세미나'),('bids','입찰'),('staff','스태프')])+'<a href="/data-lab.html">데이터랩</a><a href="/biz/">비즈니스</a></nav></div></header>'
 def page(path,title,desc,body,extra=""):
     canonical=BASE+path
     return f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)} | CatchMICE</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{E(canonical)}"><meta property="og:type" content="website"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{E(canonical)}"><meta property="og:image" content="{BASE}/img/hero.jpg"><link rel="icon" href="/icons/icon-192.png"><link rel="stylesheet" href="/assets/css/intelligence.css"><script src="/assets/js/analytics.js"></script>{extra}</head><body>{nav}<main>{body}<footer class="foot">CatchMICE · 원문 확인을 권장합니다. <a href="/">홈으로</a> · <a href="/data-lab.html">데이터랩</a></footer></main><script src="/assets/js/directory.js"></script></body></html>'''
@@ -58,6 +58,9 @@ for k,(title,desc,items) in info.items():
     if k=="crew":body+='<img class="feature-img" src="/img/crew-lineup.jpg" alt="CatchMICE 기자단 소개">'
     save(pathlib.Path(k)/"index.html",page("/"+k+"/",title,desc,body));urls["/"+k+"/"]="2026-12-29"
 if (ROOT/"biz/index.html").exists():urls["/biz/"]="2026-12-30"
+if (ROOT/"seminars/index.html").exists() and (ROOT/"seminars/data.json").exists():
+    try: urls["/seminars/"]=json.loads((ROOT/"seminars/data.json").read_text())["updated"]
+    except (ValueError, KeyError, OSError): urls["/seminars/"]=today
 root=ET.Element("urlset",xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
 for path,stamp in sorted(urls.items()):
     item=ET.SubElement(root,"url");ET.SubElement(item,"loc").text=BASE+path;ET.SubElement(item,"lastmod").text=stamp
