@@ -326,18 +326,6 @@
       "site": "잡코리아"
     },
     {
-      "company": "더좋은콘텐츠",
-      "title": "[컨벤션 / 이벤트 / MICE] 기획자 신입, 경력 모집",
-      "region": "경기",
-      "place": "경기 고양시 덕양구",
-      "career": "신입·경력 · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-04",
-      "pay": "회사 내규(면접 후 결정)",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50313332",
-      "site": "잡코리아"
-    },
-    {
       "company": "(주)모어레스",
       "title": "2027 모어레스 이벤트 BTL기획, 상반기 채용공고",
       "region": "서울",
@@ -348,6 +336,18 @@
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55969525",
       "site": "사람인"
+    },
+    {
+      "company": "더좋은콘텐츠",
+      "title": "[컨벤션 / 이벤트 / MICE] 기획자 신입, 경력 모집",
+      "region": "경기",
+      "place": "경기 고양시 덕양구",
+      "career": "신입·경력 · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-04",
+      "pay": "회사 내규(면접 후 결정)",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50313332",
+      "site": "잡코리아"
     },
     {
       "company": "(재)여성기업종합지원센터",
@@ -782,18 +782,6 @@
       "site": "사람인"
     },
     {
-      "company": "피엘주식회사 (사단법인 USSA)",
-      "title": "[사단법인/협회] USSA 사무 직원 채용 공고",
-      "region": "서울",
-      "place": "서울 강남구",
-      "career": "경력무관(신입포함) · 정규직(수습 2개월)",
-      "newbie": true,
-      "deadline": "2027-01-14",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55846705",
-      "site": "사람인"
-    },
-    {
       "company": "서울특별시장애인체육회",
       "title": "2027년 서울특별시장애인체육회 제1차 직원(일반직) 채용 공고",
       "region": "서울",
@@ -804,6 +792,18 @@
       "pay": "월급 260만원",
       "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612300003258",
       "site": "인크루트"
+    },
+    {
+      "company": "피엘주식회사 (사단법인 USSA)",
+      "title": "[사단법인/협회] USSA 사무 직원 채용 공고",
+      "region": "서울",
+      "place": "서울 강남구",
+      "career": "경력무관(신입포함) · 정규직(수습 2개월)",
+      "newbie": true,
+      "deadline": "2027-01-14",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55846705",
+      "site": "사람인"
     },
     {
       "company": "(주)비티씨커뮤니케이션즈",
@@ -974,18 +974,6 @@
       "site": "사람인"
     },
     {
-      "company": "CDMTheBig",
-      "title": "[컨벤션팀] 국내 학술행사 운영 및 사무 담당",
-      "region": "서울",
-      "place": "서울 금천구",
-      "career": "경력무관(신입포함) · 학력무관 · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-17",
-      "pay": "연봉 3,000만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55962825",
-      "site": "사람인"
-    },
-    {
       "company": "(주)온커뮤니케이션즈",
       "title": "[온커뮤니케이션즈] MICE&행사기획 신입인턴 채용",
       "region": "서울",
@@ -1019,6 +1007,18 @@
       "deadline": "2027-01-17",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55878300",
+      "site": "사람인"
+    },
+    {
+      "company": "CDMTheBig",
+      "title": "[컨벤션팀] 국내 학술행사 운영 및 사무 담당",
+      "region": "서울",
+      "place": "서울 금천구",
+      "career": "경력무관(신입포함) · 학력무관 · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-17",
+      "pay": "연봉 3,000만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55962825",
       "site": "사람인"
     },
     {
@@ -1478,18 +1478,6 @@
       "site": "사람인"
     },
     {
-      "company": "사람들",
-      "title": "[사람들] 이벤트, 컨벤션 기획 부분 신입 사원 모집합니다",
-      "region": "서울",
-      "place": "서울 마포구",
-      "career": "신입 · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-29",
-      "pay": "",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55702501",
-      "site": "사람인"
-    },
-    {
       "company": "(주)크리비즈",
       "title": "집가까운 수원에서...MICE/행사기획/국제행사PCO/전시컨벤션",
       "region": "경기",
@@ -1499,6 +1487,18 @@
       "deadline": "2027-01-29",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55964756",
+      "site": "사람인"
+    },
+    {
+      "company": "사람들",
+      "title": "[사람들] 이벤트, 컨벤션 기획 부분 신입 사원 모집합니다",
+      "region": "서울",
+      "place": "서울 마포구",
+      "career": "신입 · 정규직",
+      "newbie": true,
+      "deadline": "2027-01-29",
+      "pay": "",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55702501",
       "site": "사람인"
     },
     {
@@ -1790,18 +1790,6 @@
       "site": "사람인"
     },
     {
-      "company": "사단법인한국프랜차이즈산업협회부산울산경남지회",
-      "title": "한국프랜차이즈산업협회 부산울산경남지회 박람회팀 채용",
-      "region": "부산",
-      "place": "부산 사상구",
-      "career": "경력무관(신입포함) · 정규직(수습 3개월)",
-      "newbie": true,
-      "deadline": "2027-02-26",
-      "pay": "월 240만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55940576",
-      "site": "사람인"
-    },
-    {
       "company": "(주)한강아크",
       "title": "(주)한강아크 2027 상반기 정기 채용 (BTL / MICE)",
       "region": "서울",
@@ -1811,6 +1799,18 @@
       "deadline": "2027-02-26",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55963923",
+      "site": "사람인"
+    },
+    {
+      "company": "사단법인한국프랜차이즈산업협회부산울산경남지회",
+      "title": "한국프랜차이즈산업협회 부산울산경남지회 박람회팀 채용",
+      "region": "부산",
+      "place": "부산 사상구",
+      "career": "경력무관(신입포함) · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2027-02-26",
+      "pay": "월 240만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55940576",
       "site": "사람인"
     },
     {
@@ -2222,6 +2222,18 @@
       "site": "사람인"
     },
     {
+      "company": "더현대주식회사",
+      "title": "사업확장에 따른 여행사&MICE 경력직 채용. 제안서 작성 중요",
+      "region": "서울",
+      "place": "서울 마포구 월드컵북로5가길 12 서교빌딩 4층",
+      "career": "경력(년수무관) · 초대졸↑ · 정규직(수습 1개월)",
+      "newbie": false,
+      "deadline": "채용시 마감",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55969438",
+      "site": "사람인"
+    },
+    {
       "company": "덱스코",
       "title": "[국제회의, 전시, 이벤트] 기획 및 제안서 전문 인재 모집",
       "region": "대구",
@@ -2292,18 +2304,6 @@
       "pay": "회사 내규",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50438208",
       "site": "잡코리아"
-    },
-    {
-      "company": "더현대주식회사",
-      "title": "사업확장에 따른 여행사&MICE 경력직 채용. 제안서 작성 중요",
-      "region": "서울",
-      "place": "서울 마포구 월드컵북로5가길 12 서교빌딩 4층",
-      "career": "경력(년수무관) · 초대졸↑ · 정규직(수습 1개월)",
-      "newbie": false,
-      "deadline": "채용시 마감",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55969438",
-      "site": "사람인"
     }
   ]
 }
