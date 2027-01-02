@@ -1,6 +1,6 @@
 {
   "baseline": "2026-12-16",
-  "asof": "2027-01-01",
+  "asof": "2027-01-02",
   "method": "First observed in one daily repository snapshot, deduplicated since baseline; not publication counts or market growth.",
   "days": [
     {
@@ -387,6 +387,28 @@
         "distribution": {
           "부스·시설": 3,
           "전시·박람회": 1
+        }
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "jobs": {
+        "registered": 181,
+        "first_seen": 1,
+        "updated": "2027-01-02",
+        "distribution": {
+          "서울": 1
+        }
+      },
+      "bids": {
+        "registered": 87,
+        "first_seen": 6,
+        "updated": "2027-01-02",
+        "distribution": {
+          "전시·박람회": 2,
+          "행사대행": 2,
+          "축제": 1,
+          "부스·시설": 1
         }
       }
     }
