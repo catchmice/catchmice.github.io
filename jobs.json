@@ -326,30 +326,6 @@
       "site": "벡스코 채용"
     },
     {
-      "company": "가온컴퍼니",
-      "title": "MICE·전시·이벤트 기획 및 운영 프로젝트 매니저(PM) 채용",
-      "region": "대전",
-      "place": "대전 중구 태평동 265-24 광성빌딩 2층",
-      "career": "경력 2~10년 · 고졸↑ · 정규직(수습 3개월)/계약직",
-      "newbie": false,
-      "deadline": "2027-01-08",
-      "pay": "연봉 3,500만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55699643",
-      "site": "사람인"
-    },
-    {
-      "company": "바로미터(유)",
-      "title": "Event Manager 이벤트 기획·운영 PM",
-      "region": "서울",
-      "place": "서울 송파구 법원로6길 7",
-      "career": "경력무관(신입포함) · 대졸(4년)↑ · 정규직(수습 3개월)/계약직 1개월",
-      "newbie": true,
-      "deadline": "2027-01-08",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55961953",
-      "site": "사람인"
-    },
-    {
       "company": "(주)킨텍스",
       "title": "제2026-024~026호 킨텍스 임시직 직원 공개채용 (사무보조·행사기획)",
       "region": "경기",
@@ -372,6 +348,30 @@
       "pay": "회사내규 (면접 후 결정)",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50623683",
       "site": "잡코리아"
+    },
+    {
+      "company": "가온컴퍼니",
+      "title": "MICE·전시·이벤트 기획 및 운영 프로젝트 매니저(PM) 채용",
+      "region": "대전",
+      "place": "대전 중구 태평동 265-24 광성빌딩 2층",
+      "career": "경력 2~10년 · 고졸↑ · 정규직(수습 3개월)/계약직",
+      "newbie": false,
+      "deadline": "2027-01-08",
+      "pay": "연봉 3,500만원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55699643",
+      "site": "사람인"
+    },
+    {
+      "company": "바로미터(유)",
+      "title": "Event Manager 이벤트 기획·운영 PM",
+      "region": "서울",
+      "place": "서울 송파구 법원로6길 7",
+      "career": "경력무관(신입포함) · 대졸(4년)↑ · 정규직(수습 3개월)/계약직 1개월",
+      "newbie": true,
+      "deadline": "2027-01-08",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55961953",
+      "site": "사람인"
     },
     {
       "company": "(주)버니커뮤니케이션즈",
@@ -662,6 +662,18 @@
       "site": "사람인"
     },
     {
+      "company": "사단법인한국청년주택협회",
+      "title": "[사단법인 한국청년주택협회] 공채 1기 모집 (홍보팀·운영팀)",
+      "region": "서울",
+      "place": "서울 영등포구",
+      "career": "경력무관(신입포함) · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2027-01-15",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55962405",
+      "site": "사람인"
+    },
+    {
       "company": "주식회사 이디아",
       "title": "교육 행사기획 및 운영 연구원(PL) 채용",
       "region": "경남",
@@ -707,18 +719,6 @@
       "deadline": "2027-01-15",
       "pay": "연봉 3,000만원~",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819778",
-      "site": "사람인"
-    },
-    {
-      "company": "사단법인한국청년주택협회",
-      "title": "[사단법인 한국청년주택협회] 공채 1기 모집 (홍보팀·운영팀)",
-      "region": "서울",
-      "place": "서울 영등포구",
-      "career": "경력무관(신입포함) · 정규직(수습 3개월)",
-      "newbie": true,
-      "deadline": "2027-01-15",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55962405",
       "site": "사람인"
     },
     {
@@ -974,18 +974,6 @@
       "site": "사람인"
     },
     {
-      "company": "한국수퍼마켓협동조합연합회",
-      "title": "한국수퍼마켓협동조합연합회에서 홍보 및 대외협력 담당자를 찾고 있어요",
-      "region": "서울",
-      "place": "서울 영등포구",
-      "career": "경력 2~3년 · 대졸(4년)↑ · 정규직(수습 3개월)",
-      "newbie": false,
-      "deadline": "2027-01-20",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55890378",
-      "site": "사람인"
-    },
-    {
       "company": "대구신용보증재단",
       "title": "2027년 일반직원(5급 신입직원) 채용공고",
       "region": "대구",
@@ -996,6 +984,18 @@
       "pay": "회사 내규(공고 참조)",
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50597844",
       "site": "잡코리아"
+    },
+    {
+      "company": "한국수퍼마켓협동조합연합회",
+      "title": "한국수퍼마켓협동조합연합회에서 홍보 및 대외협력 담당자를 찾고 있어요",
+      "region": "서울",
+      "place": "서울 영등포구",
+      "career": "경력 2~3년 · 대졸(4년)↑ · 정규직(수습 3개월)",
+      "newbie": false,
+      "deadline": "2027-01-20",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55890378",
+      "site": "사람인"
     },
     {
       "company": "(주)리컴스위드",
@@ -1646,18 +1646,6 @@
       "site": "사람인"
     },
     {
-      "company": "피아트",
-      "title": "(경력무관) 행사기획 정규직 채용",
-      "region": "경북",
-      "place": "경북 경산시",
-      "career": "경력무관 · 정규직(수습 3개월)",
-      "newbie": true,
-      "deadline": "2027-02-27",
-      "pay": "면접 후 결정",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55951786",
-      "site": "사람인"
-    },
-    {
       "company": "(사)한국신지식인협회",
       "title": "[한국신지식인협회 중앙회] 2027년 상반기 대외협력 경력채용",
       "region": "서울",
@@ -1679,6 +1667,18 @@
       "deadline": "2027-02-27",
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55952631",
+      "site": "사람인"
+    },
+    {
+      "company": "피아트",
+      "title": "(경력무관) 행사기획 정규직 채용",
+      "region": "경북",
+      "place": "경북 경산시",
+      "career": "경력무관 · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2027-02-27",
+      "pay": "면접 후 결정",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55951786",
       "site": "사람인"
     },
     {
