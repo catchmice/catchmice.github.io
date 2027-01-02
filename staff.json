@@ -1,18 +1,6 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
-    {
-      "title": "[단기] 1/16(토) 코엑스 유학박람회 스탭 (하루 8~10시간)",
-      "org": "종로유학원",
-      "kind": "스태프·운영요원",
-      "event": "코엑스 유학박람회",
-      "region": "서울 강남구",
-      "period": "2027.01.16 (1일)",
-      "deadline": "2027-01-01",
-      "pay": "시급 10,700원",
-      "url": "https://www.albamon.com/jobs/detail/120797185",
-      "src": "알바몬"
-    },
     {
       "title": "2026 상반기 대학생 인턴 모집 (국제포럼, 푸드페스티벌)",
       "org": "TV CHOSUN",
@@ -506,18 +494,6 @@
       "src": "알바천국"
     },
     {
-      "title": "대한민국국제합창대회 통역스탭",
-      "org": "재단법인천송재단",
-      "kind": "통역·자원봉사",
-      "event": "2027 KICC 대한민국국제합창대회 (인천대·송도)",
-      "region": "인천 연수구",
-      "period": "2027.01.25~02.21 (배치 일정에 따라 협의)",
-      "deadline": "2027-01-01",
-      "pay": "시급 10,700원 · 식비·교통비 지원",
-      "url": "https://www.alba.co.kr/job/Detail?adid=148939373",
-      "src": "알바천국"
-    },
-    {
       "title": "1/6(수) 인천항국제여객터미널 환영행사 운영요원(인형탈, 한복) 5명",
       "org": "체험견학연구소",
       "kind": "스태프·운영요원",
@@ -600,6 +576,18 @@
       "pay": "시급 12,000원",
       "url": "https://www.alba.co.kr/job/Detail?adid=148999915",
       "src": "알바천국"
+    },
+    {
+      "title": "SEMIgizer 7기 모집 (반도체 산업 기자단 · SEMICON Korea 취재)",
+      "org": "SEMI Korea",
+      "kind": "서포터즈·기자단",
+      "event": "SEMICON Korea 2027 등 SEMI 프로그램",
+      "region": "서울·수도권",
+      "period": "2027-01-27 ~ 2027-08-31",
+      "deadline": "2027-01-03",
+      "pay": "소정의 활동비 지급 · 수료증·인증서",
+      "url": "https://www.ssgsag.kr/posters/30511",
+      "src": "슥삭"
     }
   ]
 }

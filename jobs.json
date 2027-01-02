@@ -1,54 +1,6 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
-    {
-      "company": "(사)국제문화교류진흥원",
-      "title": "글로벌 문화·관광 프로젝트 기획자 모집",
-      "region": "전북",
-      "place": "전북 전주시",
-      "career": "신입·경력 · 계약직(정규직 전환 가능)",
-      "newbie": true,
-      "deadline": "2027-01-01",
-      "pay": "월급 230만원 이상",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50289671",
-      "site": "잡코리아"
-    },
-    {
-      "company": "(주)더클라우드",
-      "title": "[신입/경력] MICE/전시/컨벤션/세미나 기획인재 모집",
-      "region": "서울",
-      "place": "서울 마포구 토정로14길 24 클라우드빌딩",
-      "career": "신입·경력 · 초대졸↑ · 정규직(수습 3개월)/계약직 6개월(전환 가능)",
-      "newbie": true,
-      "deadline": "2027-01-01",
-      "pay": "연봉 2,800만원 이상",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50287043",
-      "site": "잡코리아"
-    },
-    {
-      "company": "(주)월드전람",
-      "title": "[프랜차이즈 창업박람회] 전시기획팀 신입·경력 채용",
-      "region": "경기",
-      "place": "경기 하남시",
-      "career": "경력무관 · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-01",
-      "pay": "연봉 3,000만원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55732507",
-      "site": "사람인"
-    },
-    {
-      "company": "(주)컨벤션법인 이오컨벡스",
-      "title": "[이오컨벡스] 2027년 상반기 국제회의기획자(PCO) 인재 채용",
-      "region": "서울",
-      "place": "서울 송파구",
-      "career": "신입·경력 2년↑ · 정규직",
-      "newbie": true,
-      "deadline": "2027-01-01",
-      "pay": "회사 내규(면접 후 결정)",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50562969",
-      "site": "잡코리아"
-    },
     {
       "company": "(주)마이스팩토리",
       "title": "기업행사 운영 및 영업 담당자 모집 (MICE·이벤트)",
@@ -144,18 +96,6 @@
       "pay": "면접 후 결정",
       "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759284",
       "site": "사람인"
-    },
-    {
-      "company": "충북에너지산학융합원",
-      "title": "2026년 제6회 직원 채용(행사기획운영)",
-      "region": "충북",
-      "place": "충북 음성군 맹동면",
-      "career": "신입·경력 · 정규직(수습 6개월)·계약직(6개월, 전환가능)",
-      "newbie": true,
-      "deadline": "2027-01-03",
-      "pay": "면접 후 결정",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50477303",
-      "site": "잡코리아"
     },
     {
       "company": "(사)한국여자의사회",
@@ -420,6 +360,18 @@
       "pay": "연봉 3,200만원 이상(025호)",
       "url": "https://www.kintex.com/web/ko/customer/recruit/list.do",
       "site": "킨텍스 채용"
+    },
+    {
+      "company": "㈜영앤파트너즈",
+      "title": "[MICE/이벤트] 컨벤션·이벤트 기획자 모집 (신입/경력)",
+      "region": "서울",
+      "place": "서울 성동구 자동차시장1길 18 (용답동, 화성개발장한평) 504호",
+      "career": "신입·경력 3년↑ · 대졸↑ · 정규직(수습 3개월)",
+      "newbie": true,
+      "deadline": "2027-01-08",
+      "pay": "회사내규 (면접 후 결정)",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50623683",
+      "site": "잡코리아"
     },
     {
       "company": "(주)버니커뮤니케이션즈",
